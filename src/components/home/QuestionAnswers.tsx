@@ -1,14 +1,20 @@
 import { useState } from 'react'
 import { homeQuestions } from '../../data/homeQuestions'
 import './QuestionAnswers.css'
-import './QuestionAnswers.css'
 
 export default function QuestionAnswers() {
+  const [questionsOpen, setQuestionsOpen] = useState(false)
   const [openIndex, setOpenIndex] = useState<number | null>(null)
-  return <section className="home-section qa-section" aria-labelledby="qa-title" data-section-reveal>
-    <div className="home-section-heading"><span className="home-eyebrow">01 / a few questions</span><h2 id="qa-title">Ask me<br />something.</h2></div>
-    <div className="home-section-content">
-      <p className="qa-intro">A few things you might be curious about.</p>
+  return <section className="qa-entry" aria-label="Questions and answers" data-section-reveal>
+    <button className="qa-entry-trigger" type="button" aria-expanded={questionsOpen} aria-controls="home-qa-panel" onClick={() => {
+      setQuestionsOpen((open) => !open)
+      if (questionsOpen) setOpenIndex(null)
+    }}>
+      <span>ask me a few questions</span><span aria-hidden="true">{questionsOpen ? '−' : '↗'}</span>
+    </button>
+    <div className={`qa-panel${questionsOpen ? ' is-open' : ''}`} id="home-qa-panel" aria-hidden={!questionsOpen} inert={!questionsOpen}>
+      <div className="qa-panel-inner">
+        <h2 id="qa-title">A few things you might be curious about.</h2>
       <div className="question-list">
         {homeQuestions.map(({ question, answer }, index) => {
           const isOpen = openIndex === index
@@ -22,6 +28,7 @@ export default function QuestionAnswers() {
             </div>
           </div>
         })}
+        </div>
       </div>
     </div>
   </section>

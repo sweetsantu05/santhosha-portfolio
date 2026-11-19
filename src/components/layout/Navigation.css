@@ -7,3 +7,9 @@
 .nav-mark { display: inline-block; opacity: 0; transform: translate(-3px, 3px); margin-left: .2rem; transition: opacity var(--duration) var(--ease), transform var(--duration) var(--ease); }
 .nav-link:hover .nav-mark { opacity: 1; transform: translate(0); }
 @media (max-width: 560px) { .site-header { min-height: 64px; align-items: flex-start; padding: .6rem 0; gap: .5rem; flex-direction: column; } .primary-nav { width: 100%; justify-content: space-between; gap: .45rem; } .nav-link { font-size: .68rem; padding: .55rem 0; } .nav-link.is-active::after { bottom: .15rem; } }
+@media (max-width: 560px) {
+  .site-shell-home > .site-header { min-height: 44px; align-items: center; flex-direction: row; gap: .5rem; padding-block: 0; }
+  .site-shell-home .primary-nav { width: auto; flex: 0 1 auto; gap: clamp(.25rem, 1.4vw, .55rem); }
+  .site-shell-home .nav-link { font-size: .62rem; padding: .55rem 0; }
+  .site-shell-home .identity { flex: 0 0 auto; }
+}

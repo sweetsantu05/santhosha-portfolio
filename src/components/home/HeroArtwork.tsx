@@ -11,26 +11,44 @@ export default function HeroArtwork() {
   const { contextSafe } = useGSAP({ scope: stageRef })
 
   const moveFish = contextSafe((event: PointerEvent<HTMLDivElement>) => {
-    if (!motionAllowed() || !stageRef.current || !fishRef.current) return
+    if (!stageRef.current || !fishRef.current) return
+    if (!motionAllowed()) {
+      fishRef.current.classList.add('is-interacted')
+      return
+    }
     const bounds = stageRef.current.getBoundingClientRect()
     const x = ((event.clientX - bounds.left) / bounds.width - .5) * 2
     const y = ((event.clientY - bounds.top) / bounds.height - .5) * 2
     gsap.to(fishRef.current, { x: x * 9, y: y * 6, rotation: x * 4, transformOrigin: '50% 50%', duration: .55, ease: 'power3.out', overwrite: true })
-    if (rippleRef.current) gsap.to(rippleRef.current, { attr: { cx: event.clientX - bounds.left, cy: event.clientY - bounds.top }, scale: 1.22, opacity: .36, duration: .6, ease: 'power2.out', overwrite: true })
+    const svgBounds = stageRef.current.querySelector('svg')?.getBoundingClientRect()
+    if (rippleRef.current && svgBounds) gsap.to(rippleRef.current, {
+      attr: { cx: ((event.clientX - svgBounds.left) / svgBounds.width) * 500, cy: 35 + ((event.clientY - svgBounds.top) / svgBounds.height) * 260 },
+      scale: 1.22, opacity: .36, duration: .6, ease: 'power2.out', overwrite: true,
+    })
   })
 
   const settleFish = contextSafe(() => {
     if (!fishRef.current) return
+    if (!motionAllowed()) {
+      fishRef.current.classList.remove('is-interacted')
+      return
+    }
     gsap.to(fishRef.current, { x: 0, y: 0, rotation: 0, duration: .85, ease: 'elastic.out(1, .55)', overwrite: true })
     if (rippleRef.current) gsap.to(rippleRef.current, { scale: .8, opacity: 0, duration: .55, ease: 'power2.out', overwrite: true })
   })
 
   return <div className="artwork-column" data-home-reveal>
-    <div className="goldfish-stage" ref={stageRef} onPointerMove={moveFish} onPointerLeave={settleFish} onPointerUp={settleFish} aria-label="Interactive illustration of a goldfish" role="group">
+    <div className="goldfish-stage" ref={stageRef} onPointerDown={moveFish} onPointerMove={moveFish} onPointerLeave={settleFish} onPointerUp={settleFish} aria-label="Interactive illustration of a goldfish" role="group">
       <span className="goldfish-meta">01 / 04 <i>·</i> goldfish</span>
-      <svg className="goldfish-illustration" viewBox="0 0 500 330" role="img" aria-labelledby="fish-title fish-description">
+      <svg className="goldfish-illustration" viewBox="0 35 500 260" role="img" aria-labelledby="fish-title fish-description">
         <title id="fish-title">A goldfish in a quiet pool</title>
         <desc id="fish-description">An original hand-drawn style goldfish, surrounded by fine water rings and small bubbles. Move a pointer or touch the artwork to make it swim.</desc>
+        <g className="water-brush" fill="none" strokeLinecap="round">
+          <path d="M-8 98c71 5 109 21 153 13 45-8 65-38 111-43" stroke="#9bbdc4" strokeWidth="24" />
+          <path d="M355 280c-41-24-78-27-117-20-47 9-76 35-121 34" stroke="#8db5aa" strokeWidth="19" />
+          <path d="M408 77c-40 19-63 42-97 46-18 2-35-3-51-11" stroke="#d7aa78" strokeWidth="16" />
+          <path d="M78 262c36-23 74-33 111-29" stroke="#c58f7e" strokeWidth="12" />
+        </g>
         <g className="water-lines" fill="none" stroke="currentColor" strokeWidth="1">
           <ellipse cx="250" cy="166" rx="194" ry="119" />
           <ellipse cx="250" cy="166" rx="158" ry="93" />

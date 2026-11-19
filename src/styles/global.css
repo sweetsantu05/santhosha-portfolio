@@ -5,7 +5,15 @@ a { color: inherit; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 button, a { -webkit-tap-highlight-color: transparent; }
 .site-shell { width: min(calc(100% - 64px), var(--content-width)); margin-inline: auto; }
+.site-shell-home { width: min(calc(100% - 64px), 720px); }
+.site-shell-home > .site-header { padding-inline: 24px; }
+.site-shell-home > .site-header { min-height: 56px; }
+.site-shell-home > .site-footer { padding-inline: 24px; }
 #main-content { min-height: 62vh; }
 ::selection { color: var(--paper); background: var(--accent); }
 @media (max-width: 700px) { .site-shell { width: min(calc(100% - 36px), var(--content-width)); } }
+@media (max-width: 700px) {
+  .site-shell-home { width: min(calc(100% - 36px), 720px); }
+  .site-shell-home > .site-header, .site-shell-home > .site-footer { padding-inline: 2px; }
+}
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }

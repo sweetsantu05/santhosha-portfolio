@@ -1,7 +1,9 @@
-.artwork-column { min-width: 0; }
+.artwork-column { position: relative; min-width: 0; }
 .goldfish-stage {
   position: relative;
-  min-height: clamp(320px, 36vw, 450px);
+  width: 100%;
+  aspect-ratio: 3 / 1;
+  min-height: 0;
   overflow: hidden;
   display: grid;
   place-items: center;
@@ -16,11 +18,13 @@
 .goldfish-meta i { padding: 0 .3rem; color: var(--accent); font-style: normal; }
 .goldfish-illustration { width: min(100%, 510px); max-height: 350px; overflow: visible; }
 .water-lines, .water-bubbles, .pointer-ripple { color: #a99e88; }
+.water-brush { opacity: .34; filter: saturate(.72); }
 .water-lines ellipse { opacity: .48; }
 .water-lines path { opacity: .38; }
 .fish-group { transform-box: fill-box; transform-origin: center; }
 .fish-tail, .fish-fin { fill: #d78d4a; stroke: #9d5d36; stroke-width: 1.5; stroke-linejoin: round; }
 .fish-body { fill: #e5a657; stroke: #9d5d36; stroke-width: 1.7; stroke-linejoin: round; }
+.fish-group.is-interacted .fish-body { fill: #f0bb73; }
 .fish-gill, .fish-mouth, .fish-scale, .fin-lines { fill: none; stroke: #9d5d36; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: .82; }
 .fish-scale { opacity: .56; }
 .fish-eye-ring { fill: #f8f4e9; stroke: #9d5d36; stroke-width: 1.4; }
@@ -29,6 +33,7 @@
 .pointer-ripple { transform-box: fill-box; transform-origin: center; pointer-events: none; }
 .artwork-instruction { position: absolute; right: 1.15rem; bottom: .8rem; margin: 0; color: var(--muted); font: 500 .63rem/1.4 var(--meta); letter-spacing: .03em; }
 .artwork-instruction span { color: var(--ink); }
-@media (max-width: 760px) { .goldfish-stage { min-height: clamp(280px, 74vw, 390px); } .goldfish-illustration { width: min(100%, 470px); } }
-@media (max-width: 390px) { .goldfish-stage { min-height: 270px; } .goldfish-meta { top: .9rem; left: .9rem; } .artwork-instruction { right: .9rem; bottom: .7rem; } }
+@media (max-width: 760px) { .goldfish-stage { width: calc(100% + 36px); margin-left: -18px; aspect-ratio: 2.55 / 1; min-height: 0; } }
+@media (max-width: 760px) { .goldfish-illustration { width: calc(100% - 24px); transform: translateX(24px); } }
+@media (max-width: 390px) { .goldfish-meta { top: .9rem; left: .9rem; } .artwork-instruction { right: .9rem; bottom: .7rem; } }
 @media (prefers-reduced-motion: reduce) { .fish-group { transform: none !important; } }

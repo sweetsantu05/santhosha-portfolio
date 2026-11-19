@@ -1,14 +1,34 @@
-.home-eyebrow { margin: 0 0 1.2rem; color: var(--accent); font: 500 .65rem/1.45 var(--meta); letter-spacing: .075em; text-transform: lowercase; }
+.home-eyebrow { margin: 0 0 .5rem; color: var(--accent); font: 500 .65rem/1.45 var(--meta); letter-spacing: .075em; text-transform: lowercase; }
 .home-eyebrow span { padding: 0 .3rem; color: var(--muted); }
-.hero-introduction h1 { margin: 0 0 1.45rem; font-size: clamp(3.35rem, 6.8vw, 6.5rem); line-height: .91; letter-spacing: -.058em; }
-.hero-introduction h1 em { color: var(--accent); }
-.hero-lede { max-width: 430px; margin: 0; color: var(--body); font: 400 clamp(1.14rem, 1.8vw, 1.42rem)/1.48 var(--display); }
-.profile-facts { display: grid; gap: 0; margin: 2rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--line); list-style: none; }
-.profile-facts li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: .75rem; padding: .52rem 0; font-size: .74rem; line-height: 1.5; }
+.hero-introduction { padding: .45rem 24px 0; }
+.profile-intro-row { position: relative; display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: center; gap: 1.25rem; min-height: 84px; }
+.profile-mark { position: absolute; z-index: 2; top: -48px; left: 0; width: 112px; aspect-ratio: 1; color: #ab8f72; }
+.profile-mark svg { width: 100%; height: 100%; overflow: visible; }
+.profile-mark rect { fill: var(--paper-deep); stroke: var(--line); }
+.profile-mark circle, .profile-mark path { fill: none; stroke: currentColor; stroke-width: 1; opacity: .62; }
+.profile-mark text { fill: var(--accent); font: 40px var(--display); letter-spacing: -5px; }
+.profile-title-block { min-width: 0; }
+.profile-title-block { grid-column: 2; }
+.hero-introduction h1 { margin: 0 .0rem .25rem; color: var(--ink); font-size: clamp(2rem, 4vw, 2.45rem); line-height: 1.08; letter-spacing: -.05em; }
+.hero-lede { max-width: 500px; margin: 0; color: var(--body); font: 400 .82rem/1.5 var(--sans); }
+.hero-lede span { color: var(--muted); }
+.profile-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; margin: 1.1rem 0 0 136px; padding: .75rem 0 0; border-top: 1px solid var(--line); list-style: none; }
+.profile-facts li { display: grid; grid-template-columns: 77px minmax(0, 1fr); gap: .5rem; padding: .35rem 0; font-size: .72rem; line-height: 1.5; }
 .profile-facts li > span { padding-top: .06rem; color: var(--muted); font: 500 .62rem/1.5 var(--meta); letter-spacing: .06em; text-transform: lowercase; }
-.profile-facts strong { display: flex; flex-wrap: wrap; gap: .2rem 1rem; color: var(--ink); font-weight: 500; }
-.profile-facts a { color: inherit; text-decoration: none; }
-.profile-facts a:hover { color: var(--accent); }
-.profile-facts i { color: var(--accent); font-style: normal; }
-@media (max-width: 760px) { .hero-introduction h1 { font-size: clamp(3.6rem, 13.5vw, 6.4rem); } .hero-lede { max-width: 520px; } }
-@media (max-width: 390px) { .hero-introduction h1 { font-size: clamp(3.15rem, 13vw, 4.6rem); } .profile-facts li { grid-template-columns: 82px minmax(0, 1fr); } }
+.profile-facts strong { color: var(--ink); font-weight: 500; }
+.profile-action-row { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem; margin: .8rem 0 0 136px; }
+.profile-socials { display: flex; flex-wrap: wrap; gap: .45rem; }
+.profile-socials a { min-height: 34px; display: inline-flex; align-items: center; gap: .4rem; padding: 0 .75rem; border: 1px solid var(--line); border-radius: 2px; color: var(--body); text-decoration: none; font: 500 .67rem/1 var(--meta); transition: border-color var(--duration) var(--ease), color var(--duration) var(--ease); }
+.profile-socials a:hover { border-color: var(--accent); color: var(--accent); }
+.profile-socials i { color: var(--accent); font-style: normal; }
+@media (max-width: 560px) {
+  .hero-introduction { padding: .5rem 0 0; }
+  .profile-intro-row { grid-template-columns: 1fr; align-items: start; min-height: 128px; }
+  .profile-mark { top: -48px; width: 92px; }
+  .profile-title-block { grid-column: 1; padding-top: 52px; }
+  .hero-introduction h1 { font-size: clamp(1.7rem, 6.3vw, 2rem); }
+  .hero-lede { font-size: .76rem; }
+  .profile-facts { grid-template-columns: 1fr; margin-left: 0; }
+  .profile-facts li { grid-template-columns: 84px minmax(0, 1fr); }
+  .profile-action-row { margin-left: 0; }
+}

@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
-  --paper: #f7f6f2;
-  --paper-deep: #efeee8;
+  --paper: #ffffff;
+  --paper-deep: #f5f3ed;
   --ink: #252622;
   --body: #494a43;
-  --muted: #85857c;
+  --muted: #717168;
   --accent: #8b503d;
-  --line: #d9d8d0;
+  --line: #deddd7;
   --display: Georgia, 'Times New Roman', serif;
   --sans: 'Arial', 'Helvetica Neue', sans-serif;
   --meta: 'Arial', 'Helvetica Neue', sans-serif;

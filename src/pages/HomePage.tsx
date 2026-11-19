@@ -3,7 +3,6 @@ import { useGSAP } from '@gsap/react'
 import { gsap, motionAllowed } from '../animations/gsap'
 import HeroArtwork from '../components/home/HeroArtwork'
 import HeroIntroduction from '../components/home/HeroIntroduction'
-import QuestionAnswers from '../components/home/QuestionAnswers'
 import AboutPreview from '../components/home/AboutPreview'
 import ExperiencePreview from '../components/home/ExperiencePreview'
 import SelectedProjects from '../components/home/SelectedProjects'
@@ -29,6 +28,12 @@ export default function HomePage() {
         scrollTrigger: { trigger: element, start: 'top 88%', once: true },
       })
     })
+    pageRef.current.querySelectorAll<HTMLElement>('[data-section-reveal]').forEach((section) => {
+      gsap.fromTo(section, { y: 14, opacity: 0.68 }, {
+        y: 0, opacity: 1, duration: 0.65, ease: 'power2.out',
+        scrollTrigger: { trigger: section, start: 'top 88%', once: true },
+      })
+    })
   }, { scope: pageRef })
 
   return <div className="home-page" ref={pageRef}>
@@ -36,7 +41,6 @@ export default function HomePage() {
       <HeroArtwork />
       <HeroIntroduction />
     </section>
-    <QuestionAnswers />
     <AboutPreview />
     <ExperiencePreview />
     <SelectedProjects />
