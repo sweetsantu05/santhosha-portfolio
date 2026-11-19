@@ -1,0 +1,14 @@
+.home-eyebrow { margin: 0 0 1.2rem; color: var(--accent); font: 500 .65rem/1.45 var(--meta); letter-spacing: .075em; text-transform: lowercase; }
+.home-eyebrow span { padding: 0 .3rem; color: var(--muted); }
+.hero-introduction h1 { margin: 0 0 1.45rem; font-size: clamp(3.35rem, 6.8vw, 6.5rem); line-height: .91; letter-spacing: -.058em; }
+.hero-introduction h1 em { color: var(--accent); }
+.hero-lede { max-width: 430px; margin: 0; color: var(--body); font: 400 clamp(1.14rem, 1.8vw, 1.42rem)/1.48 var(--display); }
+.profile-facts { display: grid; gap: 0; margin: 2rem 0 0; padding: 1rem 0 0; border-top: 1px solid var(--line); list-style: none; }
+.profile-facts li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: .75rem; padding: .52rem 0; font-size: .74rem; line-height: 1.5; }
+.profile-facts li > span { padding-top: .06rem; color: var(--muted); font: 500 .62rem/1.5 var(--meta); letter-spacing: .06em; text-transform: lowercase; }
+.profile-facts strong { display: flex; flex-wrap: wrap; gap: .2rem 1rem; color: var(--ink); font-weight: 500; }
+.profile-facts a { color: inherit; text-decoration: none; }
+.profile-facts a:hover { color: var(--accent); }
+.profile-facts i { color: var(--accent); font-style: normal; }
+@media (max-width: 760px) { .hero-introduction h1 { font-size: clamp(3.6rem, 13.5vw, 6.4rem); } .hero-lede { max-width: 520px; } }
+@media (max-width: 390px) { .hero-introduction h1 { font-size: clamp(3.15rem, 13vw, 4.6rem); } .profile-facts li { grid-template-columns: 82px minmax(0, 1fr); } }
