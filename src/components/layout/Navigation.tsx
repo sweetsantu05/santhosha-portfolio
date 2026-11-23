@@ -1,4 +1,5 @@
 import { NavLink } from 'react-router-dom'
+import AudioControls, { HapticsControl, ThemeControl } from '../audio/AudioControls'
 import './Navigation.css'
 
 const links = [
@@ -16,5 +17,6 @@ export default function Navigation() {
         {label}<span className="nav-mark" aria-hidden="true">↗</span>
       </NavLink>)}
     </nav>
+    <div className="site-controls" aria-label="Site controls"><AudioControls /><HapticsControl /><ThemeControl /></div>
   </header>
 }

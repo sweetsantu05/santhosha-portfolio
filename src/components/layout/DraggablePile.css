@@ -1,0 +1,22 @@
+.draggable-pile { position: relative; margin-top: clamp(4rem, 10vw, 7rem); min-height: 250px; padding: 1.5rem 24px 1rem; border-top: 3px dotted var(--line); }
+.pile-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
+.pile-heading h2 { margin: 0; font: italic 400 clamp(1.15rem, 2.7vw, 1.55rem)/1.3 var(--display); letter-spacing: -.035em; }
+.pile-heading > span,.pile-actions { color: var(--muted); font: .65rem/1.5 var(--meta); }
+.pile-stage { position: relative; height: 164px; margin: .25rem -12px 0; display: flex; justify-content: center; align-items: center; isolation: isolate; }
+.pile-object { position: relative; display: grid; place-items: center; gap: .3rem; width: 90px; height: 112px; margin-left: -16px; padding: .6rem; border: 1px solid var(--line); border-radius: 2px; color: var(--ink); box-shadow: 0 3px 9px #27251b18; cursor: grab; user-select: none; touch-action: none; transition: box-shadow 150ms ease; }
+.pile-object:first-child { margin-left: 0; }
+.pile-object:hover,.pile-object.is-dragging { box-shadow: 0 12px 24px #27251b26; }
+.pile-object.is-dragging { cursor: grabbing; }
+.pile-object > span { font: 1.65rem/1 var(--display); }
+.pile-object small { color: var(--muted); font: .58rem/1.2 var(--meta); }
+.pile-paper { background: #f4eddf; color: #8b5c49; transform: rotate(-7deg); }
+.pile-screen { background: #26302c; color: #d1c69b; transform: rotate(5deg); }
+.pile-cup { background: #ece8dd; color: #8b503d; transform: rotate(-3deg); }
+.pile-card { background: #e8eee9; color: #527268; transform: rotate(8deg); }
+.pile-actions { display: flex; justify-content: flex-end; align-items: center; gap: 1rem; }
+.pile-actions button { border: 0; border-bottom: 1px solid var(--accent); padding: .35rem 0; background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
+.pile-actions button:hover { color: var(--accent); }
+.pile-object:focus-visible,.pile-actions button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+@media (max-width: 560px) { .draggable-pile { padding-inline: 0; } .pile-heading { align-items: flex-start; flex-direction: column; gap: .35rem; } .pile-stage { margin-inline: -8px; } .pile-object { width: 74px; height: 100px; margin-left: -12px; } .pile-object:first-child { margin-left: 0; } }
+@media (prefers-reduced-motion: reduce) { .pile-object { transition: none; } }

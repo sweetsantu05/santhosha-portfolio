@@ -1,5 +1,7 @@
-.site-footer { margin-top: clamp(5rem, 12vw, 10rem); padding: 1.2rem 0 2rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font: .66rem/1.5 var(--meta); }
+﻿.site-footer { margin-top: clamp(4rem, 8vw, 6rem); padding: 1.2rem 0 2rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); font: .66rem/1.5 var(--meta); flex-wrap: wrap; }
 .site-footer > div, .footer-links { display: flex; gap: 1.4rem; }
 .footer-links a { color: inherit; text-decoration: none; }
 .footer-links a:hover { color: var(--ink); }
+.sound-credit { flex-basis: 100%; margin: .3rem 0 0; font-size: .58rem; }
+.sound-credit a { text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 560px) { .site-footer { flex-direction: column; } .site-footer > div { justify-content: space-between; } }

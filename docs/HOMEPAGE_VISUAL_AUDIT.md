@@ -29,3 +29,7 @@ The fish, water rings, bubbles, and brush strokes are original vector paths. Sys
 - Exact font identities, color values, animation timings, and touch physics on the reference remain unverified.
 
 Screenshots are stored in `docs/homepage-qa/` for local and reference comparison.
+
+## Phase 2.1 updates
+
+The former homepage-only 720px shell and wider non-home shell have been replaced by one shared 720px `SiteFrame`, matching the measured reference screenshot at 1440px. All routes now share responsive margins, navigation controls, the footer, and the reusable object pile. The original fish and avatar illustrations, theme/audio systems, and QA outcomes are detailed in `docs/VISUAL_FIDELITY_CORRECTION.md` and `docs/INTERACTION_QA.md`.

@@ -10,10 +10,21 @@
   --display: Georgia, 'Times New Roman', serif;
   --sans: 'Arial', 'Helvetica Neue', sans-serif;
   --meta: 'Arial', 'Helvetica Neue', sans-serif;
-  --content-width: 1120px;
+  --content-width: 720px;
   --section-space: clamp(4rem, 10vw, 8rem);
   --component-space: clamp(1rem, 3vw, 2.25rem);
   --radius: 2px;
   --duration: 220ms;
   --ease: cubic-bezier(.2,.7,.2,1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #171815;
+  --paper-deep: #22231f;
+  --ink: #f1efe8;
+  --body: #d0cec5;
+  --muted: #a5a398;
+  --accent: #d29478;
+  --line: #41413a;
 }

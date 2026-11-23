@@ -8,7 +8,7 @@
   display: grid;
   place-items: center;
   color: #a9683c;
-  background: #f0eee7;
+  background: var(--art-paper, #f0eee7);
   touch-action: pan-y;
   isolation: isolate;
 }
@@ -22,9 +22,12 @@
 .water-lines ellipse { opacity: .48; }
 .water-lines path { opacity: .38; }
 .fish-group { transform-box: fill-box; transform-origin: center; }
-.fish-tail, .fish-fin { fill: #d78d4a; stroke: #9d5d36; stroke-width: 1.5; stroke-linejoin: round; }
-.fish-body { fill: #e5a657; stroke: #9d5d36; stroke-width: 1.7; stroke-linejoin: round; }
+.fish-tail, .fish-fin { fill: url(#fish-fin-gold); stroke: #9d5d36; stroke-width: 1.5; stroke-linejoin: round; }
+.fish-body { fill: url(#fish-gold); stroke: #9d5d36; stroke-width: 1.7; stroke-linejoin: round; }
 .fish-group.is-interacted .fish-body { fill: #f0bb73; }
+.fish-texture { fill: none; stroke: #fff0cc; stroke-width: 1; opacity: .2; }
+.fish-highlight { fill: #fff0c2; opacity: .3; }
+.fish-detail { fill: none; stroke: #a15d3d; stroke-width: 1.2; stroke-linecap: round; opacity: .62; }
 .fish-gill, .fish-mouth, .fish-scale, .fin-lines { fill: none; stroke: #9d5d36; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; opacity: .82; }
 .fish-scale { opacity: .56; }
 .fish-eye-ring { fill: #f8f4e9; stroke: #9d5d36; stroke-width: 1.4; }
@@ -36,4 +39,8 @@
 @media (max-width: 760px) { .goldfish-stage { width: calc(100% + 36px); margin-left: -18px; aspect-ratio: 2.55 / 1; min-height: 0; } }
 @media (max-width: 760px) { .goldfish-illustration { width: calc(100% - 24px); transform: translateX(24px); } }
 @media (max-width: 390px) { .goldfish-meta { top: .9rem; left: .9rem; } .artwork-instruction { right: .9rem; bottom: .7rem; } }
+:root[data-theme='dark'] .goldfish-stage { --art-paper: #292a25; color: #ddaa78; }
+:root[data-theme='dark'] .water-lines, :root[data-theme='dark'] .water-bubbles, :root[data-theme='dark'] .pointer-ripple { color: #c4b89c; }
+:root[data-theme='dark'] .goldfish-meta,:root[data-theme='dark'] .artwork-instruction { color: #c4c0b4; }
+:root[data-theme='dark'] .artwork-instruction span { color: #f2ede2; }
 @media (prefers-reduced-motion: reduce) { .fish-group { transform: none !important; } }

@@ -4,11 +4,12 @@ import SiteLayout from './components/layout/SiteLayout'
 import HomePage from './pages/HomePage'
 import PlaceholderPage from './pages/PlaceholderPage'
 import { pageContent } from './data/profile'
+import { SoundProvider } from './components/audio/SoundProvider'
 
 export default function App() {
   const location = useLocation()
   useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [location.pathname])
-  return <SiteLayout><Routes>
+  return <SoundProvider><SiteLayout><Routes>
     <Route path="/" element={<HomePage />} />
     <Route path="/about" element={<PlaceholderPage {...pageContent.about} />} />
     <Route path="/work" element={<PlaceholderPage {...pageContent.work} />} />
@@ -17,5 +18,5 @@ export default function App() {
     <Route path="/case-studies/incident-management" element={<PlaceholderPage {...pageContent.incidentCase} />} />
     <Route path="/human" element={<PlaceholderPage {...pageContent.human} />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
-  </Routes></SiteLayout>
+  </Routes></SiteLayout></SoundProvider>
 }

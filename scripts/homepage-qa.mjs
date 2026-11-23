@@ -14,11 +14,13 @@ const viewports = [
   { name: 'desktop-1920x1080', width: 1920, height: 1080 },
   { name: 'desktop-1440x900', width: 1440, height: 900 },
   { name: 'laptop-1366x768', width: 1366, height: 768 },
+  { name: 'laptop-1024x768', width: 1024, height: 768 },
   { name: 'tablet-768x1024', width: 768, height: 1024 },
+  { name: 'mobile-430x932', width: 430, height: 932, isMobile: true },
   { name: 'mobile-390x844', width: 390, height: 844, isMobile: true },
   { name: 'mobile-375x812', width: 375, height: 812, isMobile: true },
   { name: 'mobile-360x800', width: 360, height: 800, isMobile: true },
-  { name: 'mobile-320x740', width: 320, height: 740, isMobile: true },
+  { name: 'mobile-320x720', width: 320, height: 720, isMobile: true },
 ]
 
 const chromePath = process.env.CHROME_PATH ?? (process.platform === 'win32'
@@ -27,6 +29,7 @@ const chromePath = process.env.CHROME_PATH ?? (process.platform === 'win32'
 const browser = await chromium.launch({ headless: true, ...(chromePath ? { executablePath: chromePath } : {}) })
 const errors = []
 const viewportResults = []
+const routeResults = []
 
 async function revealSections(page) {
   await page.evaluate(async () => {
@@ -59,6 +62,7 @@ try {
       const stageBox = artwork?.getBoundingClientRect()
       const fishBox = fish?.getBoundingClientRect()
       const postcardBox = document.querySelector('.postcard-entry')?.getBoundingClientRect()
+      const frameBox = document.querySelector('.site-shell')?.getBoundingClientRect()
       return {
         width: window.innerWidth,
         documentWidth: document.documentElement.scrollWidth,
@@ -69,6 +73,7 @@ try {
         navFits: !nav || nav.scrollWidth <= nav.clientWidth + 1,
         fishFitsArtwork: !stageBox || !fishBox || (fishBox.left >= stageBox.left - 1 && fishBox.right <= stageBox.right + 1 && fishBox.top >= stageBox.top - 1 && fishBox.bottom <= stageBox.bottom + 1),
         postcardPosition: postcardBox ? { x: Math.round(postcardBox.x), y: Math.round(postcardBox.y) } : null,
+        frame: frameBox ? { x: Math.round(frameBox.x), width: Math.round(frameBox.width), centered: Math.abs(frameBox.left + frameBox.width / 2 - window.innerWidth / 2) <= 1 } : null,
       }
     })
     await page.screenshot({ path: join(screenshotDirectory, `${viewport.name}.png`) })
@@ -77,6 +82,7 @@ try {
     assert.equal(result.artworkFits, true, `Artwork overflow at ${viewport.name}`)
     assert.equal(result.navFits, true, `Navigation overflow at ${viewport.name}`)
     assert.equal(result.fishFitsArtwork, true, `Goldfish clipped at ${viewport.name}`)
+    assert.equal(result.frame?.centered, true, `Site frame is not centered at ${viewport.name}`)
     assert.match(result.headingText, /Santhosha\s+Mohananda/)
     viewportResults.push({ viewport: viewport.name, ...result })
   }
@@ -109,10 +115,64 @@ try {
   await artwork.scrollIntoViewIfNeeded()
   const artBox = await artwork.boundingBox()
   assert.ok(artBox, 'Goldfish artwork is not laid out')
-  await page.mouse.move(artBox.x + artBox.width * .72, artBox.y + artBox.height * .52)
+  await artwork.dispatchEvent('pointermove', { pointerType: 'mouse', clientX: artBox.x + artBox.width * .5, clientY: artBox.y + artBox.height * .52 })
   await page.waitForTimeout(650)
   const fishTransform = await page.locator('.fish-group').evaluate((element) => getComputedStyle(element).transform)
   assert.notEqual(fishTransform, 'none', 'Pointer movement did not transform the fish')
+
+  const avatar = page.locator('.profile-avatar')
+  await avatar.scrollIntoViewIfNeeded()
+  const avatarBox = await avatar.boundingBox()
+  assert.ok(avatarBox, 'Profile avatar is not laid out')
+  await page.mouse.move(avatarBox.x + avatarBox.width * .8, avatarBox.y + avatarBox.height * .45)
+  await page.waitForTimeout(400)
+  const eyeTransform = await avatar.locator('.avatar-eyes').evaluate((element) => getComputedStyle(element).transform)
+  assert.notEqual(eyeTransform, 'none', 'Avatar eyes did not track the pointer')
+  await avatar.click()
+  await page.evaluate(() => {
+    const eyes = document.querySelector('.avatar-eyes')
+    const observer = new MutationObserver(() => {
+      const transform = getComputedStyle(eyes).transform
+      if (transform !== 'none' && new DOMMatrix(transform).m22 < .5) document.body.dataset.avatarBlinkSeen = 'true'
+    })
+    if (eyes) observer.observe(eyes, { attributes: true, attributeFilter: ['style', 'transform'] })
+  })
+  await page.waitForTimeout(8500)
+  assert.equal(await page.locator('body').getAttribute('data-avatar-blink-seen'), 'true', 'Avatar did not blink while visible')
+
+  const pileItem = page.locator('.pile-object').first()
+  await pileItem.scrollIntoViewIfNeeded()
+  const itemBefore = await pileItem.boundingBox()
+  assert.ok(itemBefore, 'Draggable pile is not laid out')
+  await page.mouse.move(itemBefore.x + 15, itemBefore.y + 15)
+  await page.mouse.down()
+  await page.mouse.move(itemBefore.x + 65, itemBefore.y + 40, { steps: 5 })
+  await page.mouse.up()
+  await page.waitForTimeout(900)
+  assert.notEqual(await pileItem.evaluate((element) => getComputedStyle(element).transform), 'none', 'Pile object did not move')
+  await page.getByRole('button', { name: 'Tidy up the object pile' }).click()
+  await page.waitForTimeout(700)
+  const beforeKeyboardMove = await pileItem.boundingBox()
+  assert.ok(beforeKeyboardMove, 'Pile item is unavailable for keyboard input')
+  await pileItem.focus()
+  await page.keyboard.press('ArrowRight')
+  await page.waitForTimeout(100)
+  const afterKeyboardMove = await pileItem.boundingBox()
+  assert.ok(afterKeyboardMove && afterKeyboardMove.x > beforeKeyboardMove.x + 5, 'Pile arrow-key movement did not work')
+  await page.getByRole('button', { name: 'Tidy up the object pile' }).click()
+
+  await page.getByRole('button', { name: 'Switch to dark appearance' }).click()
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark', 'Theme control did not enable dark appearance')
+  assert.equal(await page.evaluate(() => localStorage.getItem('santhosha-theme')), 'dark', 'Theme preference was not persisted')
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await page.waitForTimeout(100)
+  await page.screenshot({ path: join(screenshotDirectory, 'theme-dark-mobile-390x844.png') })
+  assert.equal(await page.locator('.audio-controls button').isDisabled(), true, 'Audio control should remain disabled without a local track')
+  assert.equal(await page.locator('.sound-credit a').count(), 2, 'Audio attribution links are missing')
+  await page.goto(`${baseUrl}/about`, { waitUntil: 'networkidle' })
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark', 'Theme did not persist across route navigation')
+  await page.getByRole('button', { name: 'Switch to light appearance' }).click()
+  await page.evaluate(() => localStorage.removeItem('santhosha-theme'))
 
   const touchContext = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })
   const touchPage = await touchContext.newPage()
@@ -124,6 +184,14 @@ try {
   assert.ok(touchBox, 'Goldfish artwork is not laid out in touch view')
   await touchPage.touchscreen.tap(touchBox.x + touchBox.width * .5, touchBox.y + touchBox.height * .5)
   assert.equal(await touchPage.locator('body').getAttribute('data-art-pointer-type'), 'touch', 'Touch input did not reach the artwork')
+  const touchAvatar = touchPage.locator('.profile-avatar')
+  await touchAvatar.evaluate((element) => element.addEventListener('pointerdown', (event) => {
+    document.body.setAttribute('data-avatar-pointer-type', event.pointerType)
+  }, { once: true }))
+  const avatarTouchBox = await touchAvatar.boundingBox()
+  assert.ok(avatarTouchBox, 'Profile avatar is not laid out in touch view')
+  await touchPage.touchscreen.tap(avatarTouchBox.x + avatarTouchBox.width / 2, avatarTouchBox.y + avatarTouchBox.height / 2)
+  assert.equal(await touchPage.locator('body').getAttribute('data-avatar-pointer-type'), 'touch', 'Touch input did not reach the avatar')
   await touchContext.close()
 
   const reducedContext = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' })
@@ -145,9 +213,29 @@ try {
   assert.equal(new URL(page.url()).pathname, '/case-studies/ai-developer-platform', 'Project link did not navigate')
 
   for (const path of routePaths) {
-    const response = await page.goto(new URL(path, baseUrl).href, { waitUntil: 'networkidle' })
-    assert.equal(response?.status(), 200, `Route did not return 200: ${path}`)
-    assert.ok(await page.locator('#main-content').count(), `Main landmark missing for ${path}`)
+    for (const viewport of [
+      { name: 'desktop', width: 1440, height: 900 },
+      { name: 'mobile', width: 390, height: 844 },
+      { name: 'narrow', width: 320, height: 720 },
+    ]) {
+      await page.setViewportSize({ width: viewport.width, height: viewport.height })
+      const response = await page.goto(new URL(path, baseUrl).href, { waitUntil: 'networkidle' })
+      assert.equal(response?.status(), 200, `Route did not return 200: ${path}`)
+      assert.ok(await page.locator('#main-content').count(), `Main landmark missing for ${path}`)
+      const layout = await page.evaluate(() => {
+        const frame = document.querySelector('.site-shell')?.getBoundingClientRect()
+        const nav = document.querySelector('.site-header')?.getBoundingClientRect()
+        return { width: document.documentElement.scrollWidth, navRight: nav?.right ?? 0, frameRight: frame?.right ?? 0, centered: !frame || Math.abs(frame.left + frame.width / 2 - innerWidth / 2) <= 1 }
+      })
+      assert.ok(layout.width <= viewport.width, `Overflow on ${path} at ${viewport.name}`)
+      assert.ok(layout.centered, `Frame is off-center on ${path} at ${viewport.name}`)
+      assert.ok(layout.navRight <= viewport.width + 1, `Navigation overflow on ${path} at ${viewport.name}`)
+      if (viewport.name !== 'narrow') {
+        const routeName = path === '/' ? 'home' : path.slice(1).replaceAll('/', '-')
+        await page.screenshot({ path: join(screenshotDirectory, `route-${routeName}-${viewport.name}.png`) })
+      }
+      routeResults.push({ path, viewport: viewport.name, ...layout })
+    }
   }
 
   for (const viewport of [
@@ -202,7 +290,7 @@ try {
   }
 
   assert.deepEqual(errors, [], `Browser console errors: ${errors.join('; ')}`)
-  console.log(JSON.stringify({ result: 'passed', viewportResults, interactions: ['Q&A keyboard open/close', 'pointer artwork response', 'touch artwork input', 'reduced-motion artwork response', 'postcard disclosure', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
+  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['Q&A keyboard open/close', 'pointer artwork response', 'touch artwork input', 'reduced-motion artwork response', 'profile avatar eye tracking, blink, and click reaction', 'draggable pile pointer movement, arrow keys, and tidy-up', 'theme toggle and cross-route persistence', 'postcard disclosure', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
 } finally {
   await browser.close()
 }
