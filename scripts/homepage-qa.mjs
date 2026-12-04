@@ -62,6 +62,7 @@ try {
       const stageBox = artwork?.getBoundingClientRect()
       const fishBox = fish?.getBoundingClientRect()
       const postcardBox = document.querySelector('.postcard-entry')?.getBoundingClientRect()
+      const avatarBox = document.querySelector('.profile-avatar')?.getBoundingClientRect()
       const frameBox = document.querySelector('.site-shell')?.getBoundingClientRect()
       return {
         width: window.innerWidth,
@@ -73,6 +74,7 @@ try {
         navFits: !nav || nav.scrollWidth <= nav.clientWidth + 1,
         fishFitsArtwork: !stageBox || !fishBox || (fishBox.left >= stageBox.left - 1 && fishBox.right <= stageBox.right + 1 && fishBox.top >= stageBox.top - 1 && fishBox.bottom <= stageBox.bottom + 1),
         postcardPosition: postcardBox ? { x: Math.round(postcardBox.x), y: Math.round(postcardBox.y) } : null,
+        avatarFits: !avatarBox || (avatarBox.left >= -1 && avatarBox.right <= window.innerWidth + 1),
         frame: frameBox ? { x: Math.round(frameBox.x), width: Math.round(frameBox.width), centered: Math.abs(frameBox.left + frameBox.width / 2 - window.innerWidth / 2) <= 1 } : null,
       }
     })
@@ -82,8 +84,13 @@ try {
     assert.equal(result.artworkFits, true, `Artwork overflow at ${viewport.name}`)
     assert.equal(result.navFits, true, `Navigation overflow at ${viewport.name}`)
     assert.equal(result.fishFitsArtwork, true, `Goldfish clipped at ${viewport.name}`)
+    assert.equal(result.avatarFits, true, 'Avatar escaped viewport at ' + viewport.name)
     assert.equal(result.frame?.centered, true, `Site frame is not centered at ${viewport.name}`)
     assert.match(result.headingText, /Santhosha\s+Mohananda/)
+    const avatarControl = page.locator('.profile-avatar')
+    await avatarControl.focus()
+    const avatarBubbleBox = await page.locator('.avatar-speech').boundingBox()
+    assert.ok(avatarBubbleBox && avatarBubbleBox.x >= 0 && avatarBubbleBox.x + avatarBubbleBox.width <= viewport.width, 'Speech bubble escaped at ' + viewport.name)
     viewportResults.push({ viewport: viewport.name, ...result })
   }
 
@@ -126,19 +133,18 @@ try {
   assert.ok(avatarBox, 'Profile avatar is not laid out')
   await page.mouse.move(avatarBox.x + avatarBox.width * .8, avatarBox.y + avatarBox.height * .45)
   await page.waitForTimeout(400)
-  const eyeTransform = await avatar.locator('.avatar-eyes').evaluate((element) => getComputedStyle(element).transform)
+  const eyeTransform = await avatar.locator('.avatar-pupil').first().evaluate((element) => getComputedStyle(element).transform)
   assert.notEqual(eyeTransform, 'none', 'Avatar eyes did not track the pointer')
+  assert.equal(await avatar.getAttribute('data-expression'), 'curious', 'Pointer approach did not set the curious expression')
+  assert.equal(await page.locator('.avatar-speech').innerText(), 'curious?', 'Context speech bubble did not appear')
+  const speechBox = await page.locator('.avatar-speech').boundingBox()
+  assert.ok(speechBox && speechBox.x >= 0 && speechBox.x + speechBox.width <= 390, 'Avatar speech bubble escaped the mobile viewport')
   await avatar.click()
-  await page.evaluate(() => {
-    const eyes = document.querySelector('.avatar-eyes')
-    const observer = new MutationObserver(() => {
-      const transform = getComputedStyle(eyes).transform
-      if (transform !== 'none' && new DOMMatrix(transform).m22 < .5) document.body.dataset.avatarBlinkSeen = 'true'
-    })
-    if (eyes) observer.observe(eyes, { attributes: true, attributeFilter: ['style', 'transform'] })
-  })
-  await page.waitForTimeout(8500)
-  assert.equal(await page.locator('body').getAttribute('data-avatar-blink-seen'), 'true', 'Avatar did not blink while visible')
+  assert.equal(await avatar.getAttribute('data-expression'), 'happy', 'Avatar click did not set the happy expression')
+  await avatar.click()
+  assert.equal(await avatar.getAttribute('data-expression'), 'surprised', 'Rapid repeat click did not set the surprised expression')
+  assert.equal(await page.locator('.avatar-speech').innerText(), 'oh, hi.', 'Rapid click speech bubble was incorrect')
+  await page.waitForFunction(() => document.querySelector('.profile-avatar')?.hasAttribute('data-blinking'), { timeout: 10000 })
 
   const pileItem = page.locator('.pile-object').first()
   await pileItem.scrollIntoViewIfNeeded()
@@ -290,7 +296,10 @@ try {
   }
 
   assert.deepEqual(errors, [], `Browser console errors: ${errors.join('; ')}`)
-  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['Q&A keyboard open/close', 'pointer artwork response', 'touch artwork input', 'reduced-motion artwork response', 'profile avatar eye tracking, blink, and click reaction', 'draggable pile pointer movement, arrow keys, and tidy-up', 'theme toggle and cross-route persistence', 'postcard disclosure', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
+  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['Q&A keyboard open/close', 'pointer artwork response', 'touch artwork input', 'reduced-motion artwork response', 'avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'draggable pile pointer movement, arrow keys, and tidy-up', 'theme toggle and cross-route persistence', 'postcard disclosure', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
 } finally {
   await browser.close()
 }
+
+
+
