@@ -2,14 +2,11 @@
 html { background: var(--paper); scroll-behavior: smooth; }
 body { min-width: 320px; margin: 0; background: var(--paper); }
 a { color: inherit; }
-a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
 button, a { -webkit-tap-highlight-color: transparent; }
-.site-shell { width: min(calc(100% - 64px), var(--content-width)); margin-inline: auto; }
+.site-shell { position: relative; width: min(100%, var(--content-width)); margin-inline: auto; border-inline: 1px dotted var(--grid-line); }
 .site-shell > .site-header { min-height: 56px; }
 #main-content { min-height: 62vh; }
-::selection { color: var(--paper); background: var(--accent); }
-@media (max-width: 700px) { .site-shell { width: min(calc(100% - 36px), var(--content-width)); } }
-@media (max-width: 700px) {
-  .site-shell { width: min(calc(100% - 36px), var(--content-width)); }
-}
+::selection { color: var(--paper); background: #737373; }
+@media (max-width: 560px) { .site-shell { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }

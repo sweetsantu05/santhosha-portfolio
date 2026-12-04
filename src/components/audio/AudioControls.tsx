@@ -27,26 +27,17 @@ export function HapticsControl() {
     try { localStorage.setItem('santhosha-haptics', next ? 'on' : 'off') } catch { /* Keep the preference for this session. */ }
     if (next) navigator.vibrate?.(12)
   }
-  return <button className="site-control haptics-control" type="button" onClick={toggle} aria-label={`${enabled ? 'Disable' : 'Enable'} haptics`} aria-pressed={enabled} title="Haptics">
-    <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="3" width="8" height="14" rx="1.5"/><path d="M3.5 6v8m13-8v8M8.5 14h3"/></svg>
+  return <button className="site-control haptics-control" type="button" onClick={toggle} aria-label={`${enabled ? 'haptics on' : 'haptics off'}`} aria-pressed={enabled} title="Toggle haptic feedback">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="6" y="3" width="8" height="14" rx="1.5"/><path d="M3.5 6v8m13-8v8M8.5 14h3"/></svg><span className="control-label">haptics {enabled ? 'on' : 'off'}</span>
   </button>
 }
 
 export default function AudioControls() {
   const sound = useSound()
-  const [error, setError] = useState(false)
-  const status = !sound.available ? 'Sound is unavailable until the locally licensed audio file is added' : error ? 'Audio could not be loaded' : sound.playing ? 'Pause music' : 'Play music'
-  async function togglePlay() {
-    if (sound.playing) sound.pause()
-    else if (!await sound.play()) setError(true)
-  }
-  return <div className="audio-controls" title={status}>
-    <button className="site-control" type="button" disabled={!sound.available} onClick={togglePlay} aria-label={status} aria-pressed={sound.playing}>
-      {sound.playing ? 'Ⅱ' : '♫'}
+  const label = sound.muted ? 'sound off, turn it on' : 'sound on, turn it off'
+  return <div className="audio-controls" title={label}>
+    <button className="site-control sound-toggle" type="button" onClick={sound.toggleMute} aria-label={label} aria-pressed={!sound.muted}>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3V5L6 8H3Z"/><path d={sound.muted ? 'm13 8 4 4m0-4-4 4' : 'M13 7a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10'} /></svg>
     </button>
-    {sound.available && <>
-      <button className="site-control" type="button" onClick={sound.toggleMute} aria-label={sound.muted ? 'Unmute music' : 'Mute music'} aria-pressed={sound.muted}>{sound.muted ? '◖' : '◗'}</button>
-      <label className="volume-control"><span className="visually-hidden">Music volume</span><input type="range" min="0" max="1" step=".05" value={sound.volume} onChange={(event) => sound.setVolume(Number(event.currentTarget.value))} /></label>
-    </>}
   </div>
 }

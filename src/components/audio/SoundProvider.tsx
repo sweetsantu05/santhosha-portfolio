@@ -1,4 +1,4 @@
-﻿import { createContext, useContext, useRef, useState, type ReactNode } from 'react'
+import { createContext, useContext, useRef, useState, type ReactNode } from 'react'
 
 type SoundContextValue = {
   available: boolean
@@ -22,8 +22,8 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   const [playing, setPlaying] = useState(false)
   const [muted, setMuted] = useState(false)
   const [volume, setVolumeState] = useState(.55)
-  // Keep both local assets opt-in until licensed files are present in public/audio.
-  const available = false
+
+  const available = true
   const avatarCueAvailable = false
 
   async function play() {

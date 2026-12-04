@@ -16,7 +16,7 @@ Audited on 19 November 2026 with headless Chrome and Playwright against `https:/
 
 ## Implementation choices based on the audit
 
-The homepage now uses a 720px centered desktop shell, a wide original SVG goldfish scene, an overlapping monogram tile in place of an unavailable personal portrait, lowercase section headings, dotted separators, a compact profile row, and mobile full-bleed artwork. Q&A sits behind a compact hero entry so the introduction remains close to the reference’s density.
+Phase 2.3 supersedes the initial art and avatar choices recorded above. With the user's explicit authorization, the homepage now uses a local export of the reference goldfish canvas and the original layered profile illustration; the reference eye painting is also used in the postcard stamp. See [REFERENCE_PARITY.md](REFERENCE_PARITY.md) and [ASSET_MANIFEST.md](ASSET_MANIFEST.md) for current status and asset provenance. The centered frame, dotted separators, profile composition, and responsive layout remain in place.
 
 The fish, water rings, bubbles, and brush strokes are original vector paths. System Georgia/Arial fonts are deliberate licensed-safe approximations. White page background, muted metadata, and a restrained warm accent approximate the observed palette; no pixel-perfect or exact-font claim is made.
 

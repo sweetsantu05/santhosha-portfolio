@@ -18,5 +18,5 @@
 .pile-actions button:hover { color: var(--accent); }
 .pile-object:focus-visible,.pile-actions button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
-@media (max-width: 560px) { .draggable-pile { padding-inline: 0; } .pile-heading { align-items: flex-start; flex-direction: column; gap: .35rem; } .pile-stage { margin-inline: -8px; } .pile-object { width: 74px; height: 100px; margin-left: -12px; } .pile-object:first-child { margin-left: 0; } }
+@media (max-width: 560px) { .draggable-pile { padding-inline: 0; } .pile-heading { align-items: flex-start; flex-direction: column; gap: .35rem; } .pile-stage { margin-inline: 0; } .pile-object { width: 74px; height: 100px; margin-left: -12px; } .pile-object:first-child { margin-left: 0; } }
 @media (prefers-reduced-motion: reduce) { .pile-object { transition: none; } }

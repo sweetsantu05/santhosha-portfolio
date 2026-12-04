@@ -1,0 +1,19 @@
+<svg class="me-face" viewBox="0 0 1254 1254" aria-hidden="true">
+                    <defs>
+                        <clipPath id="me1-l"><path d="M413.5 523.2 L420.5 519.6 L427.5 516.5 L434.5 513.8 L441.5 511.5 L448.5 509.6 L455.5 508.1 L462.5 507.1 L469.5 506.4 L476.5 506.2 L483.5 506.4 L490.5 507.0 L497.5 508.0 L504.5 509.4 L511.5 511.2 L518.5 513.5 L525.5 516.2 L532.5 519.3 L539.5 522.8 L546.5 526.7 L553.5 531.0 L553.5 603.5 L413.5 603.5 Z"></path></clipPath>
+                        <clipPath id="me1-r"><path d="M583.0 508.9 L590.0 506.6 L597.0 504.5 L604.0 502.8 L611.0 501.3 L618.0 500.1 L625.0 499.2 L632.0 498.6 L639.0 498.3 L646.0 498.2 L653.0 498.4 L660.0 498.9 L667.0 499.7 L674.0 500.8 L681.0 502.2 L688.0 503.8 L695.0 505.7 L702.0 508.0 L709.0 510.5 L716.0 513.2 L723.0 516.3 L723 594 L583 594 Z"></path></clipPath>
+                        <radialGradient id="me1-blush">
+                            <stop offset="0" stop-color="#f08a7e" stop-opacity=".7"></stop>
+                            <stop offset="1" stop-color="#f08a7e" stop-opacity="0"></stop>
+                        </radialGradient>
+                    </defs>
+                    <g class="me-blush">
+                        <ellipse cx="712" cy="628" rx="62" ry="34" fill="url(#me1-blush)"></ellipse>
+                        <ellipse cx="447" cy="618" rx="40" ry="26" fill="url(#me1-blush)"></ellipse>
+                    </g>
+                    <g clip-path="url(#me1-l)"><ellipse class="me-pupil" cx="485.40" cy="524.07" rx="18" ry="17.74"></ellipse></g>
+                    <g clip-path="url(#me1-r)"><ellipse class="me-pupil" cx="656.60" cy="514.64" rx="20.5" ry="20.21"></ellipse></g>
+                    <path class="me-mouth me-mouth-rest" d="M543 695.5 Q560 700 576 709.5"></path>
+                    <ellipse class="me-mouth me-mouth-o" cx="559" cy="704" rx="10" ry="13"></ellipse>
+                    <path class="me-mouth me-mouth-smile" d="M540 699 Q559 715 580 702"></path>
+                </svg>

@@ -1,7 +1,7 @@
-body { font-family: var(--sans); font-size: 16px; line-height: 1.65; color: var(--body); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--sans); font-size: 15px; line-height: 1.65; color: var(--body); -webkit-font-smoothing: antialiased; }
 h1, h2, h3, p { margin-top: 0; }
-h1, h2 { color: var(--ink); font-family: var(--display); font-weight: 400; letter-spacing: -.045em; }
-h1 { font-size: clamp(3.3rem, 8vw, 7.2rem); line-height: .94; }
-h2 { font-size: clamp(2rem, 4vw, 3.3rem); line-height: 1.08; }
+h1, h2 { color: var(--ink); font-family: var(--display); font-weight: 400; }
+h1 { font-size: 40px; line-height: 1; letter-spacing: -.015em; }
+h2 { font-size: 30px; line-height: 1.2; letter-spacing: -.02em; }
 em { font-weight: 400; }
-.eyebrow, .section-label > span, .hero-meta li > span, .art-caption, .art-note, .breadcrumb, .placeholder-note > span { font: 500 .65rem/1.4 var(--meta); letter-spacing: .08em; text-transform: uppercase; }
+.eyebrow, .section-label > span, .hero-meta li > span, .art-caption, .art-note, .breadcrumb, .placeholder-note > span { font: 400 12px/1.5 var(--meta); letter-spacing: 0; }

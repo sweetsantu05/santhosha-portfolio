@@ -1,16 +1,19 @@
 export const profile = {
   name: 'Santhosha Mohananda',
-  title: 'Early-career Software Engineer',
+  title: 'Early-career software engineer',
   location: 'Bengaluru, India',
-  education: 'MCA graduate, 2025',
-  role: 'Software Development Apprentice',
-  employer: 'Wise Work',
+  education: 'MCA graduate · December 2024',
+  availability: 'Available for full-time software engineering opportunities',
+  formerRole: 'Software Development Apprentice',
+  formerEmployer: 'Wise Work',
+  formerPeriod: 'November 2025 – November 2026',
   github: 'https://github.com/sweetsantu05',
   linkedin: 'https://www.linkedin.com/in/santhosha-mohananda-1a1717241/',
-  email: '',
+  email: 'santoshseadam2323@gmail.com',
+  resume: '',
   technologies: ['Java', 'JavaScript', 'TypeScript', 'Python', 'C#', '.NET', 'React', 'Spring Boot', 'FastAPI', 'SQL', 'PostgreSQL', 'Docker', 'Playwright', 'Selenium'],
-  introduction: 'I build software across backend systems, frontend interfaces, and automation.',
-  aboutPreview: 'I’m an early-career software engineer and MCA graduate (2025), interested in how useful interfaces, dependable APIs, and careful testing come together.',
+  introduction: 'I build backend systems, useful interfaces, and automation.',
+  aboutPreview: 'I’m an early-career software engineer and MCA graduate (December 2024), interested in how useful interfaces, dependable APIs, and careful testing come together.',
 }
 
 export const pageContent = {

@@ -45,6 +45,7 @@ async function revealSections(page) {
 
 try {
   const context = await browser.newContext({ reducedMotion: 'no-preference' })
+  await context.grantPermissions(['clipboard-read', 'clipboard-write'], { origin: baseUrl })
   const page = await context.newPage()
   page.on('pageerror', (error) => errors.push(error.message))
   page.on('console', (message) => { if (message.type() === 'error') errors.push({ text: message.text(), url: message.location().url }) })
@@ -58,9 +59,9 @@ try {
       const heading = document.querySelector('h1')
       const artwork = document.querySelector('.goldfish-stage')
       const nav = document.querySelector('.primary-nav')
-      const fish = document.querySelector('.fish-body')
+      const artSlot = document.querySelector('.goldfish-image')
       const stageBox = artwork?.getBoundingClientRect()
-      const fishBox = fish?.getBoundingClientRect()
+      const slotBox = artSlot?.getBoundingClientRect()
       const postcardBox = document.querySelector('.postcard-entry')?.getBoundingClientRect()
       const avatarBox = document.querySelector('.profile-avatar')?.getBoundingClientRect()
       const frameBox = document.querySelector('.site-shell')?.getBoundingClientRect()
@@ -72,7 +73,9 @@ try {
         headingFits: !heading || heading.scrollWidth <= heading.clientWidth + 1,
         artworkFits: !stageBox || (stageBox.left >= -1 && stageBox.right <= window.innerWidth + 1),
         navFits: !nav || nav.scrollWidth <= nav.clientWidth + 1,
-        fishFitsArtwork: !stageBox || !fishBox || (fishBox.left >= stageBox.left - 1 && fishBox.right <= stageBox.right + 1 && fishBox.top >= stageBox.top - 1 && fishBox.bottom <= stageBox.bottom + 1),
+        artworkSlotFits: !stageBox || !slotBox || (slotBox.left >= stageBox.left - 1 && slotBox.right <= stageBox.right + 1 && slotBox.top >= stageBox.top - 1 && slotBox.bottom <= stageBox.bottom + 1),
+        artAspect: stageBox ? +(stageBox.width / stageBox.height).toFixed(2) : null,
+        goldfishImageLoaded: artSlot instanceof HTMLImageElement && artSlot.complete && artSlot.naturalWidth > 0 && new URL(artSlot.currentSrc).pathname === '/artwork/goldfish-reference-canvas.png',
         postcardPosition: postcardBox ? { x: Math.round(postcardBox.x), y: Math.round(postcardBox.y) } : null,
         avatarFits: !avatarBox || (avatarBox.left >= -1 && avatarBox.right <= window.innerWidth + 1),
         frame: frameBox ? { x: Math.round(frameBox.x), width: Math.round(frameBox.width), centered: Math.abs(frameBox.left + frameBox.width / 2 - window.innerWidth / 2) <= 1 } : null,
@@ -83,7 +86,8 @@ try {
     assert.equal(result.headingFits, true, `Heading clipped at ${viewport.name}`)
     assert.equal(result.artworkFits, true, `Artwork overflow at ${viewport.name}`)
     assert.equal(result.navFits, true, `Navigation overflow at ${viewport.name}`)
-    assert.equal(result.fishFitsArtwork, true, `Goldfish clipped at ${viewport.name}`)
+    assert.equal(result.artworkSlotFits, true, `Artwork image clipped at ${viewport.name}`)
+    assert.equal(result.goldfishImageLoaded, true, 'Authorized local goldfish artwork did not load at ' + viewport.name)
     assert.equal(result.avatarFits, true, 'Avatar escaped viewport at ' + viewport.name)
     assert.equal(result.frame?.centered, true, `Site frame is not centered at ${viewport.name}`)
     assert.match(result.headingText, /Santhosha\s+Mohananda/)
@@ -105,7 +109,8 @@ try {
   await page.keyboard.press('Enter')
   assert.equal(await firstQuestion.getAttribute('aria-expanded'), 'true', 'Question did not open')
   assert.equal(await firstAnswer.getAttribute('aria-hidden'), 'false', 'Answer did not become available')
-  await firstAnswer.waitFor({ state: 'visible' })
+  assert.ok((await firstAnswer.innerText()).length > 0, 'Answer text was not available to assistive technology')
+  assert.equal(await page.locator('.avatar-speech').innerText(), await firstAnswer.innerText(), 'Q&A answer did not trigger the avatar speech')
   await page.screenshot({ path: join(screenshotDirectory, 'home-qa-open-390x844.png') })
   await page.keyboard.press('Space')
   assert.equal(await firstQuestion.getAttribute('aria-expanded'), 'false', 'Question did not close')
@@ -121,11 +126,10 @@ try {
   const artwork = page.locator('.goldfish-stage')
   await artwork.scrollIntoViewIfNeeded()
   const artBox = await artwork.boundingBox()
-  assert.ok(artBox, 'Goldfish artwork is not laid out')
-  await artwork.dispatchEvent('pointermove', { pointerType: 'mouse', clientX: artBox.x + artBox.width * .5, clientY: artBox.y + artBox.height * .52 })
-  await page.waitForTimeout(650)
-  const fishTransform = await page.locator('.fish-group').evaluate((element) => getComputedStyle(element).transform)
-  assert.notEqual(fishTransform, 'none', 'Pointer movement did not transform the fish')
+  assert.ok(artBox, 'Featured artwork is not laid out')
+  assert.equal(await page.locator('.goldfish-image').evaluate(image => image.complete && image.naturalWidth === 720), true, 'Authorized local artwork was not loaded at its original 720px canvas width')
+  const expectedAspect = (await page.evaluate(() => innerWidth)) < 560 ? 2 : 3
+  assert.ok(Math.abs(artBox.width / artBox.height - expectedAspect) < .05, 'Artwork slot aspect ratio differs from the reference')
 
   const avatar = page.locator('.profile-avatar')
   await avatar.scrollIntoViewIfNeeded()
@@ -133,7 +137,7 @@ try {
   assert.ok(avatarBox, 'Profile avatar is not laid out')
   await page.mouse.move(avatarBox.x + avatarBox.width * .8, avatarBox.y + avatarBox.height * .45)
   await page.waitForTimeout(400)
-  const eyeTransform = await avatar.locator('.avatar-pupil').first().evaluate((element) => getComputedStyle(element).transform)
+  const eyeTransform = await avatar.locator('.me-pupil').first().evaluate((element) => getComputedStyle(element).transform)
   assert.notEqual(eyeTransform, 'none', 'Avatar eyes did not track the pointer')
   assert.equal(await avatar.getAttribute('data-expression'), 'curious', 'Pointer approach did not set the curious expression')
   assert.equal(await page.locator('.avatar-speech').innerText(), 'curious?', 'Context speech bubble did not appear')
@@ -145,6 +149,9 @@ try {
   assert.equal(await avatar.getAttribute('data-expression'), 'surprised', 'Rapid repeat click did not set the surprised expression')
   assert.equal(await page.locator('.avatar-speech').innerText(), 'oh, hi.', 'Rapid click speech bubble was incorrect')
   await page.waitForFunction(() => document.querySelector('.profile-avatar')?.hasAttribute('data-blinking'), { timeout: 10000 })
+
+  await page.getByRole('button', { name: 'Copy email address' }).click()
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'santoshseadam2323@gmail.com', 'Email copy button copied the wrong address')
 
   const pileItem = page.locator('.pile-object').first()
   await pileItem.scrollIntoViewIfNeeded()
@@ -173,7 +180,17 @@ try {
   await page.evaluate(() => window.scrollTo(0, 0))
   await page.waitForTimeout(100)
   await page.screenshot({ path: join(screenshotDirectory, 'theme-dark-mobile-390x844.png') })
-  assert.equal(await page.locator('.audio-controls button').isDisabled(), true, 'Audio control should remain disabled without a local track')
+  const soundToggle = page.locator('.sound-toggle')
+  assert.equal(await soundToggle.isDisabled(), false, 'Global sound control is not available')
+  await soundToggle.click()
+  assert.equal(await soundToggle.getAttribute('aria-pressed'), 'false', 'Global sound toggle did not mute')
+  await soundToggle.click()
+  const cassettePlay = page.locator('.cassette-play')
+  await cassettePlay.click()
+  await page.waitForFunction(() => document.querySelector('.cassette-play')?.getAttribute('aria-pressed') === 'true', { timeout: 8000 })
+  assert.equal(await cassettePlay.getAttribute('aria-pressed'), 'true', 'Licensed cassette track did not start on user input')
+  await cassettePlay.click()
+  assert.equal(await cassettePlay.getAttribute('aria-pressed'), 'false', 'Cassette track did not pause')
   assert.equal(await page.locator('.sound-credit a').count(), 2, 'Audio attribution links are missing')
   await page.goto(`${baseUrl}/about`, { waitUntil: 'networkidle' })
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark', 'Theme did not persist across route navigation')
@@ -208,7 +225,8 @@ try {
   const reducedBox = await reducedStage.boundingBox()
   assert.ok(reducedBox, 'Goldfish artwork is not laid out with reduced motion')
   await reducedPage.mouse.move(reducedBox.x + reducedBox.width * .7, reducedBox.y + reducedBox.height * .5)
-  assert.equal(await reducedPage.locator('.fish-group').evaluate((element) => element.classList.contains('is-interacted')), true, 'Reduced-motion artwork did not respond')
+  assert.equal(await reducedPage.locator('.fish-group').count(), 0, 'Reduced-motion preview contains unauthorized fish art')
+  assert.equal(await reducedPage.locator('.goldfish-image').evaluate((element) => getComputedStyle(element).transform), 'none', 'Reduced-motion artwork image should remain static')
   await reducedContext.close()
 
   await page.goto(baseUrl, { waitUntil: 'networkidle' })
@@ -296,7 +314,7 @@ try {
   }
 
   assert.deepEqual(errors, [], `Browser console errors: ${errors.join('; ')}`)
-  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['Q&A keyboard open/close', 'pointer artwork response', 'touch artwork input', 'reduced-motion artwork response', 'avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'draggable pile pointer movement, arrow keys, and tidy-up', 'theme toggle and cross-route persistence', 'postcard disclosure', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
+  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['Q&A keyboard open/close and avatar contextual speech', 'authorized local goldfish image at desktop and mobile aspect ratios', 'original avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'copyable email contact', 'draggable pile pointer movement, arrow keys, and tidy-up', 'theme toggle and cross-route persistence', 'global sound toggle and user-initiated cassette play/pause', 'postcard disclosure with local reference artwork stamp', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
 } finally {
   await browser.close()
 }
