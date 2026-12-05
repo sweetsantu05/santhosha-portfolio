@@ -23,3 +23,13 @@ Reference inspected live: [krishnagupta.web.app](https://krishnagupta.web.app/).
 - Reference screenshots are for private comparison only and are kept in `docs/`; they are not application assets.
 - Fine-grained canvas pointer deformation and entrance/page transition timing were not established as stable requirements during inspection; no such response is claimed for the local empty artwork slot.
 - The reference canvas' interactive paint deformation is not carried over by the static local image export. Resume remains unavailable because its file has not been provided.
+
+## Phase 3: About and Work
+
+The live `/about` and `/work` references were inspected in light and dark themes at desktop and mobile sizes. Captures and interaction states are stored in [`phase3-qa/reference/`](phase3-qa/reference/). Both pages use the same 720px site frame, 56px global header, Instrument Serif headings, Geist body text, Geist Mono metadata, narrow editorial copy, fine dotted dividers, and the shared theme control.
+
+The About page follows the reference's breadcrumb and title block, compact narrative section, labeled right-now rows, education row, and human-page link. The original animated local profile illustration is reused in the mobile title block. Santhosha's email has a copy-to-clipboard action. Testimonials are not shown because no authentic testimonials were supplied. Education is limited to the confirmed MCA and completion date.
+
+The Work page follows the reference's introduction, experience heading, dated role, expandable quick summary, progressive long-version details, selected project list, and toolkit. The apprenticeship is marked completed (November 2025–November 2026). Project schematics are explicitly labeled conceptual rather than screenshots. No company logo, employee screenshots, or unsupported outcome metrics were added. Projects remain linked to their existing case-study routes and GitHub repositories; the case-study routes themselves were not expanded.
+
+`npm run test:phase3` checks About and Work at 320, 360, 375, 390, 430, 768, 1024, 1366, 1440, and 1920px in light and dark themes, tests email copy and Work disclosures, and captures desktop/mobile page screenshots under `docs/phase3-qa/`. `npm run test:home` separately checks for homepage regressions.

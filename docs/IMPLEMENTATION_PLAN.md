@@ -1,4 +1,4 @@
-# Phase 1 implementation
+# Portfolio implementation status
 
 ## Architecture
 
@@ -13,7 +13,7 @@ Node.js LTS 26.13.1 and npm 11.20.0 were installed during setup. `npm install` c
 
 ## Routes
 
-`/`, `/about`, `/work`, `/case-studies`, `/case-studies/ai-developer-platform`, `/case-studies/incident-management`, and `/human` are registered. A fallback page handles unknown paths. The non-home routes are intentional page placeholders for the later content phase.
+`/`, `/about`, `/work`, `/case-studies`, `/case-studies/ai-developer-platform`, `/case-studies/incident-management`, and `/human` are registered. The homepage and shared shell are implemented. About and Work now contain the verified Phase 3 content. Case study index/detail pages and Human remain placeholders for their own phases.
 
 ## Shared components
 
@@ -21,20 +21,18 @@ Node.js LTS 26.13.1 and npm 11.20.0 were installed during setup. `npm install` c
 
 ## Verification
 
-`npm run typecheck` passed. `npm run build` passed and produced the static Vite bundle. The built preview returned HTTP 200 for each of the seven configured route paths. Visual browser inspection of the local app remains to be done; the available page reader only inspected the external reference text.
+TypeScript and production build pass. Browser QA scripts are `npm run test:home` and `npm run test:phase3`; see `docs/HOMEPAGE_QA.md`, `docs/PHASE_3_COMPLETION.md`, and `docs/phase3-qa/` for recorded coverage and captures.
 
 ## Design system
 
-Tokens live in `src/styles/tokens.css`; reset/layout and reduced-motion rules are in `global.css`; type defaults are in `typography.css`. The visual direction uses a warm off-white canvas, charcoal text, muted gray metadata, restrained rust accent, serif display type, and fine dividers. System fonts avoid unlicensed font redistribution.
+Tokens live in `src/styles/tokens.css`; reset/layout and reduced-motion rules are in `global.css`; type defaults are in `typography.css`. The visual direction uses a warm off-white canvas, charcoal text, muted gray metadata, restrained rust accent, local licensed fonts, serif display type, and fine dividers.
 
 ## GSAP organization
 
 `src/animations/gsap.ts` registers ScrollTrigger once and exports a reduced-motion helper. Phase one intentionally does not add timeline behavior or artwork physics. Component-scoped `useGSAP` can be introduced when those interactions are implemented.
 
-## Remaining work
+## Phase 3 boundaries
 
-- Install Node.js/npm, install packages, generate the lockfile, and run typecheck/build.
-- Verify direct navigation, keyboard interactions, browser console, and responsive layouts in a real browser.
-- Refine reference fidelity with visual comparison and verified local assets.
-- Populate About, Work, case studies, and Human pages using confirmed user content.
-- Add scoped GSAP interactions, artwork, and drag behavior in their later phases.
+- About and Work content is based on verified user-provided career details and inspected public project repositories.
+- Missing personal detail (college name, GPA, certificates, testimonials), company logo, and employee media remain omitted because none was supplied or authorized.
+- Case-study and Human page work remains outside Phase 3.
