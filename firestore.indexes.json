@@ -1,0 +1,11 @@
+{
+  "indexes": [{
+    "collectionGroup": "postcards",
+    "queryScope": "COLLECTION",
+    "fields": [
+      { "fieldPath": "moderationStatus", "order": "ASCENDING" },
+      { "fieldPath": "createdAt", "order": "DESCENDING" }
+    ]
+  }],
+  "fieldOverrides": []
+}

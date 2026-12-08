@@ -656,9 +656,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 20,
-        "y": 383,
-        "width": 390,
+        "x": 19,
+        "y": 361,
+        "width": 392,
         "height": 313
       }
     },
@@ -757,9 +757,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 20,
-        "y": 383,
-        "width": 350,
+        "x": 19,
+        "y": 406,
+        "width": 352,
         "height": 313
       }
     },
@@ -858,9 +858,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 20,
-        "y": 383,
-        "width": 335,
+        "x": 19,
+        "y": 406,
+        "width": 337,
         "height": 313
       }
     },
@@ -959,9 +959,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 15,
-        "y": 379,
-        "width": 330,
+        "x": 14,
+        "y": 402,
+        "width": 332,
         "height": 310
       }
     },
@@ -1060,9 +1060,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 15,
-        "y": 400,
-        "width": 290,
+        "x": 14,
+        "y": 402,
+        "width": 292,
         "height": 310
       }
     },
@@ -1666,9 +1666,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 20,
-        "y": 383,
-        "width": 390,
+        "x": 19,
+        "y": 361,
+        "width": 392,
         "height": 313
       }
     },
@@ -1767,9 +1767,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 20,
-        "y": 383,
-        "width": 350,
+        "x": 19,
+        "y": 406,
+        "width": 352,
         "height": 313
       }
     },
@@ -1868,9 +1868,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 20,
-        "y": 383,
-        "width": 335,
+        "x": 19,
+        "y": 406,
+        "width": 337,
         "height": 313
       }
     },
@@ -1969,9 +1969,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 15,
-        "y": 379,
-        "width": 330,
+        "x": 14,
+        "y": 402,
+        "width": 332,
         "height": 310
       }
     },
@@ -2070,9 +2070,9 @@
       "navigationFits": true,
       "postcardFits": true,
       "postcardCard": {
-        "x": 15,
-        "y": 400,
-        "width": 290,
+        "x": 14,
+        "y": 402,
+        "width": 292,
         "height": 310
       }
     }

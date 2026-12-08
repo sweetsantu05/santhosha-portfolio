@@ -19,6 +19,7 @@ desktop.ini
 .vscode/
 
 coverage/
+.tsbuildinfo/
 *.tmp
 *.bak
 design-references/IMG_9112.jpeg

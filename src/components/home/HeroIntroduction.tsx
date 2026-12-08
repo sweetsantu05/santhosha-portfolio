@@ -60,22 +60,22 @@ export default function HeroIntroduction() {
     }
   }
 
-  return <section className="hero-introduction" aria-label="Profile summary" data-home-reveal>
+  return <section className="hero-introduction" aria-label="Profile summary">
     <div className="profile-intro-row">
       <ProfileAvatar />
-      <div className="profile-title-block">
+      <div className="profile-title-block" data-reveal data-reveal-delay="0.08">
         <h1 id="home-title">Santhosha Mohananda</h1>
         <p className="hero-lede"><span>{profile.title}</span><span aria-hidden="true"> · </span>{profile.introduction}</p>
       </div>
     </div>
-    <div className="profile-facts" aria-label="Profile details">
+    <div className="profile-facts" aria-label="Profile details" data-reveal data-reveal-delay="0.16">
       <p className="profile-fact" aria-label={profile.availability}><Icon kind="work"/><span>available for full-time roles</span></p>
       <p className="profile-fact"><Icon kind="clock"/><span className="visually-hidden">Bengaluru time</span><BengaluruClock/></p>
       <p className="profile-fact"><Icon kind="pin"/><span>{profile.location}</span></p>
       <p className="profile-fact profile-email-fact"><Icon kind="email"/><a className="profile-email" href={`mailto:${profile.email}`}>{profile.email}</a><button className="copy-email-button" type="button" aria-label="Copy email address" title={emailCopied ? 'Copied' : 'Copy email address'} onClick={copyEmail}><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="10" height="11" rx="1.5"/><path d="M13 6V4.5A1.5 1.5 0 0 0 11.5 3h-7A1.5 1.5 0 0 0 3 4.5v8A1.5 1.5 0 0 0 4.5 14H7"/></svg></button><span className="visually-hidden" aria-live="polite">{emailCopied ? 'Email address copied' : ''}</span></p>
       <p className="profile-fact"><Icon kind="education"/><span>{profile.education}</span></p>
     </div>
-    <div className="profile-action-row">
+    <div className="profile-action-row" data-reveal data-reveal-delay="0.24">
       <nav className="profile-socials" aria-label="Profile links">
         <a className="profile-pill" href={profile.github} target="_blank" rel="noreferrer"><Icon kind="github"/>github</a>
         <a className="profile-pill" href={profile.linkedin} target="_blank" rel="noreferrer"><Icon kind="linkedin"/>linkedin</a>

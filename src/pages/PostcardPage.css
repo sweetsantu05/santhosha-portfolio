@@ -34,19 +34,23 @@
 .postcard-error { min-height: 19px; margin: 6px 0 0; color: #9f4b37; font: 400 12px/1.5 var(--sans); }
 .postcard-error:not(.is-visible) { visibility: hidden; }
 .postcard-submit-row { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
-.post-it-button,.draft-fallback button { min-height: 42px; display: inline-flex; align-items: center; gap: 12px; padding: 0 16px; border: 1px solid var(--line); background: var(--paper); color: var(--body); cursor: pointer; font: 400 13px/1 var(--sans); transition: border-color var(--duration) var(--ease), color var(--duration) var(--ease), background-color var(--duration) var(--ease); }
-.post-it-button:hover,.draft-fallback button:hover { border-color: var(--grid-line); background: var(--paper-deep); color: var(--ink); }
+.post-it-button { min-height: 42px; display: inline-flex; align-items: center; gap: 12px; padding: 0 16px; border: 1px solid var(--line); background: var(--paper); color: var(--body); cursor: pointer; font: 400 13px/1 var(--sans); transition: border-color var(--duration) var(--ease), color var(--duration) var(--ease), background-color var(--duration) var(--ease); }
+.post-it-button:hover:not(:disabled) { border-color: var(--grid-line); background: var(--paper-deep); color: var(--ink); }
+.post-it-button:disabled { cursor: wait; opacity: .65; }
 .post-it-button span,.postcard-back-link span,.open-email-link span { color: #a85d47; }
-.open-email-link { color: var(--body); font: 400 12px/1.6 var(--sans); text-underline-offset: 3px; }
-.open-email-link:hover { color: var(--ink); }
-.draft-fallback { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; color: var(--muted); font: 400 11px/1.5 var(--meta); }
-.draft-fallback p { margin: 0; }
-.draft-fallback button { min-height: 30px; padding-inline: 10px; font: inherit; }
-.draft-fallback > span { flex-basis: 100%; }
+.postcard-success { max-width: 480px; color: #58765d; font: 400 12px/1.6 var(--sans); opacity: 0; transform: translateY(4px); }
+.postcard-success.is-visible { animation: postcard-stamp-in 300ms ease-out both; }
+@keyframes postcard-stamp-in { to { opacity: 1; transform: translateY(0); } }
 .postcard-mailbox { width: min(100%, 672px); display: flex; align-items: center; gap: 18px; margin: 52px auto 0; padding: 18px 0; border-top: 1px dotted var(--line); border-bottom: 1px dotted var(--line); }
 .mailbox-mark { color: var(--muted); font: 400 25px/1 var(--display); }
 .postcard-mailbox h2 { margin: 0; color: var(--ink); font: 400 25px/1.2 var(--display); }
 .postcard-mailbox p { max-width: 490px; margin: 5px 0 0; color: var(--muted); font: 400 12px/1.6 var(--sans); }
+.postcard-mailbox-content { flex: 1; min-width: 0; }
+.mailbox-cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+.mailbox-card { position: relative; min-height: 124px; padding: 17px 78px 16px 16px; border: 1px solid var(--line); background: var(--paper-deep); color: var(--body); }
+.mailbox-card p { margin: 0; color: var(--body); white-space: pre-wrap; overflow-wrap: anywhere; font: 400 14px/1.6 var(--handwriting); }
+.mailbox-card-stamp { position: absolute; top: 12px; right: 12px; width: 48px; height: 62px; transform: rotate(2deg); }
+.mailbox-card-signature { display: block; margin-top: 12px; color: var(--muted); font: 400 11px/1.4 var(--meta); }
 .postcard-back-link { width: min(100%, 672px); margin: 22px auto 0; color: var(--body); font: 400 12px/1.6 var(--sans); }
 .postcard-back-link a { text-underline-offset: 3px; }
 .postcard-back-link a:hover { color: var(--ink); }
@@ -64,6 +68,8 @@
   .postage-frame.is-on-card { width: 51px; height: 67px; }
   .postcard-signature textarea { font-size: 13px; }
   .postcard-mailbox { margin-top: 38px; }
+  .postcard-mailbox { align-items: flex-start; }
+  .mailbox-cards { grid-template-columns: 1fr; }
 }
 @media (max-width: 360px) {
   .postcard-page { padding-inline: 14px; }

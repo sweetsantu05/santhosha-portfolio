@@ -8,3 +8,14 @@
 .home-contact-links a:hover { color: var(--accent); }
 .home-contact-links a:hover span { transform: translate(3px, -3px); }
 @media (max-width: 700px) { .home-contact { padding: 1.5rem 0 2rem; } }
+.contact-email-row { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.home-contact-email { color: var(--ink); font: 400 clamp(19px, 3vw, 25px)/1.2 var(--display); text-underline-offset: 4px; }
+.contact-copy { border: 0; border-bottom: 1px solid var(--line); padding: 2px 0; background: transparent; color: var(--muted); font: 10px/1.4 var(--meta); cursor: pointer; }
+.contact-email-row > span { color: var(--muted); font: 10px/1.4 var(--meta); }
+.contact-stamp-note { margin: 0; color: var(--muted); font: 10px/1.5 var(--meta); }
+.contact-stamps { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 0 0 3px; }
+.contact-stamp { position: relative; width: 48px; height: 62px; padding: 4px; background: var(--paper-deep); box-shadow: 0 2px 6px #0002; outline: 1px dotted var(--grid-line); outline-offset: -2px; transform: rotate(var(--stamp-rotation, 0)); transition: transform 180ms ease, box-shadow 180ms ease; }
+.contact-stamp img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.contact-stamp span { position: absolute; right: 2px; bottom: 2px; color: white; text-shadow: 0 1px 2px #000; font: 7px/1 var(--meta); opacity: .8; }
+.contact-stamp:hover,.contact-stamp:focus-visible { z-index: 2; box-shadow: 0 6px 12px #0003; transform: translateY(-4px) rotate(0); }
+@media (max-width: 560px) { .contact-stamp { width: 43px; height: 56px; } }

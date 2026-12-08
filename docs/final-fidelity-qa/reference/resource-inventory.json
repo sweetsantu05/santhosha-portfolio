@@ -1,0 +1,751 @@
+{
+  "resources": [
+    {
+      "url": "https://krishnagupta.web.app/",
+      "type": "text/html; charset=utf-8",
+      "status": 200,
+      "bytes": 11671
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/06.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 104818
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/24.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 64561
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/08.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 52170
+    },
+    {
+      "url": "https://krishnagupta.web.app/motion.css",
+      "type": "text/css; charset=utf-8",
+      "status": 200,
+      "bytes": 3565
+    },
+    {
+      "url": "https://krishnagupta.web.app/site.css",
+      "type": "text/css; charset=utf-8",
+      "status": 200,
+      "bytes": 10105
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/22.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 50147
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/27.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 38667
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-192.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 8610
+    },
+    {
+      "url": "https://krishnagupta.web.app/motion.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 4122
+    },
+    {
+      "url": "https://krishnagupta.web.app/painting.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 5376
+    },
+    {
+      "url": "https://krishnagupta.web.app/pile-items.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 6262
+    },
+    {
+      "url": "https://krishnagupta.web.app/me.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 5136
+    },
+    {
+      "url": "https://krishnagupta.web.app/island.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 981
+    },
+    {
+      "url": "https://krishnagupta.web.app/stores.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 941
+    },
+    {
+      "url": "https://krishnagupta.web.app/site.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 3115
+    },
+    {
+      "url": "https://krishnagupta.web.app/sound.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 4698
+    },
+    {
+      "url": "https://krishnagupta.web.app/work.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 2828
+    },
+    {
+      "url": "https://krishnagupta.web.app/quotes.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 1682
+    },
+    {
+      "url": "https://krishnagupta.web.app/previews.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 971
+    },
+    {
+      "url": "https://krishnagupta.web.app/pile.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 13235
+    },
+    {
+      "url": "https://krishnagupta.web.app/loader.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 858
+    },
+    {
+      "url": "https://krishnagupta.web.app/logos/ambitio.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 9138
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 29315
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 31152
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 10531
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 11856
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 22447
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 40372
+    },
+    {
+      "url": "https://krishnagupta.web.app/logos/nestafar.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 11207
+    },
+    {
+      "url": "https://krishnagupta.web.app/logos/flutteryourway.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 5061
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/me.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 87596
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-l.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 837
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-r.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 1186
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-32.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 2149
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/me-dark.svg",
+      "type": "image/svg+xml",
+      "status": 200,
+      "bytes": 10978
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-l-dark.svg",
+      "type": "image/svg+xml",
+      "status": 200,
+      "bytes": 226
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-r-dark.svg",
+      "type": "image/svg+xml",
+      "status": 200,
+      "bytes": 259
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-192.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 8610
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/02.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 83936
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/03.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 103657
+    },
+    {
+      "url": "https://krishnagupta.web.app/v1/preview.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 26034
+    },
+    {
+      "url": "https://krishnagupta.web.app/vendor/matter.min.js",
+      "type": "text/javascript; charset=utf-8",
+      "status": 200,
+      "bytes": 22718
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-192.png",
+      "type": "image/png",
+      "status": 200,
+      "bytes": 8610
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/02.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 83936
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/03.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 103657
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/06.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 104818
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/24.jpg",
+      "type": "image/jpeg",
+      "status": 200,
+      "bytes": 64561
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/me.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 87596
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-l.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 837
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-r.webp",
+      "type": "image/webp",
+      "status": 200,
+      "bytes": 1186
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/me-dark.svg",
+      "type": "image/svg+xml",
+      "status": 200,
+      "bytes": 10978
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-l-dark.svg",
+      "type": "image/svg+xml",
+      "status": 200,
+      "bytes": 226
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-r-dark.svg",
+      "type": "image/svg+xml",
+      "status": 200,
+      "bytes": 259
+    }
+  ],
+  "painting": [
+    {
+      "caption": "goldfish",
+      "count": "01 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AezdB3xUVfo3"
+    },
+    {
+      "caption": "goldfish",
+      "count": "01 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Aaz9CbR1SXYW"
+    },
+    {
+      "caption": "goldfish",
+      "count": "01 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AZz9B6CtSXbX"
+    },
+    {
+      "caption": "peacock feather",
+      "count": "02 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Abz927d1y3YX"
+    },
+    {
+      "caption": "peacock feather",
+      "count": "02 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Aaz92bN9S1Lf"
+    },
+    {
+      "caption": "krishna, with his flute",
+      "count": "03 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Abz9CbAtzXYW"
+    },
+    {
+      "caption": "krishna, with his flute",
+      "count": "03 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Aaz9efRuzXLX"
+    },
+    {
+      "caption": "moon and vines",
+      "count": "04 / 04",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AbT9CbgtS3YW"
+    }
+  ],
+  "footer": {
+    "text": " studies\nnestafar\n\nflutter intern\n\noct – dec '24\n\nnestafar was one of those places where there were no long chains of approvals. i worked directly with the ceo and cto on onboarding, pre check-in, and tourism features, and got to see how product decisions were made from the very beginning.\n\ni liked that no feature was ever built just because someone asked for it. there was always a discussion around why we were building it, whether it solved the right problem, and if there was a simpler way to do it. i still find myself thinking that way today.\n\nplay store\napp store\n\nflutter your way\n\nflutter & qa intern\n\nsep – oct '24\n\nprobably the only role where i spent as much time breaking the app as building it. worked on flutter features, localization, and accessibility, while manually testing the application and helping fix more than 150 issues during development.\n\ni still think that experience made me a better developer. once you've spent enough time hunting bugs, you stop writing code that only works in the ideal scenario.\n\nflutteryourway.com\n\nall my work\nwhat people say\n1 / 9\nhe quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio\nfull words on linkedin\nsay hi\n\ni'm always up for a conversation, about work or ideas or something completely unrelated.\n\ne.krishnagupta@gmail.com\n\nor pick a stamp, and send me a postcard. sign it if you like.\n\ndone for the day? go do something fun :)\n\nread the human side\n\nmy “maybe i’ll use this someday” pile\n\ndrag it, throw it, tidy up\n\nmix, side a\nXII\n\n© 2026 krishna gupta · bengaluru \n1\n9\n:\n2\n2\n:\n1\n3\n · the old site\n\npsst, this is a flutter dev's site. press r\n\ncassette song: local forecast by kevin macleod, edited · cc by 4.0\n\nsound on\n\n2.6×",
+    "sections": [
+      {
+        "cls": "profile",
+        "text": "krishna gupta\n\nmobile engineer with an artist’s eye",
+        "rect": {
+          "x": 360,
+          "y": -2258,
+          "w": 720,
+          "h": 130
+        }
+      },
+      {
+        "cls": "sec",
+        "text": "about\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, ",
+        "rect": {
+          "x": 360,
+          "y": -1964,
+          "w": 720,
+          "h": 320.25
+        }
+      },
+      {
+        "cls": "sec",
+        "text": "experience\nambitio\nworking\n\nmobile engineer\n\nbengaluru\npresent\n\ntl;dr\nkrishna\nonline\n\nlead",
+        "rect": {
+          "x": 360,
+          "y": -1611.75,
+          "w": 720,
+          "h": 1284.59375
+        }
+      },
+      {
+        "cls": "sec",
+        "text": "what people say\n1 / 9\nhe quickly took strong ownership of the mobile app and consistently ",
+        "rect": {
+          "x": 360,
+          "y": -295.15625,
+          "w": 720,
+          "h": 268
+        }
+      },
+      {
+        "cls": "sec",
+        "text": "say hi\n\ni'm always up for a conversation, about work or ideas or something completely unre",
+        "rect": {
+          "x": 360,
+          "y": 4.84375,
+          "w": 720,
+          "h": 309.140625
+        }
+      }
+    ],
+    "items": [
+      {
+        "id": "book",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"book\" style=\"width: 72px; height: 51.84px; transform-origin: 36px 25.92px; transform: translate3d(406.4px, 269.9px, 0px) rotate(-0.1132rad);\"><svg viewBox=\"0 0 100 72\" width=\"100\" height=\"72\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4 L92 4 C94 4 95 5 95 7 L95 66 C95 68 94 69 92 69 L4 69 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.2\"></path><path d=\"M2 3 L13 3 L13 70 L2 70 Z\" fill=\"",
+        "rect": {
+          "x": 763.7025146484375,
+          "y": 724.0775146484375,
+          "w": 77.39361572265625,
+          "h": 59.62939453125
+        }
+      },
+      {
+        "id": "cassette",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"cassette\" style=\"width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(154.8px, 261.1px, 0px) rotate(0.4303rad);\"><svg viewBox=\"0 0 112 70\" width=\"112\" height=\"70\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3 L109 3 C111 3 112 4 112 6 L112 66 C112 68 111 69 109 69 L3 69 C1 69 0 68 0 66 L0 6 C0 4 1 3 3 3 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\">",
+        "rect": {
+          "x": 507.9674377441406,
+          "y": 704.6561279296875,
+          "w": 94.29537963867188,
+          "h": 79.42926025390625
+        }
+      },
+      {
+        "id": "camera",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"camera\" style=\"width: 77.76px; height: 57.6px; transform-origin: 38.88px 28.8px; transform: translate3d(320px, 236.9px, 0px) rotate(0.7931rad);\"><svg viewBox=\"0 0 108 80\" width=\"108\" height=\"80\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M62 14 L104 14 L104 76 L62 76 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.2\"></path><path d=\"M66 20 L100 20 L100 70 L66 70 Z\" stroke-width=\"0.5\"></path>",
+        "rect": {
+          "x": 671.083740234375,
+          "y": 675.86767578125,
+          "w": 95.58990478515625,
+          "h": 95.80938720703125
+        }
+      },
+      {
+        "id": "nokia",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"nokia\" style=\"width: 33.12px; height: 72px; transform-origin: 16.56px 36px; transform: translate3d(259.9px, 177.8px, 0px) rotate(0.8023rad);\"><svg viewBox=\"0 0 46 100\" width=\"46\" height=\"100\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4 C16 1.5 30 1.5 38 4 C42 5.3 43 9 42.6 14 L41 44 C40.6 50 41.6 56 42.4 64 L43 88 C43 93 39 96 34 96 L12 96 C7 96 3 93 3 88 L3.6 64 C4.4 56 5.4 50 5 44",
+        "rect": {
+          "x": 599.0674438476562,
+          "y": 634.9501953125,
+          "w": 74.7777099609375,
+          "h": 73.84820556640625
+        }
+      },
+      {
+        "id": "watch",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"watch\" style=\"width: 48.96px; height: 56.16px; transform-origin: 24.48px 33.12px; transform: translate3d(119.9px, 131.5px, 0px) rotate(0.7354rad);\"><svg viewBox=\"0 0 68 78\" width=\"68\" height=\"78\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"34\" cy=\"8\" r=\"5.4\" stroke-width=\"1.3\"></circle><circle cx=\"34\" cy=\"8\" r=\"3.2\" stroke-width=\"0.6\"></circle><path d=\"M30 12.5 h8 v4.2 h-8 Z\" fill=\"va",
+        "rect": {
+          "x": 470.77191162109375,
+          "y": 581.71435546875,
+          "w": 73.97613525390625,
+          "h": 74.4852294921875
+        }
+      },
+      {
+        "id": "duck",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"duck\" style=\"width: 51.84px; height: 44.64px; transform-origin: 25.92px 22.32px; transform: translate3d(3.6px, 60.8px, 0px) rotate(0.3712rad);\"><svg viewBox=\"0 0 72 62\" width=\"72\" height=\"62\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 38 Q6 59 34 60 Q62 60 64 42 Q66 30 53 30 Q44 30 40 34 Q30 28 20 30 Q8 32 8 38 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.2\"></path><path d=\"M14 36 Q16 ",
+        "rect": {
+          "x": 357.2745666503906,
+          "y": 510.9962158203125,
+          "w": 64.48526000976562,
+          "h": 60.385498046875
+        }
+      },
+      {
+        "id": "chai",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"chai\" style=\"width: 33.12px; height: 43.2px; transform-origin: 16.56px 21.6px; transform: translate3d(53px, 14.2px, 0px) rotate(-0.017rad);\"><svg viewBox=\"0 0 46 60\" width=\"46\" height=\"60\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6 L42 6 L37.6 55 C37.4 57 36.4 58 34.4 58 L11.6 58 C9.6 58 8.6 57 8.4 55 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\"></path><ellipse cx=\"23\" cy=\"6\" rx=\"",
+        "rect": {
+          "x": 412.63519287109375,
+          "y": 471.9999084472656,
+          "w": 33.8387451171875,
+          "h": 43.744110107421875
+        }
+      },
+      {
+        "id": "hourglass",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"hourglass\" style=\"width: 40.32px; height: 63.36px; transform-origin: 20.16px 31.68px; transform: translate3d(257.1px, -17.2px, 0px) rotate(0.2295rad);\"><svg viewBox=\"0 0 56 88\" width=\"56\" height=\"88\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4 L52 4 L52 11 L4 11 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\"></path><path d=\"M4 77 L52 77 L52 84 L4 84 Z\" fill=\"var(--pile-fill)\" stroke-",
+        "rect": {
+          "x": 610.421875,
+          "y": 437.12255859375,
+          "w": 53.669189453125,
+          "h": 70.86883544921875
+        }
+      },
+      {
+        "id": "feather",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"feather\" style=\"width: 44.64px; height: 108px; transform-origin: 22.32px 54px; transform: translate3d(309.3px, -85.8px, 0px) rotate(0.4234rad);\"><svg viewBox=\"0 0 62 150\" width=\"62\" height=\"150\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M31 148 C30.4 110 30.2 60 30.6 22\" stroke-width=\"1.1\"></path><path d=\"M30.5 128 C26.27 126 22.04 123 19.92 120 M30.5 128 C34.73 126 38.96 123 41.08 120",
+        "rect": {
+          "x": 649.0843505859375,
+          "y": 367.8760070800781,
+          "w": 85.0576171875,
+          "h": 116.79806518554688
+        }
+      },
+      {
+        "id": "flute",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"flute\" style=\"width: 152.64px; height: 11.52px; transform-origin: 76.32px 5.76px; transform: translate3d(80.5px, 16.4px, 0px) rotate(-0.4455rad);\"><svg viewBox=\"0 0 212 16\" width=\"212\" height=\"16\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3.2 L207 3.2 C209.6 3.2 209.6 12.8 207 12.8 L3 12.8 C.6 12.8 .6 3.2 3 3.2 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1\"></path><path d=\"M72 3.2 v9.6",
+        "rect": {
+          "x": 445.4671630859375,
+          "y": 442.1598205566406,
+          "w": 142.6903076171875,
+          "h": 76.15914916992188
+        }
+      },
+      {
+        "id": "nautilus",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"nautilus\" style=\"width: 45.36px; height: 35.28px; transform-origin: 22.68px 17.64px; transform: translate3d(70.3px, -53.1px, 0px) rotate(0.0549rad);\"><svg viewBox=\"0 0 63 49\" width=\"63\" height=\"49\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M34.71 30.38 L34.83 31.17 L34.9 31.98 L34.9 32.81 L34.85 33.64 L34.74 34.48 L34.57 35.32 L34.34 36.16 L34.04 36.99 L33.69 37.81 L33.27 38.61 L32.79 ",
+        "rect": {
+          "x": 429.36700439453125,
+          "y": 403.76019287109375,
+          "w": 47.22613525390625,
+          "h": 37.70147705078125
+        }
+      },
+      {
+        "id": "magnifier",
+        "html": "<div class=\"pile-item in\" data-pile-item=\"magnifier\" title=\"click to inspect · drag to throw\" style=\"width: 83.52px; height: 38.88px; transform-origin: 41.76px 19.44px; transform: translate3d(332.1px, -36.8px, 0px) rotate(-0.5864rad);\"><svg viewBox=\"0 0 116 54\" width=\"116\" height=\"54\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M50 24 L58 22 L58 32 L50 30 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1\"></path><path d=\"M58 23 C80 23.",
+        "rect": {
+          "x": 688.319091796875,
+          "y": 401.419677734375,
+          "w": 91.075439453125,
+          "h": 78.59515380859375
+        }
+      },
+      {
+        "id": "tripod",
+        "html": "<div class=\"pile-item\" data-pile-item=\"tripod\" style=\"width: 50.4px; height: 108px; transform-origin: 25.2px 60.338px;\"><svg viewBox=\"0 0 70 150\" width=\"70\" height=\"150\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M34 55 L36 55 L36.6 145 L33.4 145 Z\" fill=\"var(--pile-fill)\" stroke-width=\"0.9\"></path><path d=\"M29 53 L32.5 55 L9.5 144 L5 143 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\"></path><path d=\"M15.8 99 L20.9 101.2 M14.8 1",
+        "rect": {
+          "x": 360,
+          "y": 458.078125,
+          "w": 50.390625,
+          "h": 108
+        }
+      }
+    ],
+    "me": [
+      {
+        "html": "<div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -1.276deg;\">\n                <img class=\"me-base\" src=\"https://krishnagupta.web.app/me/me.webp\" alt=\"\" draggable=\"false\" decoding=\"async\">\n                <img class=\"me-brow me-brow-l\" src=\"https://krishnagupta.web.app/me/brow-l.webp\" alt=\"\" draggable=\"false\" decoding=\"async\">\n                <img class=\"me-brow me-brow-r\" src=\"https://krishnagupta.web.app/me/brow-r.webp\" alt=\"\" draggable=\"false\" decoding=\"async\">\n                <svg class=\"me-face\" viewBox=\"0 0 1254 1254\" aria-hidden=\"true\">\n                    <defs>\n                        <clipPath id=\"me1-l\"><path d=\"M413.5 523.2 L420.5 519.6 L427.5 516.5 L434.5 513.8 L441.5 511.5 L448.5 509.6 L455.5 508.1 L462.5 507.1 L469.5 506.4 L476.5 506.2 L483.5 506.4 L490.5 507.0 L497.5 508.0 L504.5 509.4 L511.5 511.2 L518.5 513.5 L525.5 516.2 L532.5 519.3 L539.5 522.8 L546.5 526.7 L553.5 531.0 L553.5 603.5 L413.5 603.5 Z\"></path></clipPath>\n                        <clipPath id=\"me1-r\"><path d=\"M583.0 508.9 L590.0 506.6 L597.0 504.5 L604.0 502.8 L611.0 501.3 L618.0 500.1 L625.0 499.2 L632.0 498.6 L639.0 498.3 L646.0 498.2 L653.0 498.4 L660.0 498.9 L667.0 499.7 L674.0 500.8 L681.0 502.2 L688.0 503.8 L695.0 505.7 L702.0 508.0 L709.0 510.5 L716.0 513.2 L723.0 516.3 L723 594 L583 594 Z\"></path></clipPath>\n                        <radialGradient id=\"me1-blush\">\n                            <stop offset=\"0\" stop-color=\"#f08a7e\" stop-opacity=\".7\"></stop>\n                            <stop offset=\"1\" stop-color=\"#f08a7e\" stop-opacity=\"0\"></stop>\n                        </radialGradient>\n                    </defs>\n                    <g class=\"me-blush\">\n                        <ellipse cx=\"712\" cy=\"628\" rx=\"62\" ry=\"34\" fill=\"url(#me1-blush)\"></ellipse>\n                        <ellipse cx=\"447\" cy=\"618\" rx=\"40\" ry=\"26\" fill=\"url(#me1-blush)\"></ellipse>\n                    </g>\n                    <g clip-path=\"url(#me1-l)\"><ellipse class=\"me-pupil\" cx=\"472.64\" cy=\"517.48\" rx=\"18\" ry=\"17.99\"></ellipse></g>\n                    <g clip-path=\"url(#me1-r)\"><ellipse class=\"me-pupil\" cx=\"642.02\" cy=\"507.86\" rx=\"20.5\" ry=\"20.48\"></ellipse></g>\n                    <path class=\"me-mouth me-mouth-rest\" d=\"M543 695.5 Q560 700 576 709.5\"></path>\n                    <ellipse class=\"me-mouth me-mouth-o\" cx=\"559\" cy=\"704\" rx=\"10\" ry=\"13\"></ellipse>\n                    <path class=\"me-mouth me-mouth-smile\" d=\"M540 699 Q559 715 580 702\"></path>\n                </svg>\n            </div>\n            </div>",
+        "rect": {
+          "x": 345.40625,
+          "y": -2270.1875,
+          "w": 193.59375,
+          "h": 193.59375
+        }
+      },
+      {
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;\">\n                <img class=\"me-base\" src=\"https://krishnagupta.web.app/me/me.webp\" alt=\"\" draggable=\"false\" decoding=\"async\">\n                <img class=\"me-brow me-brow-l\" src=\"https://krishnagupta.web.app/me/brow-l.webp\" alt=\"\" draggable=\"false\" decoding=\"async\">\n                <img class=\"me-brow me-brow-r\" src=\"https://krishnagupta.web.app/me/brow-r.webp\" alt=\"\" draggable=\"false\" decoding=\"async\">\n                <svg class=\"me-face\" viewBox=\"0 0 1254 1254\" aria-hidden=\"true\">\n                    <defs>\n                        <clipPath id=\"me2-l\"><path d=\"M413.5 523.2 L420.5 519.6 L427.5 516.5 L434.5 513.8 L441.5 511.5 L448.5 509.6 L455.5 508.1 L462.5 507.1 L469.5 506.4 L476.5 506.2 L483.5 506.4 L490.5 507.0 L497.5 508.0 L504.5 509.4 L511.5 511.2 L518.5 513.5 L525.5 516.2 L532.5 519.3 L539.5 522.8 L546.5 526.7 L553.5 531.0 L553.5 603.5 L413.5 603.5 Z\"></path></clipPath>\n                        <clipPath id=\"me2-r\"><path d=\"M583.0 508.9 L590.0 506.6 L597.0 504.5 L604.0 502.8 L611.0 501.3 L618.0 500.1 L625.0 499.2 L632.0 498.6 L639.0 498.3 L646.0 498.2 L653.0 498.4 L660.0 498.9 L667.0 499.7 L674.0 500.8 L681.0 502.2 L688.0 503.8 L695.0 505.7 L702.0 508.0 L709.0 510.5 L716.0 513.2 L723.0 516.3 L723 594 L583 594 Z\"></path></clipPath>\n                        <radialGradient id=\"me2-blush\">\n                            <stop offset=\"0\" stop-color=\"#f08a7e\" stop-opacity=\".7\"></stop>\n                            <stop offset=\"1\" stop-color=\"#f08a7e\" stop-opacity=\"0\"></stop>\n                        </radialGradient>\n                    </defs>\n                    <g class=\"me-blush\">\n                        <ellipse cx=\"712\" cy=\"628\" rx=\"62\" ry=\"34\" fill=\"url(#me2-blush)\"></ellipse>\n                        <ellipse cx=\"447\" cy=\"618\" rx=\"40\" ry=\"26\" fill=\"url(#me2-blush)\"></ellipse>\n                    </g>\n                    <g clip-path=\"url(#me2-l)\"><ellipse class=\"me-pupil\" cx=\"485.40\" cy=\"521.53\" rx=\"18\" ry=\"15.20\"></ellipse></g>\n                    <g clip-path=\"url(#me2-r)\"><ellipse class=\"me-pupil\" cx=\"656.60\" cy=\"511.74\" rx=\"20.5\" ry=\"17.32\"></ellipse></g>\n                    <path class=\"me-mouth me-mouth-rest\" d=\"M543 695.5 Q560 700 576 709.5\"></path>\n                    <ellipse class=\"me-mouth me-mouth-o\" cx=\"559\" cy=\"704\" rx=\"10\" ry=\"13\"></ellipse>\n                    <path class=\"me-mouth me-mouth-smile\" d=\"M540 699 Q559 715 580 702\"></path>\n                </svg>\n            </div>\n            <p class=\"me-say\" aria-hidden=\"true\"></p></div>",
+        "rect": {
+          "x": 842,
+          "y": 558.078125,
+          "w": 230,
+          "h": 230
+        }
+      }
+    ]
+  },
+  "toys": [
+    {
+      "id": "book",
+      "material": "paper",
+      "width": 100,
+      "height": 72,
+      "shape": "rect",
+      "chamfer": 3
+    },
+    {
+      "id": "cassette",
+      "material": "plastic",
+      "width": 112,
+      "height": 70,
+      "shape": "rect",
+      "chamfer": 5
+    },
+    {
+      "id": "camera",
+      "material": "wood",
+      "width": 108,
+      "height": 80,
+      "shape": "rect",
+      "chamfer": 6
+    },
+    {
+      "id": "nokia",
+      "material": "plastic",
+      "width": 46,
+      "height": 100,
+      "shape": "rect",
+      "chamfer": 12
+    },
+    {
+      "id": "watch",
+      "material": "metal",
+      "width": 68,
+      "height": 78,
+      "shape": "circle"
+    },
+    {
+      "id": "duck",
+      "material": "rubber",
+      "width": 72,
+      "height": 62,
+      "shape": "rect",
+      "chamfer": 22
+    },
+    {
+      "id": "chai",
+      "material": "glass",
+      "width": 46,
+      "height": 60,
+      "shape": "rect",
+      "chamfer": 6
+    },
+    {
+      "id": "hourglass",
+      "material": "wood",
+      "width": 56,
+      "height": 88,
+      "shape": "rect",
+      "chamfer": 4
+    },
+    {
+      "id": "feather",
+      "material": "soft",
+      "width": 62,
+      "height": 150,
+      "shape": "rect",
+      "chamfer": 20,
+      "bodyW": 40
+    },
+    {
+      "id": "flute",
+      "material": "wood",
+      "width": 212,
+      "height": 16,
+      "shape": "rect",
+      "chamfer": 6,
+      "bodyH": 12
+    },
+    {
+      "id": "nautilus",
+      "material": "glass",
+      "width": 63,
+      "height": 49,
+      "shape": "rect",
+      "chamfer": 16
+    },
+    {
+      "id": "magnifier",
+      "material": "glass",
+      "width": 116,
+      "height": 54,
+      "shape": "rect",
+      "chamfer": 20,
+      "bodyH": 44
+    },
+    {
+      "id": "tripod",
+      "material": "metal",
+      "width": 70,
+      "height": 150,
+      "shape": "trapezoid",
+      "bodyW": 62,
+      "bodyH": 144,
+      "feetY": 146
+    }
+  ],
+  "paintings": [
+    {
+      "id": "02",
+      "url": "/art/t/02.jpg",
+      "ok": true,
+      "contentType": "image/jpeg"
+    },
+    {
+      "id": "03",
+      "url": "/art/t/03.jpg",
+      "ok": true,
+      "contentType": "image/jpeg"
+    },
+    {
+      "id": "06",
+      "url": "/art/t/06.jpg",
+      "ok": true,
+      "contentType": "image/jpeg"
+    },
+    {
+      "id": "24",
+      "url": "/art/t/24.jpg",
+      "ok": true,
+      "contentType": "image/jpeg"
+    }
+  ],
+  "portrait": [
+    {
+      "path": "me/me.webp",
+      "ok": true,
+      "type": "image/webp",
+      "bytes": null
+    },
+    {
+      "path": "me/brow-l.webp",
+      "ok": true,
+      "type": "image/webp",
+      "bytes": null
+    },
+    {
+      "path": "me/brow-r.webp",
+      "ok": true,
+      "type": "image/webp",
+      "bytes": null
+    },
+    {
+      "path": "me/me-dark.svg",
+      "ok": true,
+      "type": "image/svg+xml",
+      "bytes": 38005
+    },
+    {
+      "path": "me/brow-l-dark.svg",
+      "ok": true,
+      "type": "image/svg+xml",
+      "bytes": 419
+    },
+    {
+      "path": "me/brow-r-dark.svg",
+      "ok": true,
+      "type": "image/svg+xml",
+      "bytes": 513
+    }
+  ]
+}

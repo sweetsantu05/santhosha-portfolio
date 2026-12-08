@@ -3,7 +3,7 @@ import './PostcardLink.css'
 
 export default function PostcardLink() {
   return <div className="postcard-entry">
-    <Link className="postcard-trigger" to="/postcard" aria-label="Send Santhosha a postcard">
+    <Link className="postcard-trigger" to="/postcard" aria-label="Send Santhosha a postcard" data-reveal data-reveal-delay="1">
       <span>send me a postcard</span>
       <svg className="postcard-stamp" viewBox="0 0 48 60" aria-hidden="true">
         <defs><clipPath id="postcard-stamp-window"><path d="M6 7h36v46H6z" /></clipPath></defs>

@@ -1,0 +1,187 @@
+{
+  "viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1280,
+      800
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      430,
+      932
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      360,
+      800
+    ],
+    [
+      320,
+      720
+    ]
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "results": [
+    {
+      "theme": "light",
+      "viewport": "1920x1080",
+      "frameWidth": 720,
+      "documentWidth": 1920
+    },
+    {
+      "theme": "light",
+      "viewport": "1440x900",
+      "frameWidth": 720,
+      "documentWidth": 1440
+    },
+    {
+      "theme": "light",
+      "viewport": "1366x768",
+      "frameWidth": 720,
+      "documentWidth": 1366
+    },
+    {
+      "theme": "light",
+      "viewport": "1280x800",
+      "frameWidth": 720,
+      "documentWidth": 1280
+    },
+    {
+      "theme": "light",
+      "viewport": "1024x768",
+      "frameWidth": 720,
+      "documentWidth": 1024
+    },
+    {
+      "theme": "light",
+      "viewport": "768x1024",
+      "frameWidth": 720,
+      "documentWidth": 768
+    },
+    {
+      "theme": "light",
+      "viewport": "430x932",
+      "frameWidth": 430,
+      "documentWidth": 430
+    },
+    {
+      "theme": "light",
+      "viewport": "390x844",
+      "frameWidth": 390,
+      "documentWidth": 390
+    },
+    {
+      "theme": "light",
+      "viewport": "375x812",
+      "frameWidth": 375,
+      "documentWidth": 375
+    },
+    {
+      "theme": "light",
+      "viewport": "360x800",
+      "frameWidth": 360,
+      "documentWidth": 360
+    },
+    {
+      "theme": "light",
+      "viewport": "320x720",
+      "frameWidth": 320,
+      "documentWidth": 320
+    },
+    {
+      "theme": "dark",
+      "viewport": "1920x1080",
+      "frameWidth": 720,
+      "documentWidth": 1920
+    },
+    {
+      "theme": "dark",
+      "viewport": "1440x900",
+      "frameWidth": 720,
+      "documentWidth": 1440
+    },
+    {
+      "theme": "dark",
+      "viewport": "1366x768",
+      "frameWidth": 720,
+      "documentWidth": 1366
+    },
+    {
+      "theme": "dark",
+      "viewport": "1280x800",
+      "frameWidth": 720,
+      "documentWidth": 1280
+    },
+    {
+      "theme": "dark",
+      "viewport": "1024x768",
+      "frameWidth": 720,
+      "documentWidth": 1024
+    },
+    {
+      "theme": "dark",
+      "viewport": "768x1024",
+      "frameWidth": 720,
+      "documentWidth": 768
+    },
+    {
+      "theme": "dark",
+      "viewport": "430x932",
+      "frameWidth": 430,
+      "documentWidth": 430
+    },
+    {
+      "theme": "dark",
+      "viewport": "390x844",
+      "frameWidth": 390,
+      "documentWidth": 390
+    },
+    {
+      "theme": "dark",
+      "viewport": "375x812",
+      "frameWidth": 375,
+      "documentWidth": 375
+    },
+    {
+      "theme": "dark",
+      "viewport": "360x800",
+      "frameWidth": 360,
+      "documentWidth": 360
+    },
+    {
+      "theme": "dark",
+      "viewport": "320x720",
+      "frameWidth": 320,
+      "documentWidth": 320
+    }
+  ],
+  "errors": []
+}

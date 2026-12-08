@@ -1,102 +1,125 @@
-import { useEffect, useMemo, useState, type DragEvent, type FormEvent } from 'react'
+import { useCallback, useEffect, useMemo, useState, type DragEvent, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
+import { postcardStamps, type PostcardStampId } from '../data/postcardStamps'
+import { firebaseConfigured, FIRESTORE_SETUP_MESSAGE } from '../lib/firebaseConfig'
+import type { PublicPostcard } from '../features/postcards/postcardService'
 import './PostcardPage.css'
 
-const stamps = [
-  { id: 'eye', label: 'Eye painting', image: '/artwork/art-08.jpg' },
-  { id: 'goldfish', label: 'Goldfish painting', image: '/artwork/goldfish-original.jpg' },
-]
-
 export default function PostcardPage() {
-  const initialStamp = ['goldfish', '06'].includes(new URLSearchParams(window.location.search).get('stamp') ?? '') ? 'goldfish' : 'eye'
-  const [stampId, setStampId] = useState(initialStamp)
+  const requestedStamp = new URLSearchParams(window.location.search).get('stamp') ?? ''
+  const initialStamp: PostcardStampId = postcardStamps.some(item => item.id === requestedStamp) ? requestedStamp as PostcardStampId : 'eye'
+  const [stampId, setStampId] = useState<PostcardStampId>(initialStamp)
   const [message, setMessage] = useState('')
   const [signature, setSignature] = useState('')
   const [error, setError] = useState('')
-  const [draftHref, setDraftHref] = useState('')
-  const [copyState, setCopyState] = useState('')
-  const stamp = useMemo(() => stamps.find((item) => item.id === stampId) ?? stamps[0], [stampId])
+  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [success, setSuccess] = useState('')
+  const [cards, setCards] = useState<PublicPostcard[]>([])
+  const [mailboxState, setMailboxState] = useState<'loading' | 'ready' | 'empty' | 'setup' | 'error'>('loading')
+  const stamp = useMemo(() => postcardStamps.find(item => item.id === stampId) ?? postcardStamps[0], [stampId])
 
   useEffect(() => {
-    document.title = `Postcards — Santhosha Mohananda`
-    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]')
-    description?.setAttribute('content', 'Write Santhosha a postcard and prepare an email to review and send.')
+    document.title = 'Postcards — Santhosha Mohananda'
+    document.querySelector<HTMLMetaElement>('meta[name="description"]')?.setAttribute('content', 'Write Santhosha a postcard and, once reviewed, read it in the public mailbox.')
   }, [])
 
-  function chooseStamp(id: string) {
-    setStampId(id)
-    setDraftHref('')
-  }
+  const refreshMailbox = useCallback(async () => {
+    if (!firebaseConfigured) { setMailboxState('setup'); return }
+    setMailboxState('loading')
+    try {
+      const { getApprovedPostcards } = await import('../features/postcards/postcardService')
+      const approved = await getApprovedPostcards()
+      setCards(approved)
+      setMailboxState(approved.length ? 'ready' : 'empty')
+    } catch {
+      setMailboxState('error')
+    }
+  }, [])
+  useEffect(() => { void refreshMailbox() }, [refreshMailbox])
 
+  function chooseStamp(id: string) {
+    if (!postcardStamps.some(item => item.id === id)) return
+    setStampId(id as PostcardStampId)
+    setSuccess('')
+  }
   function onStampDrop(event: DragEvent<HTMLDivElement>) {
     event.preventDefault()
-    const id = event.dataTransfer.getData('text/plain')
-    if (stamps.some((candidate) => candidate.id === id)) chooseStamp(id)
+    chooseStamp(event.dataTransfer.getData('text/plain'))
   }
-
-  function prepareDraft(event: FormEvent<HTMLFormElement>) {
+  async function prepareDraft(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    const cleanMessage = message.trim()
-    if (!cleanMessage) {
-      setError('Add a short note before preparing your email.')
-      setDraftHref('')
-      return
-    }
-    setError('')
-    const body = [`Postcard from Santhosha's portfolio`, `Stamp: ${stamp.label}`, ...(signature.trim() ? [`From: ${signature.trim()}`] : []), '', cleanMessage].join('\n')
-    setDraftHref(`mailto:santoshseadam2323@gmail.com?subject=${encodeURIComponent('A postcard for Santhosha')}&body=${encodeURIComponent(body)}`)
-  }
-
-  async function copyMessage() {
+    if (isSubmitting) return
+    setError(''); setSuccess(''); setIsSubmitting(true)
     try {
-      await navigator.clipboard.writeText(message.trim())
-      setCopyState('Message copied.')
-    } catch {
-      setCopyState('Clipboard access is unavailable in this browser. Select and copy your message above.')
+      const { submitPostcard } = await import('../features/postcards/postcardService')
+      await submitPostcard({ message, signature, stampId })
+      setMessage(''); setSignature('')
+      setSuccess('Your postcard reached the mailbox and is waiting for review. It may appear here after approval.')
+      await refreshMailbox()
+    } catch (cause) {
+      setError(cause instanceof Error ? cause.message : FIRESTORE_SETUP_MESSAGE)
+    } finally {
+      setIsSubmitting(false)
     }
   }
 
   return <article className="postcard-page" aria-labelledby="postcard-title">
     <nav className="breadcrumb" aria-label="Breadcrumb"><Link to="/">home</Link><span aria-hidden="true">/</span><span>postcards</span></nav>
-    <header className="postcard-intro">
+    <header className="postcard-intro" data-reveal>
       <p className="eyebrow">a little note, if you like</p>
       <h1 id="postcard-title">postcards</h1>
-      <p>Send me a note, no strings attached. Sign it if you want me to know it’s you, or leave the name off. Your email app will open with a draft for you to review and send.</p>
+      <p>Write a note, sign it if you like, choose a stamp, and post it to the mailbox. New notes wait for review before they appear publicly.</p>
     </header>
 
-    <section className="postcard-compose" aria-label="Write a postcard">
+    <section className="postcard-compose" aria-label="Write a postcard" data-reveal>
       <div className="stamp-picker">
         <span className="postcard-label">pick a stamp</span>
         <div className="stamp-options" role="group" aria-label="Choose an authorized artwork stamp">
-          {stamps.map((option) => <button key={option.id} type="button" className={`stamp-choice${stampId === option.id ? ' is-selected' : ''}`} aria-pressed={stampId === option.id} aria-label={`${option.label}${stampId === option.id ? ', selected' : ''}`} draggable onDragStart={(event) => event.dataTransfer.setData('text/plain', option.id)} onClick={() => chooseStamp(option.id)}>
+          {postcardStamps.map(option => <button key={option.id} type="button" className={`stamp-choice${stampId === option.id ? ' is-selected' : ''}`} aria-pressed={stampId === option.id} aria-label={`${option.label}${stampId === option.id ? ', selected' : ''}`} draggable onDragStart={event => event.dataTransfer.setData('text/plain', option.id)} onClick={() => chooseStamp(option.id)}>
             <span className="postage-frame"><img src={option.image} alt="" draggable={false} /></span>
           </button>)}
         </div>
         <span className="stamp-help">choose one or drag it onto your card</span>
       </div>
 
-      <form className="postcard-form" onSubmit={prepareDraft} noValidate>
+      <form className="postcard-form" onSubmit={event => void prepareDraft(event)} noValidate>
         <div className="postcard-paper">
           <label className="postcard-message-label" htmlFor="postcard-message">your postcard <span>· {message.length} / 240</span></label>
-          <textarea id="postcard-message" value={message} maxLength={240} rows={7} placeholder="sign it if you like." onChange={(event) => { setMessage(event.target.value); setError(''); setDraftHref('') }} aria-describedby="postcard-message-help postcard-error" />
+          <textarea id="postcard-message" value={message} maxLength={240} rows={7} placeholder="write a little something." onChange={event => { setMessage(event.target.value); setError(''); setSuccess('') }} aria-describedby="postcard-message-help postcard-error" />
           <span id="postcard-message-help" className="visually-hidden">Up to 240 characters.</span>
           <div className="postcard-side">
-            <div className="postcard-stamp-slot" onDragOver={(event) => event.preventDefault()} onDrop={onStampDrop} aria-label={`Selected stamp: ${stamp.label}. Drop another stamp here to change it.`}>
+            <div className="postcard-stamp-slot" onDragOver={event => event.preventDefault()} onDrop={onStampDrop} aria-label={`Selected stamp: ${stamp.label}. Drop another stamp here to change it.`}>
               <span className="postage-frame is-on-card"><img src={stamp.image} alt="" draggable={false} /></span>
             </div>
-            <label className="postcard-signature" htmlFor="postcard-signature"><span>from</span><textarea id="postcard-signature" maxLength={30} rows={2} value={signature} placeholder="a stranger" onChange={(event) => { setSignature(event.target.value); setDraftHref('') }} /><small>{signature.length} / 30 · optional</small></label>
+            <label className="postcard-signature" htmlFor="postcard-signature"><span>from</span><textarea id="postcard-signature" maxLength={30} rows={2} value={signature} placeholder="a stranger" onChange={event => { setSignature(event.target.value); setError('') }} /><small>{signature.length} / 30 · optional</small></label>
           </div>
         </div>
         <p className={`postcard-error${error ? ' is-visible' : ''}`} id="postcard-error" role="alert">{error}</p>
         <div className="postcard-submit-row">
-          <button className="post-it-button" type="submit">prepare email <span aria-hidden="true">↗</span></button>
-          {draftHref && <a className="open-email-link" href={draftHref}>open your email app to review and send <span aria-hidden="true">↗</span></a>}
+          <button className="post-it-button" type="submit" disabled={isSubmitting}>{isSubmitting ? 'posting…' : 'post it'} <span aria-hidden="true">↗</span></button>
+          <span className={`postcard-success${success ? ' is-visible' : ''}`} role="status" aria-live="polite">{success}</span>
         </div>
-        {draftHref && <div className="draft-fallback"><p>Your email draft is ready. It has not been sent.</p><button type="button" onClick={() => void copyMessage()}>copy message</button><span role="status" aria-live="polite">{copyState}</span></div>}
       </form>
     </section>
 
-    <aside className="postcard-mailbox" aria-label="Postcard delivery information"><span className="mailbox-mark" aria-hidden="true">✉</span><div><h2>the mailbox</h2><p>This portfolio is a static site, so notes are sent only when you choose to open your email app and press send.</p></div></aside>
+    <section className="postcard-mailbox" aria-labelledby="mailbox-title" data-reveal>
+      <span className="mailbox-mark" aria-hidden="true">✉</span>
+      <div className="postcard-mailbox-content">
+        <h2 id="mailbox-title">the mailbox</h2>
+        {mailboxState === 'loading' && <p role="status">checking the mailbox…</p>}
+        {mailboxState === 'setup' && <p>The mailbox is waiting for its Firebase connection. {FIRESTORE_SETUP_MESSAGE}</p>}
+        {mailboxState === 'error' && <p role="status">The mailbox could not be reached. Your draft is safe; try refreshing when the connection is back.</p>}
+        {mailboxState === 'empty' && <p>No postcards here just yet. New notes appear after they have been reviewed.</p>}
+        {mailboxState === 'ready' && <div className="mailbox-cards">{cards.map(card => {
+          const cardStamp = postcardStamps.find(item => item.id === card.stampId) ?? postcardStamps[0]
+          return <article className="mailbox-card" key={card.id}>
+            <span className="postage-frame mailbox-card-stamp"><img src={cardStamp.image} alt="" /></span>
+            <p>{card.message}</p>
+            {card.signature && <span className="mailbox-card-signature">— {card.signature}</span>}
+          </article>
+        })}</div>}
+      </div>
+    </section>
     <p className="postcard-back-link"><Link to="/">back to the homepage <span aria-hidden="true">↗</span></Link></p>
   </article>
 }

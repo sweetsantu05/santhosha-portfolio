@@ -11,11 +11,21 @@ import IncidentManagement from './pages/case-studies/IncidentManagement'
 import HumanPage from './pages/HumanPage'
 import PostcardPage from './pages/PostcardPage'
 import { SoundProvider } from './components/audio/SoundProvider'
+import EntranceOverlay from './components/layout/EntranceOverlay'
+import { useCallback, useState } from 'react'
 
 export default function App() {
   const location = useLocation()
-  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [location.pathname])
-  return <SoundProvider><SiteLayout><Routes>
+  const [showEntrance, setShowEntrance] = useState(() => document.documentElement.dataset.entrance === 'pending' && location.pathname === '/')
+  const finishEntrance = useCallback(() => { setShowEntrance(false); window.dispatchEvent(new Event('portfolio:entrance-end')) }, [])
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'instant' })
+    if (location.pathname !== '/' && document.documentElement.dataset.entrance === 'pending') {
+      document.documentElement.dataset.entrance = 'done'
+      setShowEntrance(false)
+    }
+  }, [location.pathname])
+  return <SoundProvider><div className="app-root">{showEntrance && <EntranceOverlay onComplete={finishEntrance} />}<div className="app-content"><SiteLayout><Routes>
     <Route path="/" element={<HomePage />} />
     <Route path="/about" element={<AboutPage />} />
     <Route path="/work" element={<WorkPage />} />
@@ -25,5 +35,5 @@ export default function App() {
     <Route path="/human" element={<HumanPage />} />
     <Route path="/postcard" element={<PostcardPage />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
-  </Routes></SiteLayout></SoundProvider>
+  </Routes></SiteLayout></div></div></SoundProvider>
 }

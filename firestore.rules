@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function validStamp(stampId) {
+      return stampId in ['goldfish', 'peacock', 'krishna', 'moon-vines', 'eye'];
+    }
+    match /postcards/{postcardId} {
+      allow create: if request.resource.data.keys().hasAll(['message', 'signature', 'stampId', 'createdAt', 'moderationStatus'])
+        && request.resource.data.keys().hasOnly(['message', 'signature', 'stampId', 'createdAt', 'moderationStatus'])
+        && request.resource.data.message is string
+        && request.resource.data.message.size() > 0
+        && request.resource.data.message.size() <= 240
+        && request.resource.data.message.matches('.*\\S.*')
+        && request.resource.data.signature is string
+        && request.resource.data.signature.size() <= 30
+        && validStamp(request.resource.data.stampId)
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.moderationStatus == 'pending';
+      allow get: if resource.data.moderationStatus == 'approved';
+      allow list: if resource.data.moderationStatus == 'approved' && request.query.limit != null && request.query.limit <= 30;
+      allow update, delete: if false;
+    }
+  }
+}

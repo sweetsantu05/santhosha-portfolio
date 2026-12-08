@@ -3,10 +3,10 @@ import { experience } from '../../data/experience'
 import './Previews.css'
 
 export default function ExperiencePreview() {
-  return <section className="home-section experience-preview" aria-labelledby="experience-title" data-section-reveal>
+  return <section className="home-section experience-preview" aria-labelledby="experience-title">
     <div className="home-section-heading"><h2 id="experience-title">experience</h2></div>
     <div className="home-section-content">
-      <div className="experience-list">
+      <div className="experience-list" data-reveal>
         {experience.map((item) => <article className="experience-entry" key={`${item.company}-${item.title}`}>
           <div className="experience-heading"><h3>{item.company}</h3><span>{item.location}</span></div>
           <div className="experience-role"><p>{item.title}</p>{item.period && <span>{item.period}</span>}</div>

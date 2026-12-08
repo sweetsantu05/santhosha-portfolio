@@ -36,3 +36,23 @@ For Phase 5, the user-provided essay draft is stored in `src/data/human.ts`. It 
 - Reference stamps seen during inspection included art IDs 04, 07, 09, 21, 22, 24, and 27, among others. Those files were not added because the existing authorization applies only to the specific assets above. The local selector has two working stamps and no shuffle control.
 - `docs/phase6-qa/reference/` contains private browser-comparison screenshots and JSON inspection data. These are not site content. No new third-party artwork, remote images, proprietary application bundles, audio, or paid delivery service was added.
 - Postcard delivery uses the user-supplied email as a `mailto:` draft destination. It is not a direct-sending service; visitors review and send the draft themselves.
+
+## Phase 7.1A authorization and local assets
+
+The owner explicitly authorizes this portfolio to use the brother-owned original paintings, portrait illustration and facial layers, decorative artwork, stamp artwork, and footer toy SVGs from `krishnagupta.web.app`, including the reference interaction concepts and character dialogue. No further permission is required for those brother-owned items in this project. The files are saved locally and the application does not hotlink the reference.
+
+- Four original carousel paintings: `public/artwork/painting-06.jpg`, `painting-24.jpg`, `painting-02.jpg`, and `painting-03.jpg`; reference order is retained, with Krishna (`painting-02.jpg`, 03/04) as the requested default.
+- Original eye painting stamp from earlier authorization: `public/artwork/art-08.jpg`.
+- Original character layers: `public/avatar/me.webp`, `brow-l.webp`, `brow-r.webp`, and their locally stored dark SVG variants; original face interaction overlay: `src/components/home/face-overlay.svg`.
+- Thirteen original footer illustrations: `src/assets/toys/*.svg` (rendered locally from the authorized asset files); duplicate inspection/public copies are in `public/artwork/toys/`.
+- The three reference portrait, painting, and footer asset families above are covered by the user's express Phase 7.1A authorization. A source and usage inventory is maintained in `docs/TOY_ASSET_INVENTORY.md`.
+
+The authorization does not transfer unrelated third-party font, music, library, or other rights. The existing Kevin MacLeod track retains its CC BY 4.0 attribution. Reference sound effects were not copied because their licensing was not established. See `docs/FINAL_FIDELITY_AUDIT.md` for features and known fidelity limits.
+
+## Phase 7.1B authorized interaction assets
+
+The user expressly reaffirmed that the brother-owned original artwork, portrait illustration, facial layers, toy illustrations, and interaction/dialogue concepts may be used for this portfolio without further permission. The entrance and footer continue to use those existing local files; no replacement fish/avatar was generated and no production image is hotlinked. Postcard stamp choices are loaded only from the local authorized artwork already inventoried above. Firebase stores the visitor's submitted text and selected stamp ID; it does not store or copy reference-site images.
+
+The artwork used by the postcard stamp IDs is `public/artwork/painting-06.jpg` (goldfish), `painting-24.jpg` (peacock feather), `painting-02.jpg` (Krishna), `painting-03.jpg` (moon and vines), and `art-08.jpg` (eye). The centered entrance portrait reuses `public/avatar/me.webp`, its dark SVG layer, `brow-l.webp`, `brow-r.webp` and dark variants, and `src/components/home/face-overlay.svg`. Footer toy illustration files remain in `src/assets/toys/*.svg`. These specific local file families are covered by the user's express authorization for this portfolio.
+
+Postcard data is subject to Firestore security rules and owner moderation. Text entered by a visitor is shown as text, not imported HTML. Backend configuration and live project verification are documented in `docs/POSTCARD_BACKEND_SETUP.md` and `docs/POSTCARD_SECURITY_AUDIT.md`.

@@ -1,0 +1,48 @@
+{
+  "result": "passed",
+  "entrance": [
+    {
+      "kind": "first-entry",
+      "viewport": "1440x900",
+      "theme": "light",
+      "start": {
+        "x": 620,
+        "y": 350,
+        "width": 200,
+        "height": 200
+      },
+      "avatarBox": {
+        "x": 384,
+        "y": 256.3988952636719,
+        "width": 112,
+        "height": 112
+      }
+    },
+    {
+      "kind": "first-entry",
+      "viewport": "390x844",
+      "theme": "dark",
+      "start": {
+        "x": 95,
+        "y": 322,
+        "width": 200,
+        "height": 200
+      },
+      "avatarBox": {
+        "x": 20,
+        "y": 211.17990112304688,
+        "width": 92,
+        "height": 92
+      }
+    }
+  ],
+  "reducedMotion": "passed",
+  "deepLink": "passed",
+  "toyDrag": "passed",
+  "pointerCancel": "passed",
+  "tidy": "passed",
+  "resize": "passed",
+  "postcardValidation": "passed",
+  "unavailableBackendDraftPreserved": "passed",
+  "browserErrors": []
+}

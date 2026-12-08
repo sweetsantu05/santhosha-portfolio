@@ -1,0 +1,502 @@
+{
+  "initial": {
+    "height": 3420,
+    "reveals": [
+      {
+        "tag": "FIGCAPTION",
+        "cls": "cover-cap reveal visible",
+        "text": "01 / 04 · goldfish",
+        "top": 264,
+        "opacity": "0.995085",
+        "filter": "blur(0.0294873px)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.0940059)",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.9s, filter 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.9s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.9s",
+        "delay": "0.9s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "A",
+        "cls": "cover-stamp reveal visible",
+        "text": "send me a postcard",
+        "top": 70,
+        "opacity": "0.980607",
+        "filter": "blur(0.116357px)",
+        "transform": "matrix(1, 0, 0, 1, 0, 0.269247)",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1s, filter 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 1s",
+        "delay": "1s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "text": "",
+        "top": 262,
+        "opacity": "1",
+        "filter": "none",
+        "transform": "none",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "H1",
+        "cls": "name reveal visible settled",
+        "text": "krishna gupta",
+        "top": 303,
+        "opacity": "1",
+        "filter": "none",
+        "transform": "none",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "P",
+        "cls": "role reveal visible settled",
+        "text": "mobile engineer with an artist’s eye",
+        "top": 351,
+        "opacity": "1",
+        "filter": "none",
+        "transform": "none",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "UL",
+        "cls": "meta reveal visible settled",
+        "text": "mobile engineer at ambitio 8:48 pm · tuesday bengaluru, india e.krishnagupta@gma",
+        "top": 392,
+        "opacity": "1",
+        "filter": "none",
+        "transform": "none",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "NAV",
+        "cls": "links reveal visible settled",
+        "text": "linkedin github resume instagram before you hire me",
+        "top": 468,
+        "opacity": "1",
+        "filter": "none",
+        "transform": "none",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "sec-body prose reveal visible settled",
+        "text": "i build mobile apps, mostly with flutter. i've been at it for about two years no",
+        "top": 617,
+        "opacity": "1",
+        "filter": "none",
+        "transform": "none",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "ARTICLE",
+        "cls": "role-main reveal",
+        "text": "ambitio working mobile engineer bengaluru present tl;dr krishna online leading d",
+        "top": 999,
+        "opacity": "0",
+        "filter": "blur(6px)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8)",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "roles reveal",
+        "text": "nestafar flutter intern oct – dec '24 nestafar was one of those places where the",
+        "top": 1998,
+        "opacity": "0",
+        "filter": "blur(6px)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8)",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "sec-body reveal",
+        "text": "he quickly took strong ownership of the mobile app and consistently shipped feat",
+        "top": 2294,
+        "opacity": "0",
+        "filter": "blur(6px)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8)",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      },
+      {
+        "tag": "DIV",
+        "cls": "sec-body reveal",
+        "text": "i'm always up for a conversation, about work or ideas or something completely un",
+        "top": 2594,
+        "opacity": "0",
+        "filter": "blur(6px)",
+        "transform": "matrix(1, 0, 0, 1, 0, 8)",
+        "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)",
+        "delay": "0s",
+        "visibility": "visible"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "y": 0,
+      "active": [
+        {
+          "cls": "cover-cap reveal visible",
+          "text": "01 / 04 · goldfish",
+          "top": 264,
+          "opacity": "1",
+          "filter": "none",
+          "transform": "none",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.9s, filter 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.9s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.9s"
+        },
+        {
+          "cls": "cover-stamp reveal visible",
+          "text": "send me a postcard",
+          "top": 70,
+          "opacity": "1",
+          "filter": "none",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.000248961)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1s, filter 0.7s cubic-bezier(0.16, 1, 0.3, 1) 1s, transform 0.8s cubic-bezier(0.16, 1, 0.3, 1) 1s"
+        }
+      ]
+    },
+    {
+      "y": 180,
+      "active": [
+        {
+          "cls": "role-main reveal visible",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr kris",
+          "top": 815,
+          "opacity": "0.557471",
+          "filter": "blur(2.65518px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 3.9364)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 360,
+      "active": [
+        {
+          "cls": "role-main reveal visible",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr kris",
+          "top": 631,
+          "opacity": "0.995154",
+          "filter": "blur(0.0290785px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0930605)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 540,
+      "active": [
+        {
+          "cls": "role-main reveal visible",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr kris",
+          "top": 451,
+          "opacity": "1",
+          "filter": "none",
+          "transform": "none",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 720,
+      "active": []
+    },
+    {
+      "y": 900,
+      "active": []
+    },
+    {
+      "y": 1080,
+      "active": []
+    },
+    {
+      "y": 1260,
+      "active": [
+        {
+          "cls": "roles reveal visible",
+          "text": "nestafar flutter intern oct – dec '24 nestafar was one of th",
+          "top": 731,
+          "opacity": "0.917798",
+          "filter": "blur(0.493212px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.901631)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 1440,
+      "active": [
+        {
+          "cls": "roles reveal visible",
+          "text": "nestafar flutter intern oct – dec '24 nestafar was one of th",
+          "top": 550,
+          "opacity": "0.999377",
+          "filter": "blur(0.00373639px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0245619)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 1620,
+      "active": [
+        {
+          "cls": "roles reveal visible",
+          "text": "nestafar flutter intern oct – dec '24 nestafar was one of th",
+          "top": 370,
+          "opacity": "1",
+          "filter": "none",
+          "transform": "none",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "cls": "sec-body reveal visible",
+          "text": "he quickly took strong ownership of the mobile app and consi",
+          "top": 667,
+          "opacity": "0.91732",
+          "filter": "blur(0.496082px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.906161)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 1800,
+      "active": [
+        {
+          "cls": "sec-body reveal visible",
+          "text": "he quickly took strong ownership of the mobile app and consi",
+          "top": 486,
+          "opacity": "0.999891",
+          "filter": "blur(0.000656945px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.010345)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "cls": "sec-body reveal visible",
+          "text": "i'm always up for a conversation, about work or ideas or som",
+          "top": 787,
+          "opacity": "0.863852",
+          "filter": "blur(0.816888px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.39841)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 1980,
+      "active": [
+        {
+          "cls": "sec-body reveal visible",
+          "text": "he quickly took strong ownership of the mobile app and consi",
+          "top": 306,
+          "opacity": "1",
+          "filter": "none",
+          "transform": "none",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "cls": "sec-body reveal visible",
+          "text": "i'm always up for a conversation, about work or ideas or som",
+          "top": 606,
+          "opacity": "0.999042",
+          "filter": "blur(0.00574855px)",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0316282)",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 2160,
+      "active": [
+        {
+          "cls": "sec-body reveal visible",
+          "text": "i'm always up for a conversation, about work or ideas or som",
+          "top": 426,
+          "opacity": "1",
+          "filter": "none",
+          "transform": "none",
+          "transition": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    {
+      "y": 2340,
+      "active": []
+    },
+    {
+      "y": 2520,
+      "active": []
+    },
+    {
+      "y": 2520,
+      "active": []
+    },
+    {
+      "y": 2520,
+      "active": []
+    },
+    {
+      "y": 2520,
+      "active": []
+    },
+    {
+      "y": 2520,
+      "active": []
+    }
+  ],
+  "settled": [
+    {
+      "cls": "cover-cap reveal visible settled",
+      "text": "01 / 04 · goldfish",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "cover-stamp reveal visible settled",
+      "text": "send me a postcard",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "avatar reveal visible settled",
+      "text": "",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "name reveal visible settled",
+      "text": "krishna gupta",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "role reveal visible settled",
+      "text": "mobile engineer with an artist’s eye",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "meta reveal visible settled",
+      "text": "mobile engineer at ambitio 8:48 pm · tuesday bengaluru, indi",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "links reveal visible settled",
+      "text": "linkedin github resume instagram before you hire me",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "sec-body prose reveal visible settled",
+      "text": "i build mobile apps, mostly with flutter. i've been at it fo",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "role-main reveal visible settled",
+      "text": "ambitio working mobile engineer bengaluru present tl;dr kris",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "roles reveal visible settled",
+      "text": "nestafar flutter intern oct – dec '24 nestafar was one of th",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "sec-body reveal visible settled",
+      "text": "he quickly took strong ownership of the mobile app and consi",
+      "opacity": "1",
+      "transform": "none"
+    },
+    {
+      "cls": "sec-body reveal visible settled",
+      "text": "i'm always up for a conversation, about work or ideas or som",
+      "opacity": "1",
+      "transform": "none"
+    }
+  ],
+  "replay": [
+    {
+      "cls": "cover-cap reveal visible settled",
+      "text": "01 / 04 · goldfish",
+      "opacity": "1"
+    },
+    {
+      "cls": "cover-stamp reveal visible settled",
+      "text": "send me a postcard",
+      "opacity": "1"
+    },
+    {
+      "cls": "avatar reveal visible settled",
+      "text": "",
+      "opacity": "1"
+    },
+    {
+      "cls": "name reveal visible settled",
+      "text": "krishna gupta",
+      "opacity": "1"
+    },
+    {
+      "cls": "role reveal visible settled",
+      "text": "mobile engineer with an artist’s eye",
+      "opacity": "1"
+    },
+    {
+      "cls": "meta reveal visible settled",
+      "text": "mobile engineer at ambitio 8:48 pm · tuesday bengaluru, indi",
+      "opacity": "1"
+    },
+    {
+      "cls": "links reveal visible settled",
+      "text": "linkedin github resume instagram before you hire me",
+      "opacity": "1"
+    },
+    {
+      "cls": "sec-body prose reveal visible settled",
+      "text": "i build mobile apps, mostly with flutter. i've been at it fo",
+      "opacity": "1"
+    },
+    {
+      "cls": "role-main reveal visible settled",
+      "text": "ambitio working mobile engineer bengaluru present tl;dr kris",
+      "opacity": "1"
+    },
+    {
+      "cls": "roles reveal visible settled",
+      "text": "nestafar flutter intern oct – dec '24 nestafar was one of th",
+      "opacity": "1"
+    },
+    {
+      "cls": "sec-body reveal visible settled",
+      "text": "he quickly took strong ownership of the mobile app and consi",
+      "opacity": "1"
+    },
+    {
+      "cls": "sec-body reveal visible settled",
+      "text": "i'm always up for a conversation, about work or ideas or som",
+      "opacity": "1"
+    }
+  ],
+  "inspectedAt": "2026-12-08T15:18:39.413Z"
+}

@@ -11,19 +11,28 @@
     "test:home": "node scripts/homepage-qa.mjs",
     "test:phase3": "node scripts/phase3-qa.mjs",
     "test:phase5": "node scripts/phase5-qa.mjs",
-    "test:phase6": "node scripts/phase6-responsive-qa.mjs"
+    "test:phase6": "node scripts/phase6-responsive-qa.mjs",
+    "test:phase7.1a": "node scripts/phase7.1a-qa.mjs",
+    "test:phase7.1b": "node scripts/phase7-1b-qa.mjs",
+    "test:postcard-rules": "firebase emulators:exec --only firestore --project demo-santhosha-postcards \"node --test scripts/postcard-rules.test.mjs\"",
+    "test:postcard-ui": "firebase emulators:exec --only firestore --project demo-santhosha-postcards \"node scripts/postcard-ui-emulator-qa.mjs\""
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
+    "firebase": "^13.4.0",
     "gsap": "^3.14.2",
+    "matter-js": "^0.20.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.9.5"
   },
   "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "@types/matter-js": "^0.20.2",
     "@types/react": "^19.2.2",
     "@types/react-dom": "^19.2.2",
     "@vitejs/plugin-react": "^5.0.4",
+    "firebase-tools": "^15.38.1",
     "playwright": "^1.65.1",
     "typescript": "~5.9.3",
     "vite": "^7.1.9"

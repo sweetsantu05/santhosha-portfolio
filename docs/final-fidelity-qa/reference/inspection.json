@@ -1,0 +1,4828 @@
+{
+  "inspectedAt": "2026-12-08T13:48:11.992Z",
+  "resources": [
+    {
+      "url": "https://krishnagupta.web.app/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "bytes": 11671
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/06.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 104818
+    },
+    {
+      "url": "https://krishnagupta.web.app/site.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 10105
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/08.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 52170
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/24.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 64561
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/22.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 50147
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/27.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 38667
+    },
+    {
+      "url": "https://krishnagupta.web.app/motion.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 3565
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 8610
+    },
+    {
+      "url": "https://krishnagupta.web.app/motion.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 4122
+    },
+    {
+      "url": "https://krishnagupta.web.app/painting.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 5376
+    },
+    {
+      "url": "https://krishnagupta.web.app/me.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 5136
+    },
+    {
+      "url": "https://krishnagupta.web.app/pile-items.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 6262
+    },
+    {
+      "url": "https://krishnagupta.web.app/island.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 981
+    },
+    {
+      "url": "https://krishnagupta.web.app/stores.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 941
+    },
+    {
+      "url": "https://krishnagupta.web.app/previews.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 971
+    },
+    {
+      "url": "https://krishnagupta.web.app/sound.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 4698
+    },
+    {
+      "url": "https://krishnagupta.web.app/site.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 3115
+    },
+    {
+      "url": "https://krishnagupta.web.app/work.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 2828
+    },
+    {
+      "url": "https://krishnagupta.web.app/pile.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 13235
+    },
+    {
+      "url": "https://krishnagupta.web.app/loader.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 858
+    },
+    {
+      "url": "https://krishnagupta.web.app/quotes.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 1682
+    },
+    {
+      "url": "https://krishnagupta.web.app/logos/ambitio.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 9138
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 40372
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 10531
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 11856
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 31152
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 22447
+    },
+    {
+      "url": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 29315
+    },
+    {
+      "url": "https://krishnagupta.web.app/logos/nestafar.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 11207
+    },
+    {
+      "url": "https://krishnagupta.web.app/logos/flutteryourway.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 5061
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/me.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 87596
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-l.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 837
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-r.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 1186
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-32.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 2149
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/me-dark.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 10978
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-l-dark.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 226
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/brow-r-dark.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 259
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 8610
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/02.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 83936
+    },
+    {
+      "url": "https://krishnagupta.web.app/art/t/03.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 103657
+    },
+    {
+      "url": "https://krishnagupta.web.app/vendor/matter.min.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "bytes": 22718
+    },
+    {
+      "url": "https://krishnagupta.web.app/v1/preview.webp",
+      "status": 200,
+      "type": "image/webp",
+      "bytes": 26034
+    },
+    {
+      "url": "https://krishnagupta.web.app/me/icon-192.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 8610
+    }
+  ],
+  "home": {
+    "initial": {
+      "title": "krishna gupta",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "zoom": 1
+      },
+      "docWidth": 1920,
+      "frame": [
+        {
+          "tag": "DIV",
+          "cls": "page",
+          "rect": {
+            "x": 600,
+            "y": 0,
+            "w": 720,
+            "h": 3419.578125
+          }
+        },
+        {
+          "tag": "DIV",
+          "cls": "pv-float",
+          "rect": {
+            "x": 0,
+            "y": 23.399993896484375,
+            "w": 187,
+            "h": 132.60000610351562
+          }
+        },
+        {
+          "tag": "DIV",
+          "cls": "lightbox",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1920,
+            "h": 1080
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "DIV",
+          "cls": "page-magnifier",
+          "rect": {
+            "x": 27.43999481201172,
+            "y": 27.43999481201172,
+            "w": 141.1199951171875,
+            "h": 141.1199951171875
+          }
+        },
+        {
+          "tag": "DIV",
+          "cls": "vhs",
+          "rect": {
+            "x": 7.1999969482421875,
+            "y": 10.5,
+            "w": 225.60000610351562,
+            "h": 141
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "DIV",
+          "cls": "store-card",
+          "rect": {
+            "x": 8.040000915527344,
+            "y": 8.040000915527344,
+            "w": 251.91998291015625,
+            "h": 63.91999816894531
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "SCRIPT",
+          "cls": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "tag": "DIV",
+          "cls": "intro-face",
+          "rect": {
+            "x": 624,
+            "y": 262,
+            "w": 112,
+            "h": 112
+          }
+        }
+      ],
+      "imgs": [
+        {
+          "src": "https://krishnagupta.web.app/art/t/08.jpg",
+          "alt": "",
+          "natural": [
+            560,
+            498
+          ],
+          "rect": {
+            "x": 1255.1004638671875,
+            "y": 81.53356170654297,
+            "w": 47.799072265625,
+            "h": 58.93286895751953
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/me.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 585.40625,
+            "y": 249.8131561279297,
+            "w": 193.59375,
+            "h": 193.59376525878906
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-l.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 585.40625,
+            "y": 249.8131561279297,
+            "w": 193.59375,
+            "h": 193.59376525878906
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-r.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 585.40625,
+            "y": 249.8131561279297,
+            "w": 193.59375,
+            "h": 193.59376525878906
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/logos/ambitio.png",
+          "alt": "",
+          "natural": [
+            96,
+            96
+          ],
+          "rect": {
+            "x": 624,
+            "y": 994.046875,
+            "w": 34,
+            "h": 34
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+          "alt": "ambitio app: the welcome screen",
+          "natural": [
+            320,
+            701
+          ],
+          "rect": {
+            "x": 602,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+          "alt": "ambitio app: logging in with a phone number",
+          "natural": [
+            320,
+            701
+          ],
+          "rect": {
+            "x": 730,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+          "alt": "ambitio app: entering the code sent to the phone",
+          "natural": [
+            320,
+            701
+          ],
+          "rect": {
+            "x": 858,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+          "alt": "ambitio app: where students with similar profiles got in",
+          "natural": [
+            320,
+            701
+          ],
+          "rect": {
+            "x": 986,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+          "alt": "ambitio app: setting up a free profile",
+          "natural": [
+            320,
+            701
+          ],
+          "rect": {
+            "x": 1114,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+          "alt": "ambitio app: the free profile analysis",
+          "natural": [
+            320,
+            701
+          ],
+          "rect": {
+            "x": 1242,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 1370,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the home screen on the free tier",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 1498,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: lisa, the ai counsellor",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 1626,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 1754,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 1882,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2010,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the journey roadmap",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2138,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the feed on the free tier",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2266,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2394,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: replies and files in a chat",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2522,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2650,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the profile screen on the free tier",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2778,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the task list",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 2906,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: raising a concern",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3034,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: exploring programs",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3162,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the shortlist",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3290,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: exploring supervisors",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3418,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: tracking applications",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3546,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: the document hub",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3674,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: booking a call with an admissions expert",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3802,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "",
+          "alt": "ambitio app: settings",
+          "natural": [
+            0,
+            0
+          ],
+          "rect": {
+            "x": 3930,
+            "y": 1528.1875,
+            "w": 114,
+            "h": 249.71875
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/logos/nestafar.png",
+          "alt": "",
+          "natural": [
+            96,
+            96
+          ],
+          "rect": {
+            "x": 624,
+            "y": 2015.453125,
+            "w": 34,
+            "h": 34
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+          "alt": "",
+          "natural": [
+            64,
+            64
+          ],
+          "rect": {
+            "x": 624,
+            "y": 2083.546875,
+            "w": 34,
+            "h": 34
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/logos/ambitio.png",
+          "alt": "",
+          "natural": [
+            96,
+            96
+          ],
+          "rect": {
+            "x": 624,
+            "y": 2405.59375,
+            "w": 18,
+            "h": 18
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/06.jpg",
+          "alt": "",
+          "natural": [
+            560,
+            557
+          ],
+          "rect": {
+            "x": 626.3696899414062,
+            "y": 2758.787109375,
+            "w": 39.2606201171875,
+            "h": 50.39453125
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/24.jpg",
+          "alt": "",
+          "natural": [
+            478,
+            560
+          ],
+          "rect": {
+            "x": 684.7686157226562,
+            "y": 2759.0751953125,
+            "w": 38.4627685546875,
+            "h": 49.818359375
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/22.jpg",
+          "alt": "",
+          "natural": [
+            451,
+            560
+          ],
+          "rect": {
+            "x": 743.1734008789062,
+            "y": 2759.370849609375,
+            "w": 37.6531982421875,
+            "h": 49.22705078125
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/27.jpg",
+          "alt": "",
+          "natural": [
+            560,
+            462
+          ],
+          "rect": {
+            "x": 799.9767456054688,
+            "y": 2758.5068359375,
+            "w": 40.0465087890625,
+            "h": 50.955078125
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/me.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 1082,
+            "y": 3078.078125,
+            "w": 230,
+            "h": 230
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-l.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 1082,
+            "y": 3078.078125,
+            "w": 230,
+            "h": 230
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-r.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 1082,
+            "y": 3078.078125,
+            "w": 230,
+            "h": 230
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/me.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 584.6336669921875,
+            "y": 249.24752807617188,
+            "w": 195.1683349609375,
+            "h": 195.16830444335938
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-l.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 584.6336669921875,
+            "y": 246.51516723632812,
+            "w": 195.1683349609375,
+            "h": 195.16830444335938
+          }
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-r.webp",
+          "alt": "",
+          "natural": [
+            640,
+            640
+          ],
+          "rect": {
+            "x": 584.6336669921875,
+            "y": 246.51516723632812,
+            "w": 195.1683349609375,
+            "h": 195.16830444335938
+          }
+        }
+      ],
+      "canvases": [
+        {
+          "cls": "",
+          "aria": "one of my paintings, goldfish, redrawn as brush strokes. move over it to ruffle the paint, click for another.",
+          "size": [
+            720,
+            240
+          ],
+          "rect": {
+            "x": 600,
+            "y": 56,
+            "w": 720,
+            "h": 240
+          }
+        }
+      ],
+      "headings": [
+        {
+          "text": "krishna gupta",
+          "rect": {
+            "x": 754,
+            "y": 302.5072937011719,
+            "w": 280.8125,
+            "h": 40
+          }
+        },
+        {
+          "text": "about",
+          "rect": {
+            "x": 624,
+            "y": 572,
+            "w": 57.390625,
+            "h": 33
+          }
+        },
+        {
+          "text": "experience",
+          "rect": {
+            "x": 624,
+            "y": 924.25,
+            "w": 104.984375,
+            "h": 33
+          }
+        },
+        {
+          "text": "ambitio\nworking",
+          "rect": {
+            "x": 672,
+            "y": 991.25,
+            "w": 545.1875,
+            "h": 20
+          }
+        },
+        {
+          "text": "nestafar",
+          "rect": {
+            "x": 672,
+            "y": 2012.90625,
+            "w": 486.390625,
+            "h": 19.5
+          }
+        },
+        {
+          "text": "flutter your way",
+          "rect": {
+            "x": 672,
+            "y": 2081,
+            "w": 486.390625,
+            "h": 19.5
+          }
+        },
+        {
+          "text": "what people say",
+          "rect": {
+            "x": 624,
+            "y": 2240.84375,
+            "w": 156.515625,
+            "h": 33
+          }
+        },
+        {
+          "text": "say hi",
+          "rect": {
+            "x": 624,
+            "y": 2540.84375,
+            "w": 56.796875,
+            "h": 33
+          }
+        }
+      ]
+    },
+    "carousel": [
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AaT9B7ztS1Lfh/66+59W2v"
+          }
+        ]
+      },
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AZz9B6CtSXbXh/6r6ks7nX"
+          }
+        ]
+      },
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AdT9B6BsyVUeCn9VO3Q++e"
+          }
+        ]
+      },
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AbT96bMtS3Yfhv1WZtXe55"
+          }
+        ]
+      },
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Aaz92bNkT3LfiX094pzMvL"
+          }
+        ]
+      },
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Aaz92bN9S1LfCX49Yq29zz"
+          }
+        ]
+      },
+      {
+        "meta": [],
+        "imgs": [
+          {
+            "src": "https://krishnagupta.web.app/art/t/08.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              498
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "natural": [
+              320,
+              701
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: the document hub",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: booking a call with an admissions expert",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "",
+            "alt": "ambitio app: settings",
+            "natural": [
+              0,
+              0
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/nestafar.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+            "alt": "",
+            "natural": [
+              64,
+              64
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "natural": [
+              96,
+              96
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/06.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              557
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/24.jpg",
+            "alt": "",
+            "natural": [
+              478,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/22.jpg",
+            "alt": "",
+            "natural": [
+              451,
+              560
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/art/t/27.jpg",
+            "alt": "",
+            "natural": [
+              560,
+              462
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          },
+          {
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "natural": [
+              640,
+              640
+            ]
+          }
+        ],
+        "canvas": [
+          {
+            "size": [
+              720,
+              240
+            ],
+            "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AeT9Z7Asy5Yehn0rs6q799"
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "imgs": [
+      {
+        "src": "https://krishnagupta.web.app/art/t/08.jpg",
+        "alt": "",
+        "natural": [
+          560,
+          498
+        ],
+        "rect": {
+          "x": 1255.1004638671875,
+          "y": -2266.466552734375,
+          "w": 47.799072265625,
+          "h": 58.93310546875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/me/me.webp",
+        "alt": "",
+        "natural": [
+          640,
+          640
+        ],
+        "rect": {
+          "x": 582.9132080078125,
+          "y": -2091.54638671875,
+          "w": 196.077880859375,
+          "h": 196.0777587890625
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/me/brow-l.webp",
+        "alt": "",
+        "natural": [
+          640,
+          640
+        ],
+        "rect": {
+          "x": 582.9132080078125,
+          "y": -2091.54638671875,
+          "w": 196.077880859375,
+          "h": 196.0777587890625
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/me/brow-r.webp",
+        "alt": "",
+        "natural": [
+          640,
+          640
+        ],
+        "rect": {
+          "x": 582.9132080078125,
+          "y": -2091.54638671875,
+          "w": 196.077880859375,
+          "h": 196.0777587890625
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/logos/ambitio.png",
+        "alt": "",
+        "natural": [
+          96,
+          96
+        ],
+        "rect": {
+          "x": 624,
+          "y": -1345.953125,
+          "w": 34,
+          "h": 34
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+        "alt": "ambitio app: the welcome screen",
+        "natural": [
+          320,
+          701
+        ],
+        "rect": {
+          "x": 602,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+        "alt": "ambitio app: logging in with a phone number",
+        "natural": [
+          320,
+          701
+        ],
+        "rect": {
+          "x": 730,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+        "alt": "ambitio app: entering the code sent to the phone",
+        "natural": [
+          320,
+          701
+        ],
+        "rect": {
+          "x": 858,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+        "alt": "ambitio app: where students with similar profiles got in",
+        "natural": [
+          320,
+          701
+        ],
+        "rect": {
+          "x": 986,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+        "alt": "ambitio app: setting up a free profile",
+        "natural": [
+          320,
+          701
+        ],
+        "rect": {
+          "x": 1114,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+        "alt": "ambitio app: the free profile analysis",
+        "natural": [
+          320,
+          701
+        ],
+        "rect": {
+          "x": 1242,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 1370,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the home screen on the free tier",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 1498,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: lisa, the ai counsellor",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 1626,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 1754,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 1882,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2010,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the journey roadmap",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2138,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the feed on the free tier",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2266,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2394,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: replies and files in a chat",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2522,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2650,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the profile screen on the free tier",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2778,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the task list",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 2906,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: raising a concern",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3034,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: exploring programs",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3162,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the shortlist",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3290,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: exploring supervisors",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3418,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: tracking applications",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3546,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: the document hub",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3674,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: booking a call with an admissions expert",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3802,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "",
+        "alt": "ambitio app: settings",
+        "natural": [
+          0,
+          0
+        ],
+        "rect": {
+          "x": 3930,
+          "y": -811.8125,
+          "w": 114,
+          "h": 249.71875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/logos/nestafar.png",
+        "alt": "",
+        "natural": [
+          96,
+          96
+        ],
+        "rect": {
+          "x": 624,
+          "y": -332.546875,
+          "w": 34,
+          "h": 34
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/logos/flutteryourway.png",
+        "alt": "",
+        "natural": [
+          64,
+          64
+        ],
+        "rect": {
+          "x": 624,
+          "y": -264.453125,
+          "w": 34,
+          "h": 34
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/logos/ambitio.png",
+        "alt": "",
+        "natural": [
+          96,
+          96
+        ],
+        "rect": {
+          "x": 624,
+          "y": 57.59375,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/art/t/06.jpg",
+        "alt": "",
+        "natural": [
+          560,
+          557
+        ],
+        "rect": {
+          "x": 626.3696899414062,
+          "y": 410.7872314453125,
+          "w": 39.2606201171875,
+          "h": 50.394287109375
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/art/t/24.jpg",
+        "alt": "",
+        "natural": [
+          478,
+          560
+        ],
+        "rect": {
+          "x": 684.7686157226562,
+          "y": 411.0752258300781,
+          "w": 38.4627685546875,
+          "h": 49.81829833984375
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/art/t/22.jpg",
+        "alt": "",
+        "natural": [
+          451,
+          560
+        ],
+        "rect": {
+          "x": 743.1734008789062,
+          "y": 411.3708190917969,
+          "w": 37.6531982421875,
+          "h": 49.227142333984375
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/art/t/27.jpg",
+        "alt": "",
+        "natural": [
+          560,
+          462
+        ],
+        "rect": {
+          "x": 799.9767456054688,
+          "y": 410.50689697265625,
+          "w": 40.0465087890625,
+          "h": 50.9549560546875
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/me/me.webp",
+        "alt": "",
+        "natural": [
+          640,
+          640
+        ],
+        "rect": {
+          "x": 1082,
+          "y": 738.078125,
+          "w": 230,
+          "h": 230
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/me/brow-l.webp",
+        "alt": "",
+        "natural": [
+          640,
+          640
+        ],
+        "rect": {
+          "x": 1082,
+          "y": 738.078125,
+          "w": 230,
+          "h": 230
+        }
+      },
+      {
+        "src": "https://krishnagupta.web.app/me/brow-r.webp",
+        "alt": "",
+        "natural": [
+          640,
+          640
+        ],
+        "rect": {
+          "x": 1082,
+          "y": 738.078125,
+          "w": 230,
+          "h": 230
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "aria": "sound on, turn it off",
+        "cls": "sound-toggle",
+        "html": "<button type=\"button\" class=\"sound-toggle\" data-sound-toggle=\"\" data-haptic=\"none\" aria-pressed=\"true\" aria-label=\"sound on, turn it off\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path class=\"spk\" d=\"M3.5 7.8h2.6l3.6-3v10.4l-3.6-3H3.5z\"></path><path class=\"w1\" d=\"M12.6 7.4a3.6 3.6 0 0 1 0 5.2\"></path><path class=\"w2\" d=\"M14.9 5.2a6.8 6.8 0 0 1 0 9.6\"></path><path class=\"x\" d=\"M13 8l4 4m0-4l-4 4\"></path></svg></button>"
+      },
+      {
+        "text": "",
+        "aria": "switch between light and dark",
+        "cls": "icon-btn theme-btn",
+        "html": "<button type=\"button\" class=\"icon-btn theme-btn\" id=\"theme-btn\" aria-label=\"switch between light and dark\" data-haptic=\"none\"><svg class=\"icon i-sun\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"></circle><path d=\"M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4\"></path></svg> <svg class=\"icon i-moon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z\"></path></svg></button>"
+      },
+      {
+        "text": "",
+        "aria": "play my name on a flute",
+        "cls": "say-name",
+        "html": "<button type=\"button\" class=\"say-name\" id=\"say-name\" aria-label=\"play my name on a flute\" data-haptic=\"none\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18V5l11-2v13\"></path><circle cx=\"6\" cy=\"18\" r=\"3\"></circle><circle cx=\"17\" cy=\"16\" r=\"3\"></circle></svg></button>"
+      },
+      {
+        "text": "e.krishnagupta@gmail.com",
+        "aria": "copy my email address",
+        "cls": "copy-mail",
+        "html": "<button type=\"button\" class=\"copy-mail\" data-copy=\"e.krishnagupta@gmail.com\" data-haptic=\"none\" aria-label=\"copy my email address\">e.krishnagupta@gmail.com</button>"
+      },
+      {
+        "text": "before you hire me",
+        "aria": null,
+        "cls": "pill ask-pill",
+        "html": "<button type=\"button\" class=\"pill ask-pill\" id=\"ask-btn\" aria-expanded=\"false\" aria-controls=\"ask-tray\" data-haptic=\"none\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7\"></path><path d=\"M12 17.2h.01\"></path></svg>before you hire me</button>"
+      },
+      {
+        "text": "how soon can you start?",
+        "aria": null,
+        "cls": "ask-chip",
+        "html": "<button type=\"button\" class=\"ask-chip\" data-q=\"0\" data-haptic=\"none\">how soon can you start?</button>"
+      },
+      {
+        "text": "who shouldn’t hire you?",
+        "aria": null,
+        "cls": "ask-chip",
+        "html": "<button type=\"button\" class=\"ask-chip\" data-q=\"1\" data-haptic=\"none\">who shouldn’t hire you?</button>"
+      },
+      {
+        "text": "what are you best at?",
+        "aria": null,
+        "cls": "ask-chip",
+        "html": "<button type=\"button\" class=\"ask-chip\" data-q=\"2\" data-haptic=\"none\">what are you best at?</button>"
+      },
+      {
+        "text": "what makes you dangerous?",
+        "aria": null,
+        "cls": "ask-chip",
+        "html": "<button type=\"button\" class=\"ask-chip\" data-q=\"3\" data-haptic=\"none\">what makes you dangerous?</button>"
+      },
+      {
+        "text": "what do you still suck at?",
+        "aria": null,
+        "cls": "ask-chip",
+        "html": "<button type=\"button\" class=\"ask-chip\" data-q=\"4\" data-haptic=\"none\">what do you still suck at?</button>"
+      },
+      {
+        "text": "why is there a duck?",
+        "aria": null,
+        "cls": "ask-chip",
+        "html": "<button type=\"button\" class=\"ask-chip\" data-q=\"5\" data-haptic=\"none\">why is there a duck?</button>"
+      },
+      {
+        "text": "tl;dr",
+        "aria": null,
+        "cls": "tldr-btn",
+        "html": "<button type=\"button\" class=\"tldr-btn\" id=\"tldr-btn\" aria-expanded=\"false\" aria-controls=\"tldr-thread\" data-haptic=\"none\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z\"></path></svg> <span>tl;dr</span></button>"
+      },
+      {
+        "text": "the long version",
+        "aria": null,
+        "cls": "text-btn",
+        "html": "<button type=\"button\" class=\"text-btn\" id=\"more-btn\" aria-expanded=\"false\" aria-controls=\"highlights\"><span>the long version</span><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"></path></svg></button>"
+      },
+      {
+        "text": "nestafar\n\nflutter intern\n\noct – dec '24",
+        "aria": null,
+        "cls": "role-head",
+        "html": "<button type=\"button\" class=\"role-head\" aria-expanded=\"false\" aria-controls=\"r-nestafar\"><img class=\"logo logo-full\" src=\"logos/nestafar.png\" alt=\"\" width=\"34\" height=\"34\" loading=\"lazy\"> <span class=\"role-title\"><h3>nestafar</h3><p>flutter intern</p></span><span class=\"role-when\">oct – dec '24</span> <svg class=\"icon chev\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"></path></svg></button>"
+      },
+      {
+        "text": "flutter your way\n\nflutter & qa intern\n\nsep – oct '24",
+        "aria": null,
+        "cls": "role-head",
+        "html": "<button type=\"button\" class=\"role-head\" aria-expanded=\"false\" aria-controls=\"r-fyw\"><img class=\"logo\" src=\"logos/flutteryourway.png\" alt=\"\" width=\"34\" height=\"34\" loading=\"lazy\"> <span class=\"role-title\"><h3>flutter your way</h3><p>flutter &amp; qa intern</p></span><span class=\"role-when\">sep – oct '24</span> <svg class=\"icon chev\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 9l6 6 6-6\"></path></svg></button>"
+      },
+      {
+        "text": "",
+        "aria": "harshit rathi, founding engineer, ambitio",
+        "cls": "q-person on",
+        "html": "<button type=\"button\" class=\"q-person on\" data-name=\"harshit\" data-haptic=\"flip\" aria-label=\"harshit rathi, founding engineer, ambitio\" aria-pressed=\"true\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "sakshi singh, senior customer success, ambitio",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"sakshi\" data-haptic=\"flip\" aria-label=\"sakshi singh, senior customer success, ambitio\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "shubhojyoti ganguly, founder, nestafar",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"shubhojyoti\" data-haptic=\"flip\" aria-label=\"shubhojyoti ganguly, founder, nestafar\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "debottam upadhyaya, product & tech, nestafar",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"debottam\" data-haptic=\"flip\" aria-label=\"debottam upadhyaya, product &amp; tech, nestafar\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "godson david, engineer, nestafar",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"godson\" data-haptic=\"flip\" aria-label=\"godson david, engineer, nestafar\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "jyotiraditya chauhan, developer, flutter your way",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"jyotiraditya\" data-haptic=\"flip\" aria-label=\"jyotiraditya chauhan, developer, flutter your way\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "ajay sharma, mentor, flutter your way",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"ajay\" data-haptic=\"flip\" aria-label=\"ajay sharma, mentor, flutter your way\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "jit banerjee, ceo, cehpoint",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"jit\" data-haptic=\"flip\" aria-label=\"jit banerjee, ceo, cehpoint\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "abdul rahman, manager, the mtrench",
+        "cls": "q-person",
+        "html": "<button type=\"button\" class=\"q-person\" data-name=\"abdul\" data-haptic=\"flip\" aria-label=\"abdul rahman, manager, the mtrench\" aria-pressed=\"false\"></button>"
+      },
+      {
+        "text": "",
+        "aria": "copy email address",
+        "cls": "copy-btn",
+        "html": "<button type=\"button\" class=\"copy-btn\" data-copy=\"e.krishnagupta@gmail.com\" data-haptic=\"none\" aria-label=\"copy email address\"><svg class=\"icon i-copy\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2.5\"></rect><path d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"></path></svg> <svg class=\"icon i-check\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"></path></svg></button>"
+      },
+      {
+        "text": "tidy up",
+        "aria": null,
+        "cls": "pile-tidy",
+        "html": "<button type=\"button\" class=\"pile-tidy\" data-tidy=\"\" data-haptic=\"poof\">tidy up</button>"
+      },
+      {
+        "text": "sound on",
+        "aria": "sound on, turn it off",
+        "cls": "footer-switch",
+        "html": "<button type=\"button\" class=\"footer-switch\" data-sound-toggle=\"\" data-haptic=\"none\" aria-pressed=\"true\" aria-label=\"sound on, turn it off\">sound <span data-sound-label=\"\">on</span></button>"
+      },
+      {
+        "text": "haptics on",
+        "aria": null,
+        "cls": "haptics-toggle footer-switch",
+        "html": "<button type=\"button\" class=\"haptics-toggle footer-switch\" hidden=\"\">haptics <span>on</span></button>"
+      }
+    ],
+    "candidates": []
+  },
+  "reactions": {},
+  "scroll": [
+    {
+      "y": 0,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "krishna gupta mobile engineer with an artist’s eye",
+          "cls": "profile",
+          "top": 262,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H1",
+          "text": "krishna gupta",
+          "cls": "name reveal visible settled",
+          "top": 303,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "tag": "SECTION",
+          "text": "about i build mobile apps, mostly with flutter. i've be",
+          "cls": "sec",
+          "top": 556,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "about",
+          "cls": "",
+          "top": 572,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "experience ambitio working mobile engineer bengaluru pr",
+          "cls": "sec",
+          "top": 908,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "experience",
+          "cls": "",
+          "top": 924,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "ARTICLE",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr",
+          "cls": "role-main reveal visible settled",
+          "top": 991,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "tag": "H3",
+          "text": "ambitio working",
+          "cls": "",
+          "top": 991,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    },
+    {
+      "y": 500,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "about i build mobile apps, mostly with flutter. i've be",
+          "cls": "sec",
+          "top": 56,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "about",
+          "cls": "",
+          "top": 72,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "experience ambitio working mobile engineer bengaluru pr",
+          "cls": "sec",
+          "top": 408,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "experience",
+          "cls": "",
+          "top": 424,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "ARTICLE",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr",
+          "cls": "role-main reveal visible settled",
+          "top": 491,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "tag": "H3",
+          "text": "ambitio working",
+          "cls": "",
+          "top": 491,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    },
+    {
+      "y": 1000,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "experience ambitio working mobile engineer bengaluru pr",
+          "cls": "sec",
+          "top": -92,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "ARTICLE",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr",
+          "cls": "role-main reveal visible settled",
+          "top": -9,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "tag": "H3",
+          "text": "ambitio working",
+          "cls": "",
+          "top": -9,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H3",
+          "text": "nestafar",
+          "cls": "",
+          "top": 1006,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H3",
+          "text": "flutter your way",
+          "cls": "",
+          "top": 1074,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    },
+    {
+      "y": 1500,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "experience ambitio working mobile engineer bengaluru pr",
+          "cls": "sec",
+          "top": -592,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "ARTICLE",
+          "text": "ambitio working mobile engineer bengaluru present tl;dr",
+          "cls": "role-main reveal visible settled",
+          "top": -509,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "tag": "H3",
+          "text": "nestafar",
+          "cls": "",
+          "top": 505,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H3",
+          "text": "flutter your way",
+          "cls": "",
+          "top": 573,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "what people say 1 / 9 he quickly took strong ownership ",
+          "cls": "sec",
+          "top": 725,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "what people say",
+          "cls": "",
+          "top": 741,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "say hi i'm always up for a conversation, about work or ",
+          "cls": "sec",
+          "top": 1025,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "say hi",
+          "cls": "",
+          "top": 1041,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    },
+    {
+      "y": 2000,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "experience ambitio working mobile engineer bengaluru pr",
+          "cls": "sec",
+          "top": -1092,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H3",
+          "text": "nestafar",
+          "cls": "",
+          "top": 5,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H3",
+          "text": "flutter your way",
+          "cls": "",
+          "top": 73,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "what people say 1 / 9 he quickly took strong ownership ",
+          "cls": "sec",
+          "top": 225,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "what people say",
+          "cls": "",
+          "top": 241,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "say hi i'm always up for a conversation, about work or ",
+          "cls": "sec",
+          "top": 525,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "say hi",
+          "cls": "",
+          "top": 541,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    },
+    {
+      "y": 2340,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "what people say 1 / 9 he quickly took strong ownership ",
+          "cls": "sec",
+          "top": -115,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "say hi i'm always up for a conversation, about work or ",
+          "cls": "sec",
+          "top": 185,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "say hi",
+          "cls": "",
+          "top": 201,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    },
+    {
+      "y": 2340,
+      "items": [
+        {
+          "tag": "SECTION",
+          "text": "what people say 1 / 9 he quickly took strong ownership ",
+          "cls": "sec",
+          "top": -115,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "SECTION",
+          "text": "say hi i'm always up for a conversation, about work or ",
+          "cls": "sec",
+          "top": 185,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        },
+        {
+          "tag": "H2",
+          "text": "say hi",
+          "cls": "",
+          "top": 201,
+          "opacity": "1",
+          "transform": "none",
+          "animation": "all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.entrance-overlay { position: fixed; z-index: 1000; inset: 0; overflow: hidden; background: var(--paper); }
+.entrance-portrait { position: fixed; z-index: 1001; top: 50%; left: 50%; width: 200px; height: 200px; overflow: hidden; border: 1px solid var(--line); border-radius: 36px; background: var(--paper); transform: translate(-50%,-50%); will-change: transform,width,height,border-radius,opacity; }
+.entrance-avatar-art,.entrance-avatar-base,.entrance-avatar-brow,.entrance-face-overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
+.entrance-avatar-art { inset: auto; left: -36.5%; top: -8%; width: 173%; height: 173%; }
+.entrance-avatar-base,.entrance-avatar-brow { display: block; object-fit: contain; user-select: none; pointer-events: none; }
+.entrance-dark-layer { display: none; }
+:root[data-theme='dark'] .entrance-light-layer { display: none; }
+:root[data-theme='dark'] .entrance-dark-layer { display: block; }
+.entrance-face-overlay { pointer-events: none; }
+.entrance-face-overlay svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.entrance-face-overlay .me-pupil { fill: var(--ink); }
+.entrance-face-overlay .me-mouth { fill: none; stroke: var(--ink); stroke-width: 14px; stroke-linecap: round; }
+.entrance-face-overlay .me-mouth-o { fill: var(--ink); stroke: none; opacity: 0; }
+.entrance-face-overlay .me-mouth-smile { stroke-width: 12px; opacity: 0; }
+:root[data-theme='dark'] .entrance-face-overlay .me-pupil { fill: #ededed; }
+:root[data-theme='dark'] .entrance-face-overlay .me-mouth { stroke: #ededed; }
+:root[data-theme='dark'] .entrance-face-overlay .me-mouth-o { fill: #ededed; }
+.app-content { opacity: 1; }
+:root[data-entrance='pending'] .app-content,:root[data-entrance='active'] .app-content { visibility: hidden; opacity: 0; }
+:root[data-entrance='active'] .app-content { visibility: visible; opacity: 0; filter: blur(7px); }
+:root[data-entrance='active'] [data-profile-avatar] { opacity: 0 !important; }
+@media (prefers-reduced-motion: reduce) { .entrance-overlay { display: none; } }

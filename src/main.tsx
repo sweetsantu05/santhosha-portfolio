@@ -14,6 +14,12 @@ try {
   }
 } catch { /* The default light theme remains available when storage is disabled. */ }
 
+if (window.location.pathname === '/' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  try {
+    if (localStorage.getItem('santhosha-entry-complete') !== 'yes') document.documentElement.dataset.entrance = 'pending'
+  } catch { /* A storage-disabled visit still gets a safe, short entrance. */ }
+}
+
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <BrowserRouter><App /></BrowserRouter>

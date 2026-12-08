@@ -43,7 +43,7 @@ export default function ArtworkGallery({ items }: { items: ArtworkGalleryItem[] 
   function move(delta: number) { setActive(index => index === null ? null : (index + delta + items.length) % items.length) }
   if (!items.length) return null
   return <section className="artwork-gallery" aria-label="Illustration gallery">
-    <div className="artwork-gallery-prints">{items.map((item, index) => <figure key={`${item.src}-${item.title ?? item.alt}`}>
+    <div className="artwork-gallery-prints">{items.map((item, index) => <figure key={`${item.src}-${item.title ?? item.alt}`} data-reveal data-reveal-delay={String(index * .08)}>
       <button type="button" className="artwork-print" onClick={() => setActive(index)} aria-label={`View ${item.title ?? item.alt}`}>
         <img src={item.src} alt={item.alt} loading="lazy" decoding="async" />
         {(item.title || item.description || item.credit) && <span className="artwork-print-caption"><strong>{item.title}</strong>{item.credit && <small>{item.credit}</small>}{item.description && <small>{item.description}</small>}</span>}

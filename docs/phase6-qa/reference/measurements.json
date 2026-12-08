@@ -1,5 +1,5 @@
 {
-  "inspectedAt": "2026-12-08T07:11:24.035Z",
+  "inspectedAt": "2026-12-08T13:46:21.267Z",
   "routes": {
     "/about:light": {
       "initial": {
@@ -2191,7 +2191,7 @@
     {
       "text": "send me a postcard",
       "href": "https://krishnagupta.web.app/postcards.html",
-      "cls": "cover-stamp reveal visible"
+      "cls": "cover-stamp reveal"
     },
     {
       "text": "ambitio",
@@ -2345,10 +2345,10 @@
     "afterEntryClick": {
       "url": "https://krishnagupta.web.app/postcards",
       "title": "krishna / postcards",
-      "body": "k.\nabout\nwork\ncase studies\nhuman.\n\nhome  /  postcards\n\npostcards\n\nsend me one, no strings attached. sign it if you want me to know it’s you, or leave the name off. it goes up on this page, stamped with one of my paintings.\n\npick a stamp\nfrom above,\nor drag one\nhere\nfrom\n\npost it\nthe mailbox\nopening the mailbox...\n\nthanks for writing.\n\ni read every one.\n\nmore about me\n\nmy “maybe i’ll use this someday” pile\n\ndrag it, throw it, tidy up\n\n© 2026 krishna gupta · bengaluru · the old site\ncassette song: local forecast by kevin macleod, edited · cc by 4.0\n\nsound on\n\n2.6×",
+      "body": "k.\nabout\nwork\ncase studies\nhuman.\n\nhome  /  postcards\n\npostcards\n\nsend me one, no strings attached. sign it if you want me to know it’s you, or leave the name off. it goes up on this page, stamped with one of my paintings.\n\npick a stamp\nfrom above,\nor drag one\nhere\nfrom\n\npost it\nthe mailbox\n56 so far\n\n;,', jkuyt\n\n07 dec\n\nhi great portfolio never seen such cool interactions do you tutorial or guide to make such cool components?\n\n06 dec\n\nStumbled upon this cool portfolio... Hands down the coolest one!\n\n06 dec\n\nI really loved this portfolio, i hope i can create something like this someday..\n\n06 dec\n\nthe eyes tell it all my boy\n\nfrom from your love\n\n02 dec\n\nYou may not know me, and perhaps our paths have never crossed, but I just wanted to send a little kindness your way.\n\nfrom Your loved one since childhood\n\n29 nov\n\npage 1 of 10\n\nthanks for writing.\n\ni read every one.\n\nmore about me\n\nmy “maybe i’ll use this someday” pile\n\ndrag it, throw it, tidy up\n\n© 2026 krishna gupta · bengaluru \n1\n9\n:\n1\n6\n:\n2\n4\n · the old site\ncassette song: local forecast by kevin macleod, edited · cc by 4.0\n\nsound on\n\n2.6×",
       "dialogs": [],
       "forms": [
-        "<form class=\"pc pc-blank\" id=\"pc-form\" autocomplete=\"off\"><div class=\"pc-msg\"><textarea id=\"pc-text\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" spellcheck=\"false\" maxlength=\"240\" rows=\"5\" placeholder=\"i'd like to know who's writing.\" aria-label=\"your postcard\"></textarea> <span class=\"pc-count\" id=\"pc-count\" aria-hidden=\"true\"></span><span class=\"type-cursor\" style=\"left: 2px; top: 9px;\"></span></div><div class=\"pc-side\"><div class=\"pc-stamp-slot\" id=\"pc-slot\"><svg class=\"slot-edge\" viewBox=\"-1 -1 98 122\" aria-hidden=\"true\"><path d=\"M2.15 0L3.85 0A2.15 2.15 0 0 0 8.15 0L9.85 0A2.15 2.15 0 0 0 14.15 0L15.85 0A2.15 2.15 0 0 0 20.15 0L21.85 0A2.15 2.15 0 0 0 26.15 0L27.85 0A2.15 2.15 0 0 0 32.15 0L33.85 0A2.15 2.15 0 0 0 38.15 0L39.85 0A2.15 2.15 0 0 0 44.15 0L45.85 0A2.15 2.15 0 0 0 50.15 0L51.85 0A2.15 2.15 0 0 0 56.15 0L57.85 0A2.15 2.15 0 0 0 62.15 0L63.85 0A2.15 2.15 0 0 0 68.15 0L69.85 0A2.15 2.15 0 0 0 74.15 0L75.85 0A2.15 2.15 0 0 0 80.15 0L81.85 0A2.15 2.15 0 0 0 86.15 0L87.85 0A2.15 2.15 0 0 0 92.15 0L93.85 0A2.15 2.15 0 0 0 96 2.15L96 3.85A2.15 2.15 0 0 0 96 8.15L96 9.85A2.15 2.15 0 0 0 96 14.15L96 15.85A2.15 2.15 0 0 0 96 20.15L96 21.85A2.15 2.15 0 0 0 96 26.15L96 27.85A2.15 2.15 0 0 0 96 32.15L96 33.85A2.15 2.15 0 0 0 96 38.15L96 39.85A2.15 2.15 0 0 0 96 44.15L96 45.85A2.15 2.15 0 0 0 96 50.15L96 51.85A2.15 2.15 0 0 0 96 56.15L96 57.85A2.15 2.15 0 0 0 96 62.15L96 63.85A2.15 2.15 0 0 0 96 68.15L96 69.85A2.15 2.15 0 0 0 96 74.15L96 75.85A2.15 2.15 0 0 0 96 80.15L96 81.85A2.15 2.15 0 0 0 96 86.15L96 87.85A2.15 2.15 0 0 0 96 92.15L96 93.85A2.15 2.15 0 0 0 96 98.15L96 99.85A2.15 2.15 0 0 0 96 104.15L96 105.85A2.15 2.15 0 0 0 96 110.15L96 111.85A2.15 2.15 0 0 0 96 116.15L96 117.85A2.15 2.15 0 0 0 93.85 120L92.15 120A2.15 2.15 0 0 0 87.85 120L86.15 120A2.15 2.15 0 0 0 81.85 120L80.15 120A2.15 2.15 0 0 0 75.85 120L74.15 120A2.15 2.15 0 0 0 69.85 120L68.15 120A2.15 2.15 0 0 0 63.85 120L62.15 120A2.15 2.15 0 0 0 57.85 120L56.15 120A2.15 2.15 0 0 0 51.85 120L50.15 120A2.15 2.15 0 0 0 45.85 120L44.15 120A2.15 2.15 0 0 0 39.85 120L38.15 120A2.15 2.15 0 0 0 33.85 120L32.15 120A2.15 2.15 0 0 0 27.85 120L26.15 120A2.15 2.15 0 0 0 21.85 120L20.15 120A2.15 2.15 0 0 0 15.85 120L14.15 120A2.15 2.15 0 0 0 9.85 120L8.15 120A2.15 2.15 0 0 0 3.85 120L2.15 120A2.15 2.15 0 0 0 0 117.85L0 116.15A2.15 2.15 0 0 0 0 111.85L0 110.15A2.15 2.15 0 0 0 0 105.85L0 104.15A2.15 2.15 0 0 0 0 99.85L0 98.15A2.15 2.15 0 0 0 0 93.85L0 92.15A2.15 2.15 0 0 0 0 87.85L0 86.15A2.15 2.15 0 0 0 0 81.85L0 80.15A2.15 2.15 0 0 0 0 75.85L0 74.15A2.15 2.15 0 0 0 0 69.85L0 68.15A2.15 2.15 0 0 0 0 63.85L0 62.15A2.15 2.15 0 0 0 0 57.85L0 56.15A2.15 2.15 0 0 0 0 51.85L0 50.15A2.15 2.15 0 0 0 0 45.85L0 44.15A2.15 2.15 0 0 0 0 39.85L0 38.15A2.15 2.15 0 0 0 0 33.85L0 32.15A2.15 2.15 0 0 0 0 27.85L0 26.15A2.15 2.15 0 0 0 0 21.85L0 20.15A2.15 2.15 0 0 0 0 15.85L0 14.15A2.15 2.15 0 0 0 0 9.85L0 8.15A2.15 2.15 0 0 0 0 3.85L0 2.15A2.15 2.15 0 0 0 2.15 0Z\"></path></svg><span>pick a stamp<br>from above,<br>or drag one<br>here</span></div><label class=\"pc-lines pc-from\"><span class=\"cap\" aria-hidden=\"true\">from</span><i></i><i></i><i></i><textarea id=\"pc-from\" rows=\"3\" maxlength=\"30\" placeholder=\"a stranger\" spellcheck=\"false\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" aria-label=\"sign it, if you want (optional)\"></textarea></label></div></form>"
+        "<form class=\"pc pc-blank\" id=\"pc-form\" autocomplete=\"off\"><div class=\"pc-msg\"><textarea id=\"pc-text\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" spellcheck=\"false\" maxlength=\"240\" rows=\"5\" placeholder=\"a few words is plenty.\" aria-label=\"your postcard\"></textarea> <span class=\"pc-count\" id=\"pc-count\" aria-hidden=\"true\"></span><span class=\"type-cursor\" style=\"left: 2px; top: 9px;\"></span></div><div class=\"pc-side\"><div class=\"pc-stamp-slot\" id=\"pc-slot\"><svg class=\"slot-edge\" viewBox=\"-1 -1 98 122\" aria-hidden=\"true\"><path d=\"M2.15 0L3.85 0A2.15 2.15 0 0 0 8.15 0L9.85 0A2.15 2.15 0 0 0 14.15 0L15.85 0A2.15 2.15 0 0 0 20.15 0L21.85 0A2.15 2.15 0 0 0 26.15 0L27.85 0A2.15 2.15 0 0 0 32.15 0L33.85 0A2.15 2.15 0 0 0 38.15 0L39.85 0A2.15 2.15 0 0 0 44.15 0L45.85 0A2.15 2.15 0 0 0 50.15 0L51.85 0A2.15 2.15 0 0 0 56.15 0L57.85 0A2.15 2.15 0 0 0 62.15 0L63.85 0A2.15 2.15 0 0 0 68.15 0L69.85 0A2.15 2.15 0 0 0 74.15 0L75.85 0A2.15 2.15 0 0 0 80.15 0L81.85 0A2.15 2.15 0 0 0 86.15 0L87.85 0A2.15 2.15 0 0 0 92.15 0L93.85 0A2.15 2.15 0 0 0 96 2.15L96 3.85A2.15 2.15 0 0 0 96 8.15L96 9.85A2.15 2.15 0 0 0 96 14.15L96 15.85A2.15 2.15 0 0 0 96 20.15L96 21.85A2.15 2.15 0 0 0 96 26.15L96 27.85A2.15 2.15 0 0 0 96 32.15L96 33.85A2.15 2.15 0 0 0 96 38.15L96 39.85A2.15 2.15 0 0 0 96 44.15L96 45.85A2.15 2.15 0 0 0 96 50.15L96 51.85A2.15 2.15 0 0 0 96 56.15L96 57.85A2.15 2.15 0 0 0 96 62.15L96 63.85A2.15 2.15 0 0 0 96 68.15L96 69.85A2.15 2.15 0 0 0 96 74.15L96 75.85A2.15 2.15 0 0 0 96 80.15L96 81.85A2.15 2.15 0 0 0 96 86.15L96 87.85A2.15 2.15 0 0 0 96 92.15L96 93.85A2.15 2.15 0 0 0 96 98.15L96 99.85A2.15 2.15 0 0 0 96 104.15L96 105.85A2.15 2.15 0 0 0 96 110.15L96 111.85A2.15 2.15 0 0 0 96 116.15L96 117.85A2.15 2.15 0 0 0 93.85 120L92.15 120A2.15 2.15 0 0 0 87.85 120L86.15 120A2.15 2.15 0 0 0 81.85 120L80.15 120A2.15 2.15 0 0 0 75.85 120L74.15 120A2.15 2.15 0 0 0 69.85 120L68.15 120A2.15 2.15 0 0 0 63.85 120L62.15 120A2.15 2.15 0 0 0 57.85 120L56.15 120A2.15 2.15 0 0 0 51.85 120L50.15 120A2.15 2.15 0 0 0 45.85 120L44.15 120A2.15 2.15 0 0 0 39.85 120L38.15 120A2.15 2.15 0 0 0 33.85 120L32.15 120A2.15 2.15 0 0 0 27.85 120L26.15 120A2.15 2.15 0 0 0 21.85 120L20.15 120A2.15 2.15 0 0 0 15.85 120L14.15 120A2.15 2.15 0 0 0 9.85 120L8.15 120A2.15 2.15 0 0 0 3.85 120L2.15 120A2.15 2.15 0 0 0 0 117.85L0 116.15A2.15 2.15 0 0 0 0 111.85L0 110.15A2.15 2.15 0 0 0 0 105.85L0 104.15A2.15 2.15 0 0 0 0 99.85L0 98.15A2.15 2.15 0 0 0 0 93.85L0 92.15A2.15 2.15 0 0 0 0 87.85L0 86.15A2.15 2.15 0 0 0 0 81.85L0 80.15A2.15 2.15 0 0 0 0 75.85L0 74.15A2.15 2.15 0 0 0 0 69.85L0 68.15A2.15 2.15 0 0 0 0 63.85L0 62.15A2.15 2.15 0 0 0 0 57.85L0 56.15A2.15 2.15 0 0 0 0 51.85L0 50.15A2.15 2.15 0 0 0 0 45.85L0 44.15A2.15 2.15 0 0 0 0 39.85L0 38.15A2.15 2.15 0 0 0 0 33.85L0 32.15A2.15 2.15 0 0 0 0 27.85L0 26.15A2.15 2.15 0 0 0 0 21.85L0 20.15A2.15 2.15 0 0 0 0 15.85L0 14.15A2.15 2.15 0 0 0 0 9.85L0 8.15A2.15 2.15 0 0 0 0 3.85L0 2.15A2.15 2.15 0 0 0 2.15 0Z\"></path></svg><span>pick a stamp<br>from above,<br>or drag one<br>here</span></div><label class=\"pc-lines pc-from\"><span class=\"cap\" aria-hidden=\"true\">from</span><i></i><i></i><i></i><textarea id=\"pc-from\" rows=\"3\" maxlength=\"30\" placeholder=\"a stranger\" spellcheck=\"false\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" aria-label=\"sign it, if you want (optional)\"></textarea></label></div></form>"
       ],
       "buttons": [
         {
@@ -2372,6 +2372,16 @@
           "cls": "pc-post"
         },
         {
+          "text": "",
+          "label": "previous page",
+          "cls": "mb-arrow"
+        },
+        {
+          "text": "",
+          "label": "next page",
+          "cls": "mb-arrow"
+        },
+        {
           "text": "tidy up",
           "label": null,
           "cls": "pile-tidy"
@@ -2387,7 +2397,7 @@
           "tag": "TEXTAREA",
           "type": "textarea",
           "name": "",
-          "placeholder": "i'd like to know who's writing.",
+          "placeholder": "a few words is plenty.",
           "aria": "your postcard"
         },
         {
@@ -2400,7 +2410,19 @@
       ],
       "imgs": [
         {
-          "src": "",
+          "src": "https://krishnagupta.web.app/art/t/24.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/06.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/34.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/04.jpg",
           "alt": ""
         },
         {
@@ -2408,11 +2430,23 @@
           "alt": ""
         },
         {
-          "src": "",
+          "src": "https://krishnagupta.web.app/art/t/08.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/27.jpg",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/04.jpg",
           "alt": ""
         },
         {
           "src": "",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/art/t/08.jpg",
           "alt": ""
         },
         {
@@ -2458,7 +2492,7 @@
     "before": {
       "url": "https://krishnagupta.web.app/",
       "active": "BODY",
-      "body": "k.\nabout\nwork\ncase studies\nhuman.\n01 / 04 · goldfish\ni painted this.\ngo on, ruffle it.\nsend me a postcard\n\nkrishna gupta\n\nmobile engineer with an artist’s eye\n\nmobile engineer at ambitio\n12:41 pm · tuesday\nbengaluru, india\ne.krishnagupta@gmail.com\ncopied\nlinkedin\ngithub\nresume\ninstagram\nbefore you hire me\n\ngo on, ask. i’ll answer from up there.\n\nhow soon can you start?\nwho shouldn’t hire you?\nwhat are you best at?\nwhat makes you dangerous?\nwhat do you still suck at?\nwhy is there a duck?\n\nabout\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, shipping apps in ed-tech, hospitality and social networking, and a few of them i got to take from a rough prototype all the way to the store, and then kept them running long after launch.\n\ni care more about why we're building something than how to build it. i like being there before anything gets built, figuring out who it's actually for, and if something's going to slip, i'll tell you early. i'd rather ask an awk",
+      "body": "k.\nabout\nwork\ncase studies\nhuman.\n01 / 04 · goldfish\ni painted this.\ngo on, ruffle it.\nsend me a postcard\n\nkrishna gupta\n\nmobile engineer with an artist’s eye\n\nmobile engineer at ambitio\n7:16 pm · tuesday\nbengaluru, india\ne.krishnagupta@gmail.com\ncopied\nlinkedin\ngithub\nresume\ninstagram\nbefore you hire me\n\ngo on, ask. i’ll answer from up there.\n\nhow soon can you start?\nwho shouldn’t hire you?\nwhat are you best at?\nwhat makes you dangerous?\nwhat do you still suck at?\nwhy is there a duck?\n\nabout\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, shipping apps in ed-tech, hospitality and social networking, and a few of them i got to take from a rough prototype all the way to the store, and then kept them running long after launch.\n\ni care more about why we're building something than how to build it. i like being there before anything gets built, figuring out who it's actually for, and if something's going to slip, i'll tell you early. i'd rather ask an awkw",
       "classes": [
         "highlights",
         "lightbox"
@@ -2466,7 +2500,7 @@
     },
     "after": {
       "url": "https://krishnagupta.web.app/",
-      "body": "k.\nabout\nwork\ncase studies\nhuman.\n01 / 04 · goldfish\ni painted this.\ngo on, ruffle it.\nsend me a postcard\n\nkrishna gupta\n\nmobile engineer with an artist’s eye\n\nmobile engineer at ambitio\n12:41 pm · tuesday\nbengaluru, india\ne.krishnagupta@gmail.com\ncopied\nlinkedin\ngithub\nresume\ninstagram\nbefore you hire me\n\ngo on, ask. i’ll answer from up there.\n\nhow soon can you start?\nwho shouldn’t hire you?\nwhat are you best at?\nwhat makes you dangerous?\nwhat do you still suck at?\nwhy is there a duck?\n\nabout\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, shipping apps in ed-tech, hospitality and social networking, and a few of them i got to take from a rough prototype all the way to the store, and then kept them running long after launch.\n\ni care more about why we're building something than how to build it. i like being there before anything gets built, figuring out who it's actually for, and if something's going to slip, i'll tell you early. i'd rather ask an awk",
+      "body": "k.\nabout\nwork\ncase studies\nhuman.\n01 / 04 · goldfish\ni painted this.\ngo on, ruffle it.\nsend me a postcard\n\nkrishna gupta\n\nmobile engineer with an artist’s eye\n\nmobile engineer at ambitio\n7:16 pm · tuesday\nbengaluru, india\ne.krishnagupta@gmail.com\ncopied\nlinkedin\ngithub\nresume\ninstagram\nbefore you hire me\n\ngo on, ask. i’ll answer from up there.\n\nhow soon can you start?\nwho shouldn’t hire you?\nwhat are you best at?\nwhat makes you dangerous?\nwhat do you still suck at?\nwhy is there a duck?\n\nabout\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, shipping apps in ed-tech, hospitality and social networking, and a few of them i got to take from a rough prototype all the way to the store, and then kept them running long after launch.\n\ni care more about why we're building something than how to build it. i like being there before anything gets built, figuring out who it's actually for, and if something's going to slip, i'll tell you early. i'd rather ask an awkw",
       "classes": [
         "highlights",
         "lightbox"
@@ -2475,8 +2509,271 @@
     }
   },
   "pile": {
-    "count": 0,
-    "before": [],
+    "count": 13,
+    "before": [
+      {
+        "cls": "pile-item",
+        "style": "width: 72px; height: 51.84px; transform-origin: 36px 25.92px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 72,
+          "h": 51.828125
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 80.625,
+          "h": 50.390625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 77.76px; height: 57.6px; transform-origin: 38.88px 28.8px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 77.75,
+          "h": 57.59375
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 33.12px; height: 72px; transform-origin: 16.56px 36px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 33.109375,
+          "h": 72
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 48.96px; height: 56.16px; transform-origin: 24.48px 33.12px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 48.953125,
+          "h": 56.15625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 51.84px; height: 44.64px; transform-origin: 25.92px 22.32px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 51.828125,
+          "h": 44.625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 33.12px; height: 43.2px; transform-origin: 16.56px 21.6px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 33.109375,
+          "h": 43.1875
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 40.32px; height: 63.36px; transform-origin: 20.16px 31.68px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 40.3125,
+          "h": 63.359375
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 44.64px; height: 108px; transform-origin: 22.32px 54px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 44.625,
+          "h": 108
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 152.64px; height: 11.52px; transform-origin: 76.32px 5.76px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 152.625,
+          "h": 11.515625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 45.36px; height: 35.28px; transform-origin: 22.68px 17.64px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 45.359375,
+          "h": 35.265625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 83.52px; height: 38.88px; transform-origin: 41.76px 19.44px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 83.515625,
+          "h": 38.875
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 50.4px; height: 108px; transform-origin: 25.2px 60.338px;",
+        "rect": {
+          "x": 360,
+          "y": 2978.078125,
+          "w": 50.390625,
+          "h": 108
+        }
+      }
+    ],
+    "afterRelease": [
+      {
+        "cls": "pile-item in",
+        "style": "width: 72px; height: 51.84px; transform-origin: 36px 25.92px; transform: translate3d(249.2px, 277.6px, 0px) rotate(-0.0206rad);",
+        "rect": {
+          "x": 608.6737060546875,
+          "y": 734.942138671875,
+          "w": 73.0523681640625,
+          "h": 53.3001708984375
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(386.2px, 264.2px, 0px) rotate(0.4684rad);",
+        "rect": {
+          "x": 739.1702880859375,
+          "y": 706.78955078125,
+          "w": 94.6903076171875,
+          "h": 81.362060546875
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 77.76px; height: 57.6px; transform-origin: 38.88px 28.8px; transform: translate3d(215.3px, 178.6px, 0px) rotate(0.1682rad);",
+        "rect": {
+          "x": 571.0283813476562,
+          "y": 630.5757446289062,
+          "w": 86.29443359375,
+          "h": 69.79693603515625
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 33.12px; height: 72px; transform-origin: 16.56px 36px; transform: translate3d(297.7px, 119.8px, 0px) rotate(-0.2994rad);",
+        "rect": {
+          "x": 647.818603515625,
+          "y": 574.5984497070312,
+          "w": 52.8726806640625,
+          "h": 78.5625
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 48.96px; height: 56.16px; transform-origin: 24.48px 33.12px; transform: translate3d(333.5px, 88.5px, 0px) rotate(-0.6674rad);",
+        "rect": {
+          "x": 678.2531127929688,
+          "y": 538.5369873046875,
+          "w": 73.20709228515625,
+          "h": 74.4063720703125
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 51.84px; height: 44.64px; transform-origin: 25.92px 22.32px; transform: translate3d(389px, 24.2px, 0px) rotate(0.0848rad);",
+        "rect": {
+          "x": 747.2039794921875,
+          "y": 480.1629333496094,
+          "w": 55.4215087890625,
+          "h": 48.854400634765625
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 33.12px; height: 43.2px; transform-origin: 16.56px 21.6px; transform: translate3d(243.2px, -23.6px, 0px) rotate(-0.1202rad);",
+        "rect": {
+          "x": 600.7294311523438,
+          "y": 432.6495361328125,
+          "w": 38.04913330078125,
+          "h": 46.846038818359375
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 40.32px; height: 63.36px; transform-origin: 20.16px 31.68px; transform: translate3d(327.8px, -59.3px, 0px) rotate(0.5729rad);",
+        "rect": {
+          "x": 673.846435546875,
+          "y": 392.9082336425781,
+          "w": 68.22119140625,
+          "h": 75.09518432617188
+        }
+      },
+      {
+        "cls": "pile-item in",
+        "style": "width: 44.64px; height: 108px; transform-origin: 22.32px 54px; transform: translate3d(179.8px, -133.1px, 0px) rotate(0.417rad);",
+        "rect": {
+          "x": 519.8416137695312,
+          "y": 320.5654296875,
+          "w": 84.5430908203125,
+          "h": 116.81927490234375
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 152.64px; height: 11.52px; transform-origin: 76.32px 5.76px;",
+        "rect": {
+          "x": 360,
+          "y": 458.078125,
+          "w": 152.625,
+          "h": 11.515625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 45.36px; height: 35.28px; transform-origin: 22.68px 17.64px;",
+        "rect": {
+          "x": 360,
+          "y": 458.078125,
+          "w": 45.359375,
+          "h": 35.265625
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 83.52px; height: 38.88px; transform-origin: 41.76px 19.44px;",
+        "rect": {
+          "x": 360,
+          "y": 458.078125,
+          "w": 83.515625,
+          "h": 38.875
+        }
+      },
+      {
+        "cls": "pile-item",
+        "style": "width: 50.4px; height: 108px; transform-origin: 25.2px 60.338px;",
+        "rect": {
+          "x": 360,
+          "y": 458.078125,
+          "w": 50.390625,
+          "h": 108
+        }
+      }
+    ],
     "controls": [
       {
         "text": "tidy up",
@@ -2502,7 +2799,7 @@
     "afterMove": {
       "style": null,
       "class": "",
-      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Ae"
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4AZ"
     }
   }
 }

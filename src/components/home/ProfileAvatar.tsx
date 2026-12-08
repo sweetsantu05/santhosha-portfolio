@@ -13,6 +13,7 @@ export default function ProfileAvatar() {
   const artRef = useRef<HTMLDivElement>(null)
   const expressionRef = useRef<Expression>('neutral')
   const lastClickRef = useRef(0)
+  const pokeCountRef = useRef(0)
   const speechRef = useRef('')
   const speechTimerRef = useRef<gsap.core.Tween | null>(null)
   const [speech, setSpeech] = useState('')
@@ -59,8 +60,8 @@ export default function ProfileAvatar() {
 
   useEffect(() => {
     const onAvatarSpeech = (event: Event) => {
-      const detail = (event as CustomEvent<{ message: string; expression?: Expression }>).detail
-      transition(detail.expression ?? 'happy', detail.message)
+      const detail = (event as CustomEvent<{ message?: string; expression?: Expression }>).detail
+      transition(detail.expression ?? 'happy', detail.message ?? null)
     }
     window.addEventListener('portfolio:avatar-speech', onAvatarSpeech)
     return () => window.removeEventListener('portfolio:avatar-speech', onAvatarSpeech)
@@ -83,8 +84,8 @@ export default function ProfileAvatar() {
     const blink = gsap.timeline({ repeat: -1, repeatDelay: 5.5 + Math.random() * 2.5, onRepeat: () => { root.dataset.blinking = 'true'; gsap.delayedCall(.18, () => { delete root.dataset.blinking }) } })
       .to(pupils, { scaleY: .08, duration: .075, onStart: () => { root.dataset.blinking = 'true' } })
       .to(pupils, { scaleY: 1, duration: .09, onComplete: () => { delete root.dataset.blinking } })
-    const idle = gsap.delayedCall(16, () => {
-      if (expressionRef.current !== 'sleepy') transition('sleepy', 'still here?')
+    const idle = gsap.delayedCall(20, () => {
+      if (expressionRef.current !== 'sleepy') transition('sleepy', 'sorry, long day.')
     }).pause()
     let inView = false
     let pointerAttached = false
@@ -160,16 +161,25 @@ export default function ProfileAvatar() {
     const now = performance.now()
     const rapid = now - lastClickRef.current < 700
     lastClickRef.current = now
+    const count = ++pokeCountRef.current
     sound.playAvatarCue()
-    transition(rapid ? 'surprised' : 'happy', rapid ? 'oh, hi.' : 'hey!')
+    if (count % 8 === 0) transition('happy', `you've poked me ${count} times. we're friends now.`)
+    else if (rapid) transition('surprised', 'oh, hi.')
+    else {
+      const responses = ['hi :)', "i'm right here.", "that’s enough.", 'seriously?', 'stop it.', "you can’t see me", '...', '...']
+      transition(count > 8 ? 'curious' : count > 4 ? 'sleepy' : 'happy', responses[(count - 1) % responses.length])
+    }
   }, [sound, transition])
 
   return <>
-    <button ref={rootRef} type="button" className="profile-avatar" data-expression="neutral" aria-label="Illustrated profile character. Move the pointer to look around; click to say hello." onClick={onClick} onPointerEnter={() => transition('curious', 'curious?')} onFocus={() => transition('curious', 'yes?')} onBlur={() => transition('neutral', null)}>
+    <button ref={rootRef} type="button" className="profile-avatar" data-profile-avatar data-expression="neutral" data-reveal aria-label="Illustrated profile character. Move the pointer to look around; click to say hello." onClick={onClick} onPointerEnter={() => transition('curious', 'curious?')} onFocus={() => transition('curious', 'yes?')} onBlur={() => transition('neutral', null)}>
       <div className="avatar-art" ref={artRef} aria-hidden="true">
-        <img className="avatar-base" src="/avatar/me.webp" alt="" draggable={false} />
-        <img className="avatar-brow avatar-brow-left" src="/avatar/brow-l.webp" alt="" draggable={false} />
-        <img className="avatar-brow avatar-brow-right" src="/avatar/brow-r.webp" alt="" draggable={false} />
+        <img className="avatar-base avatar-light-layer" src="/avatar/me.webp" alt="" draggable={false} />
+        <img className="avatar-base avatar-dark-layer" src="/avatar/me-dark.svg" alt="" draggable={false} />
+        <img className="avatar-brow avatar-brow-left avatar-light-layer" src="/avatar/brow-l.webp" alt="" draggable={false} />
+        <img className="avatar-brow avatar-brow-left avatar-dark-layer" src="/avatar/brow-l-dark.svg" alt="" draggable={false} />
+        <img className="avatar-brow avatar-brow-right avatar-light-layer" src="/avatar/brow-r.webp" alt="" draggable={false} />
+        <img className="avatar-brow avatar-brow-right avatar-dark-layer" src="/avatar/brow-r-dark.svg" alt="" draggable={false} />
         <div className="avatar-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay }} />
       </div>
     </button>
