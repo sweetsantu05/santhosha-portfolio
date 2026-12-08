@@ -10,7 +10,8 @@
     "typecheck": "tsc -b --pretty",
     "test:home": "node scripts/homepage-qa.mjs",
     "test:phase3": "node scripts/phase3-qa.mjs",
-    "test:phase5": "node scripts/phase5-qa.mjs"
+    "test:phase5": "node scripts/phase5-qa.mjs",
+    "test:phase6": "node scripts/phase6-responsive-qa.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

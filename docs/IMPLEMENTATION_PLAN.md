@@ -13,7 +13,7 @@ Node.js LTS 26.13.1 and npm 11.20.0 were installed during setup. `npm install` c
 
 ## Routes
 
-`/`, `/about`, `/work`, `/case-studies`, `/case-studies/ai-developer-platform`, `/case-studies/incident-management`, and `/human` are registered. The homepage, shared shell, About, Work and case study index/detail pages are implemented. Phase 5 replaces the Human placeholder with the personal essay, shared licensed audio player, and limited authorized artwork gallery.
+`/`, `/about`, `/work`, `/case-studies`, `/case-studies/ai-developer-platform`, `/case-studies/incident-management`, `/human`, and `/postcard` are registered. The homepage, shared shell, About, Work, case study index/detail pages, Human page, and Phase 6 postcard route are implemented.
 
 ## Shared components
 
@@ -29,7 +29,7 @@ Tokens live in `src/styles/tokens.css`; reset/layout and reduced-motion rules ar
 
 ## GSAP organization
 
-`src/animations/gsap.ts` registers ScrollTrigger once and exports a reduced-motion helper. Phase one intentionally does not add timeline behavior or artwork physics. Component-scoped `useGSAP` can be introduced when those interactions are implemented.
+`src/animations/gsap.ts` registers ScrollTrigger once and exports a reduced-motion helper. Component-scoped GSAP reveals, the interactive goldfish canvas, route entrance, avatar tracking, and shared pile inertia use local effects with cleanup and reduced-motion handling where appropriate.
 
 ## Phase 3 boundaries
 
@@ -41,4 +41,15 @@ Tokens live in `src/styles/tokens.css`; reset/layout and reduced-motion rules ar
 
 - `/human` is implemented with editable supplied essay text, owner-review copy, accurate word/read-time metadata, shared local audio, credited authorized art, and closing link.
 - Reference inspection records live measurements and observed limits in `docs/HUMAN_REFERENCE_AUDIT.md`.
-- Remaining paintings and expansion are deferred until the user supplies them or authorizes their specific reuse. Phase 6 has not started.
+- Remaining paintings and expansion are deferred until the user supplies them or authorizes their specific reuse.
+
+## Phase 6 status
+
+- Added `/postcard` with a locally rendered card, two specifically authorized stamps, 240-character message and optional 30-character signature, validation, a reviewable `mailto:` draft, and message-copy fallback.
+- Replaced the static fish display with a local Canvas 2D pointer displacement effect that restores the approved image, pauses offscreen/when hidden, handles resize, and stays static for reduced motion.
+- Reworked shared draggable pile pointer handling, z-order, inertia, spin, clipping bounds, resize behavior, keyboard movement/Home tidy, and repeated tidy cancellation. Reused the local authorized avatar illustration.
+- Made selected Q&A responses visibly render, persisted theme/audio preferences, added measured route-entry/reveal motion, and synchronized cassette reel rotation to playback.
+- Haptic feedback is opt-in and limited to the observed tidy interaction; unsupported browsers are unaffected.
+- Detailed evidence and limits: `docs/PHASE_6_INTERACTION_AUDIT.md`, `docs/PHASE_6_COMPLETION.md`, `docs/REFERENCE_PARITY.md`, and `docs/phase6-qa/`.
+- Remaining known differences: only two stamps are authorized locally; other carousel paintings are missing/not approved; no public guestbook/mail server is present; exact `r` shortcut meaning could not be verified; local pile art/physics and route reveals approximate rather than reproduce every reference detail; physical haptics and touch-drag behavior need device verification.
+- Phase 7 and deployment have not started.

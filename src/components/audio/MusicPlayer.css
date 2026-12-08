@@ -1,6 +1,7 @@
 .cassette-player { display: flex; align-items: center; gap: 12px; width: max-content; max-width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--paper-deep); color: var(--body); }
 .cassette-face { position: relative; width: 56px; height: 36px; overflow: hidden; border: 1px solid var(--grid-line); border-radius: 4px; background: var(--paper); }
 .cassette-reel { position: absolute; top: 6px; left: 7px; width: 10px; height: 10px; border: 1px solid var(--muted); border-radius: 50%; }
+.cassette-reel::after { content: ''; position: absolute; inset: 2px; border: 1px solid currentColor; border-radius: 50%; }
 .cassette-reel:nth-child(2) { left: auto; right: 7px; }
 .cassette-window { position: absolute; top: 5px; left: 17px; width: 20px; height: 12px; border: 1px solid var(--line); }
 .cassette-spool { position: absolute; left: 9px; right: 9px; bottom: 5px; height: 7px; border: 1px solid var(--line); border-radius: 2px; }
@@ -11,4 +12,7 @@
 .cassette-play > span { text-transform: lowercase; }
 .cassette-volume { display: flex; align-items: center; width: 54px; }
 .cassette-volume input { width: 100%; accent-color: var(--muted); }
+.cassette-face.is-playing .cassette-reel { animation: cassette-spin 1.25s linear infinite; }
+@keyframes cassette-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .cassette-face.is-playing .cassette-reel { animation: none; } }
 @media (max-width: 420px) { .cassette-player { flex-wrap: wrap; } .cassette-volume { width: 45px; } }

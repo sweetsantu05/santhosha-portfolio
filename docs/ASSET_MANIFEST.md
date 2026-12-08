@@ -27,3 +27,12 @@ The user explicitly authorized the original goldfish art and profile illustratio
 The user's email `santoshseadam2323@gmail.com` is supplied in the profile and provides a mail link plus a copy-to-clipboard control. No resume document was supplied, so resume remains marked unavailable.
 
 For Phase 5, the user-provided essay draft is stored in `src/data/human.ts`. It includes personal reflections and is presented as draft copy for the owner to review. Gallery authorization is limited to `art-08.jpg` (as specifically recorded above) and the explicitly authorized goldfish; Kid, Krishna, Peacock feather, Moon and vines, and the additional collection are not present locally or authorized by the available project record.
+
+## Phase 6 postcard and interaction use
+
+- The user explicitly authorized the original goldfish artwork and the profile picture/illustration for this portfolio and stated the artwork belongs to their brother. Phase 6 continues to use the existing local files; it does not download or hotlink replacement copies.
+- The postcard stamp selector uses the specifically authorized `public/artwork/art-08.jpg` Eye artwork (approval was recorded in an earlier project phase) and `public/artwork/goldfish-original.jpg` (explicit goldfish authorization). The original canvas preview remains `public/artwork/goldfish-reference-canvas.png`.
+- The shared pile reuses the already authorized local `/avatar/me.webp` and eyebrow layers. The fish renderer reads the existing local canvas PNG. These assets are served by the app.
+- Reference stamps seen during inspection included art IDs 04, 07, 09, 21, 22, 24, and 27, among others. Those files were not added because the existing authorization applies only to the specific assets above. The local selector has two working stamps and no shuffle control.
+- `docs/phase6-qa/reference/` contains private browser-comparison screenshots and JSON inspection data. These are not site content. No new third-party artwork, remote images, proprietary application bundles, audio, or paid delivery service was added.
+- Postcard delivery uses the user-supplied email as a `mailto:` draft destination. It is not a direct-sending service; visitors review and send the draft themselves.

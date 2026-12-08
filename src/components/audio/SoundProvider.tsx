@@ -21,13 +21,23 @@ const SoundContext = createContext<SoundContextValue | null>(null)
 const trackUrl = '/audio/local-forecast.mp3'
 const avatarCueUrl = '/audio/avatar-cue.mp3'
 
+function readStoredMuted() {
+  try { return localStorage.getItem('santhosha-sound-muted') === 'true' } catch { return false }
+}
+function readStoredVolume() {
+  try {
+    const value = Number(localStorage.getItem('santhosha-sound-volume'))
+    return Number.isFinite(value) && value >= 0 && value <= 1 ? value : .55
+  } catch { return .55 }
+}
+
 export function SoundProvider({ children }: { children: ReactNode }) {
   const audioRef = useRef<HTMLAudioElement | null>(null)
   const audioCleanupRef = useRef<() => void>(() => {})
   const avatarCueRef = useRef<HTMLAudioElement | null>(null)
   const [playing, setPlaying] = useState(false)
-  const [muted, setMuted] = useState(false)
-  const [volume, setVolumeState] = useState(.55)
+  const [muted, setMuted] = useState(readStoredMuted)
+  const [volume, setVolumeState] = useState(readStoredVolume)
   const [currentTime, setCurrentTime] = useState(0)
   const [duration, setDuration] = useState(0)
   const [loading, setLoading] = useState(false)
@@ -107,12 +117,14 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   function toggleMute() {
     const next = !muted
     setMuted(next)
+    try { localStorage.setItem('santhosha-sound-muted', String(next)) } catch { /* The preference remains active for this visit. */ }
     if (audioRef.current) audioRef.current.muted = next
     if (avatarCueRef.current) avatarCueRef.current.muted = next
   }
   function setVolume(value: number) {
     const next = Math.max(0, Math.min(1, value))
     setVolumeState(next)
+    try { localStorage.setItem('santhosha-sound-volume', String(next)) } catch { /* The preference remains active for this visit. */ }
     if (audioRef.current) audioRef.current.volume = next
     if (avatarCueRef.current) avatarCueRef.current.volume = Math.min(.18, next)
   }

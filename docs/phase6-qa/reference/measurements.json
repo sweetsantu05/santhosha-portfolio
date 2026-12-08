@@ -1,0 +1,2508 @@
+{
+  "inspectedAt": "2026-12-08T07:11:24.035Z",
+  "routes": {
+    "/about:light": {
+      "initial": {
+        "title": "krishna / about",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / about",
+        "bg": "rgb(253, 253, 252)",
+        "scrollWidth": 1440,
+        "scrollHeight": 2422,
+        "headings": [
+          {
+            "text": "about",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "what people say",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "right now",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "education",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "sage university, bhopal",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "home",
+            "href": "https://krishnagupta.web.app/index.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "full words on linkedin",
+            "href": "https://linkedin.com/in/ikrishnag"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "",
+            "label": "harshit rathi, founding engineer, ambitio",
+            "cls": "q-person on"
+          },
+          {
+            "text": "",
+            "label": "sakshi singh, senior customer success, ambitio",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "shubhojyoti ganguly, founder, nestafar",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "debottam upadhyaya, product & tech, nestafar",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "godson david, engineer, nestafar",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "jyotiraditya chauhan, developer, flutter your way",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "ajay sharma, mentor, flutter your way",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "jit banerjee, ceo, cehpoint",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "abdul rahman, manager, the mtrench",
+            "cls": "q-person"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/me/me.webp",
+            "alt": "",
+            "cls": "me-base"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/me/brow-l.webp",
+            "alt": "",
+            "cls": "me-brow me-brow-l"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/me/brow-r.webp",
+            "alt": "",
+            "cls": "me-brow me-brow-r"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/logos/sage.png",
+            "alt": "",
+            "cls": "logo"
+          }
+        ]
+      }
+    },
+    "/about:dark": {
+      "initial": {
+        "title": "krishna / about",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / about",
+        "bg": "rgb(10, 10, 10)",
+        "scrollWidth": 1440,
+        "scrollHeight": 2422,
+        "headings": [
+          {
+            "text": "about",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "what people say",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "right now",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "education",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "sage university, bhopal",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "home",
+            "href": "https://krishnagupta.web.app/index.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "full words on linkedin",
+            "href": "https://linkedin.com/in/ikrishnag"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "",
+            "label": "harshit rathi, founding engineer, ambitio",
+            "cls": "q-person on"
+          },
+          {
+            "text": "",
+            "label": "sakshi singh, senior customer success, ambitio",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "shubhojyoti ganguly, founder, nestafar",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "debottam upadhyaya, product & tech, nestafar",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "godson david, engineer, nestafar",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "jyotiraditya chauhan, developer, flutter your way",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "ajay sharma, mentor, flutter your way",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "jit banerjee, ceo, cehpoint",
+            "cls": "q-person"
+          },
+          {
+            "text": "",
+            "label": "abdul rahman, manager, the mtrench",
+            "cls": "q-person"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/me/me-dark.svg",
+            "alt": "",
+            "cls": "me-base"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/me/brow-l-dark.svg",
+            "alt": "",
+            "cls": "me-brow me-brow-l"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/me/brow-r-dark.svg",
+            "alt": "",
+            "cls": "me-brow me-brow-r"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/logos/sage.png",
+            "alt": "",
+            "cls": "logo"
+          }
+        ]
+      }
+    },
+    "/work:light": {
+      "initial": {
+        "title": "krishna / work",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / work",
+        "bg": "rgb(253, 253, 252)",
+        "scrollWidth": 1440,
+        "scrollHeight": 3493,
+        "headings": [
+          {
+            "text": "work",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "ambitio\nworking",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "nestafar",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "flutter your way",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "cehpoint",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "the mtrench",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "case studies",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "real-time messaging",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "voice calls",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "toolkit",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "home",
+            "href": "https://krishnagupta.web.app/index.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "play store",
+            "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app"
+          },
+          {
+            "text": "app store",
+            "href": "https://apps.apple.com/in/app/ambitio/id6744845723"
+          },
+          {
+            "text": "play store",
+            "href": "https://play.google.com/store/apps/details?id=com.nestafar.partner"
+          },
+          {
+            "text": "app store",
+            "href": "https://apps.apple.com/in/app/nestafar-partner/id6502893676"
+          },
+          {
+            "text": "flutteryourway.com",
+            "href": "https://www.flutteryourway.com/"
+          },
+          {
+            "text": "cehpoint.co.in",
+            "href": "https://www.cehpoint.co.in/"
+          },
+          {
+            "text": "mtrench.com",
+            "href": "https://www.mtrench.com/"
+          },
+          {
+            "text": "01 · ambitio · flutter, sockets, riverpod\n\nreal-time messaging\n\nchat that stays ",
+            "href": "https://krishnagupta.web.app/case-ambitio-chat.html"
+          },
+          {
+            "text": "02 · ambitio · agora, calling service\n\nvoice calls\n\nin-app calls that connect on",
+            "href": "https://krishnagupta.web.app/case-ambitio-calls.html"
+          },
+          {
+            "text": "case study",
+            "href": "https://krishnagupta.web.app/case-ambitio-chat.html"
+          },
+          {
+            "text": "case study",
+            "href": "https://krishnagupta.web.app/case-ambitio-calls.html"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "tl;dr",
+            "label": null,
+            "cls": "tldr-btn"
+          },
+          {
+            "text": "the long version",
+            "label": null,
+            "cls": "text-btn"
+          },
+          {
+            "text": "nestafar\n\nflutter intern\n\noct – dec '24",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "flutter your way\n\nflutter & qa intern\n\nsep – oct '24",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "cehpoint\n\nmobile app intern\n\njun – aug '24",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "m\nthe mtrench\n\njr. flutter dev intern\n\njun – sep '23",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "cls": "logo logo-full"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/work:dark": {
+      "initial": {
+        "title": "krishna / work",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / work",
+        "bg": "rgb(10, 10, 10)",
+        "scrollWidth": 1440,
+        "scrollHeight": 3493,
+        "headings": [
+          {
+            "text": "work",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "ambitio\nworking",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "nestafar",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "flutter your way",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "cehpoint",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "the mtrench",
+            "font": "500 15px / 19.5px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+          },
+          {
+            "text": "case studies",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "real-time messaging",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "voice calls",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "toolkit",
+            "font": "30px / 33px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "home",
+            "href": "https://krishnagupta.web.app/index.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "play store",
+            "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app"
+          },
+          {
+            "text": "app store",
+            "href": "https://apps.apple.com/in/app/ambitio/id6744845723"
+          },
+          {
+            "text": "play store",
+            "href": "https://play.google.com/store/apps/details?id=com.nestafar.partner"
+          },
+          {
+            "text": "app store",
+            "href": "https://apps.apple.com/in/app/nestafar-partner/id6502893676"
+          },
+          {
+            "text": "flutteryourway.com",
+            "href": "https://www.flutteryourway.com/"
+          },
+          {
+            "text": "cehpoint.co.in",
+            "href": "https://www.cehpoint.co.in/"
+          },
+          {
+            "text": "mtrench.com",
+            "href": "https://www.mtrench.com/"
+          },
+          {
+            "text": "01 · ambitio · flutter, sockets, riverpod\n\nreal-time messaging\n\nchat that stays ",
+            "href": "https://krishnagupta.web.app/case-ambitio-chat.html"
+          },
+          {
+            "text": "02 · ambitio · agora, calling service\n\nvoice calls\n\nin-app calls that connect on",
+            "href": "https://krishnagupta.web.app/case-ambitio-calls.html"
+          },
+          {
+            "text": "case study",
+            "href": "https://krishnagupta.web.app/case-ambitio-chat.html"
+          },
+          {
+            "text": "case study",
+            "href": "https://krishnagupta.web.app/case-ambitio-calls.html"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "tl;dr",
+            "label": null,
+            "cls": "tldr-btn"
+          },
+          {
+            "text": "the long version",
+            "label": null,
+            "cls": "text-btn"
+          },
+          {
+            "text": "nestafar\n\nflutter intern\n\noct – dec '24",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "flutter your way\n\nflutter & qa intern\n\nsep – oct '24",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "cehpoint\n\nmobile app intern\n\njun – aug '24",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "m\nthe mtrench\n\njr. flutter dev intern\n\njun – sep '23",
+            "label": null,
+            "cls": "role-head"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/logos/ambitio.png",
+            "alt": "",
+            "cls": "logo logo-full"
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-start.jpg",
+            "alt": "ambitio app: the welcome screen",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-login.jpg",
+            "alt": "ambitio app: logging in with a phone number",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-otp.jpg",
+            "alt": "ambitio app: entering the code sent to the phone",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-chances.jpg",
+            "alt": "ambitio app: where students with similar profiles got in",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-setup.jpg",
+            "alt": "ambitio app: setting up a free profile",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/free-analysis.jpg",
+            "alt": "ambitio app: the free profile analysis",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the profile breakdown, and the upgrade to the paid plan",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the home screen on the free tier",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: lisa, the ai counsellor",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the home screen, with the supervisor outreach banner",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the journey roadmap",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the feed on the free tier",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: a group chat, with a call, photos and a task in the thread",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: replies and files in a chat",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: holding a message for reactions, reply, copy and star",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the profile screen on the free tier",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the task list",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: raising a concern",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: exploring programs",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: the shortlist",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: exploring supervisors",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "ambitio app: tracking applications",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/case-studies:light": {
+      "initial": {
+        "title": "krishna / case studies",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / case studies",
+        "bg": "rgb(253, 253, 252)",
+        "scrollWidth": 1440,
+        "scrollHeight": 1396,
+        "headings": [
+          {
+            "text": "case studies",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "real-time messaging",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "voice calls",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "work",
+            "href": "https://krishnagupta.web.app/work.html"
+          },
+          {
+            "text": "01 · ambitio · flutter, sockets, riverpod\n\nreal-time messaging\n\nchat that stays ",
+            "href": "https://krishnagupta.web.app/case-ambitio-chat.html"
+          },
+          {
+            "text": "02 · ambitio · agora, calling service\n\nvoice calls\n\nin-app calls that connect on",
+            "href": "https://krishnagupta.web.app/case-ambitio-calls.html"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": []
+      }
+    },
+    "/case-studies:dark": {
+      "initial": {
+        "title": "krishna / case studies",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / case studies",
+        "bg": "rgb(10, 10, 10)",
+        "scrollWidth": 1440,
+        "scrollHeight": 1396,
+        "headings": [
+          {
+            "text": "case studies",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "real-time messaging",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "voice calls",
+            "font": "34px / 35.7px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "work",
+            "href": "https://krishnagupta.web.app/work.html"
+          },
+          {
+            "text": "01 · ambitio · flutter, sockets, riverpod\n\nreal-time messaging\n\nchat that stays ",
+            "href": "https://krishnagupta.web.app/case-ambitio-chat.html"
+          },
+          {
+            "text": "02 · ambitio · agora, calling service\n\nvoice calls\n\nin-app calls that connect on",
+            "href": "https://krishnagupta.web.app/case-ambitio-calls.html"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": []
+      }
+    },
+    "/case-ambitio-chat:light": {
+      "initial": {
+        "title": "krishna / case study - real-time messaging at ambitio",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / case study - real-time messaging at ambitio",
+        "bg": "rgb(253, 253, 252)",
+        "scrollWidth": 1440,
+        "scrollHeight": 5634,
+        "headings": [
+          {
+            "text": "real-time messaging\nthat stays correct.",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "overview",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "constraints",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "loading old messages",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "sending",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "the same message, three times",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "reconnecting on ios",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "edits, deletes and reactions",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "outcome",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "what's next",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "case studies",
+            "href": "https://krishnagupta.web.app/case-studies.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "play ↗",
+            "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app"
+          },
+          {
+            "text": "app store ↗",
+            "href": "https://apps.apple.com/in/app/ambitio/id6744845723"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "play again",
+            "label": null,
+            "cls": "fig-again"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-thread.jpg",
+            "alt": "a group chat in the ambitio app, with a call, photos and a task in the thread",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-replies.jpg",
+            "alt": "replies and files in a chat in the ambitio app",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-menu.jpg",
+            "alt": "holding a message in the ambitio app: reactions, reply, copy and star",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/case-ambitio-chat:dark": {
+      "initial": {
+        "title": "krishna / case study - real-time messaging at ambitio",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / case study - real-time messaging at ambitio",
+        "bg": "rgb(10, 10, 10)",
+        "scrollWidth": 1440,
+        "scrollHeight": 5634,
+        "headings": [
+          {
+            "text": "real-time messaging\nthat stays correct.",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "overview",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "constraints",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "loading old messages",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "sending",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "the same message, three times",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "reconnecting on ios",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "edits, deletes and reactions",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "outcome",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "what's next",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "case studies",
+            "href": "https://krishnagupta.web.app/case-studies.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "play ↗",
+            "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app"
+          },
+          {
+            "text": "app store ↗",
+            "href": "https://apps.apple.com/in/app/ambitio/id6744845723"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "play again",
+            "label": null,
+            "cls": "fig-again"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-thread.jpg",
+            "alt": "a group chat in the ambitio app, with a call, photos and a task in the thread",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-replies.jpg",
+            "alt": "replies and files in a chat in the ambitio app",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-menu.jpg",
+            "alt": "holding a message in the ambitio app: reactions, reply, copy and star",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/case-ambitio-calls:light": {
+      "initial": {
+        "title": "krishna / case study - in-app voice calls at ambitio",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / case study - in-app voice calls at ambitio",
+        "bg": "rgb(253, 253, 252)",
+        "scrollWidth": 1440,
+        "scrollHeight": 6221,
+        "headings": [
+          {
+            "text": "voice calls that\nconnect anyway.",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "overview",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "constraints",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "how it fits together",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "the 10-second grace window",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "saying when a call is rough",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "two phones, two ringers",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "the silence before audio",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "getting play to let it ring",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "answering when the app is asleep",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "no stuck calls",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "making it debuggable",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "outcome",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "case studies",
+            "href": "https://krishnagupta.web.app/case-studies.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "play ↗",
+            "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app"
+          },
+          {
+            "text": "app store ↗",
+            "href": "https://apps.apple.com/in/app/ambitio/id6744845723"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/call-history.jpg",
+            "alt": "the call history in the ambitio app, with how long each call lasted",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/call-details.jpg",
+            "alt": "one call in the ambitio app: who it was with, how long it lasted, and its summary",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-thread.jpg",
+            "alt": "a chat in the ambitio app with a voice call showing in the thread",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/case-ambitio-calls:dark": {
+      "initial": {
+        "title": "krishna / case study - in-app voice calls at ambitio",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / case study - in-app voice calls at ambitio",
+        "bg": "rgb(10, 10, 10)",
+        "scrollWidth": 1440,
+        "scrollHeight": 6221,
+        "headings": [
+          {
+            "text": "voice calls that\nconnect anyway.",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "overview",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "constraints",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "how it fits together",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "the 10-second grace window",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "saying when a call is rough",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "two phones, two ringers",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "the silence before audio",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "getting play to let it ring",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "answering when the app is asleep",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "no stuck calls",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "making it debuggable",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "outcome",
+            "font": "28px / 32.2px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "case studies",
+            "href": "https://krishnagupta.web.app/case-studies.html"
+          },
+          {
+            "text": "ambitio",
+            "href": "https://ambitio.club/"
+          },
+          {
+            "text": "play ↗",
+            "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app"
+          },
+          {
+            "text": "app store ↗",
+            "href": "https://apps.apple.com/in/app/ambitio/id6744845723"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/call-history.jpg",
+            "alt": "the call history in the ambitio app, with how long each call lasted",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/call-details.jpg",
+            "alt": "one call in the ambitio app: who it was with, how long it lasted, and its summary",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/screenshots/t/chat-thread.jpg",
+            "alt": "a chat in the ambitio app with a voice call showing in the thread",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/human:light": {
+      "initial": {
+        "title": "krishna / human",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / human",
+        "bg": "rgb(253, 253, 252)",
+        "scrollWidth": 1440,
+        "scrollHeight": 5267,
+        "headings": [
+          {
+            "text": "curiosity didn't\nkill the cat.\nit made me.",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "i paint too.",
+            "font": "76px / 76px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "the \"maybe i'll use this someday\" pile is still growing. it's at the bottom ↓",
+            "href": "https://krishnagupta.web.app/human#pile"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "",
+            "label": "play the music",
+            "cls": "player-btn"
+          },
+          {
+            "text": "kabadiwala",
+            "label": "kabadiwala. press it to ring his cycle bell",
+            "cls": "kbw"
+          },
+          {
+            "text": "eye",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "kid",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "krishna",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "goldfish",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "peacock feather",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "moon and vines",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "see the other 48",
+            "label": null,
+            "cls": "text-btn wall-more"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          },
+          {
+            "text": "",
+            "label": "previous",
+            "cls": ""
+          },
+          {
+            "text": "",
+            "label": "next",
+            "cls": ""
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-1.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-2.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-3.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-4.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-5.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-6.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-7.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-8.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-9.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-1.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-2.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-3.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-4.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-5.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-6.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-7.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-8.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-9.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-10.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-12.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/food-1.jpeg",
+            "alt": "food",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/reading-1.jpeg",
+            "alt": "reading",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/reading-2.jpeg",
+            "alt": "reading",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "eye, one of my paintings",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "kid, one of my paintings",
+            "cls": ""
+          }
+        ]
+      }
+    },
+    "/human:dark": {
+      "initial": {
+        "title": "krishna / human",
+        "bg": "rgb(253, 253, 252)",
+        "attrs": [
+          [
+            "lang",
+            "en"
+          ],
+          [
+            "class",
+            "js"
+          ]
+        ]
+      },
+      "details": {
+        "title": "krishna / human",
+        "bg": "rgb(10, 10, 10)",
+        "scrollWidth": 1440,
+        "scrollHeight": 5267,
+        "headings": [
+          {
+            "text": "curiosity didn't\nkill the cat.\nit made me.",
+            "font": "52px / 54.08px \"Instrument Serif\", Georgia, serif"
+          },
+          {
+            "text": "i paint too.",
+            "font": "76px / 76px \"Instrument Serif\", Georgia, serif"
+          }
+        ],
+        "links": [
+          {
+            "text": "the \"maybe i'll use this someday\" pile is still growing. it's at the bottom ↓",
+            "href": "https://krishnagupta.web.app/human#pile"
+          }
+        ],
+        "buttons": [
+          {
+            "text": "",
+            "label": "sound on, turn it off",
+            "cls": "sound-toggle"
+          },
+          {
+            "text": "",
+            "label": "switch between light and dark",
+            "cls": "icon-btn theme-btn"
+          },
+          {
+            "text": "",
+            "label": "play the music",
+            "cls": "player-btn"
+          },
+          {
+            "text": "kabadiwala",
+            "label": "kabadiwala. press it to ring his cycle bell",
+            "cls": "kbw"
+          },
+          {
+            "text": "eye",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "kid",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "krishna",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "goldfish",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "peacock feather",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "moon and vines",
+            "label": null,
+            "cls": "print wall-piece"
+          },
+          {
+            "text": "see the other 48",
+            "label": null,
+            "cls": "text-btn wall-more"
+          },
+          {
+            "text": "tidy up",
+            "label": null,
+            "cls": "pile-tidy"
+          },
+          {
+            "text": "sound on",
+            "label": "sound on, turn it off",
+            "cls": "footer-switch"
+          },
+          {
+            "text": "",
+            "label": "previous",
+            "cls": ""
+          },
+          {
+            "text": "",
+            "label": "next",
+            "cls": ""
+          }
+        ],
+        "forms": [],
+        "images": [
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-1.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-2.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-3.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-4.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-5.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-6.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-7.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-8.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/art-9.jpeg",
+            "alt": "art",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-1.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-2.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-3.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-4.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-5.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-6.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-7.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-8.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-9.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-10.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/photo-12.jpeg",
+            "alt": "photo",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/food-1.jpeg",
+            "alt": "food",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/reading-1.jpeg",
+            "alt": "reading",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "https://krishnagupta.web.app/human/reading-2.jpeg",
+            "alt": "reading",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "eye, one of my paintings",
+            "cls": ""
+          },
+          {
+            "tag": "IMG",
+            "src": "",
+            "alt": "kid, one of my paintings",
+            "cls": ""
+          }
+        ]
+      }
+    }
+  },
+  "homeLinks": [
+    {
+      "text": "k.",
+      "href": "https://krishnagupta.web.app/#top",
+      "cls": "nav-mark"
+    },
+    {
+      "text": "about",
+      "href": "https://krishnagupta.web.app/about.html",
+      "cls": "nav-link wide"
+    },
+    {
+      "text": "work",
+      "href": "https://krishnagupta.web.app/work.html",
+      "cls": "nav-link"
+    },
+    {
+      "text": "case studies",
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "cls": "nav-link"
+    },
+    {
+      "text": "human.",
+      "href": "https://krishnagupta.web.app/human.html",
+      "cls": "nav-link"
+    },
+    {
+      "text": "send me a postcard",
+      "href": "https://krishnagupta.web.app/postcards.html",
+      "cls": "cover-stamp reveal visible"
+    },
+    {
+      "text": "ambitio",
+      "href": "https://ambitio.club/",
+      "cls": ""
+    },
+    {
+      "text": "linkedin",
+      "href": "https://linkedin.com/in/ikrishnag",
+      "cls": "pill"
+    },
+    {
+      "text": "github",
+      "href": "https://github.com/ikrishnag",
+      "cls": "pill"
+    },
+    {
+      "text": "resume",
+      "href": "https://krishnagupta.web.app/resume.html",
+      "cls": "pill"
+    },
+    {
+      "text": "instagram",
+      "href": "https://instagram.com/heykrishnagupta",
+      "cls": "pill"
+    },
+    {
+      "text": "more about me",
+      "href": "https://krishnagupta.web.app/about.html",
+      "cls": "text-btn"
+    },
+    {
+      "text": "ambitio",
+      "href": "https://ambitio.club/",
+      "cls": ""
+    },
+    {
+      "text": "play store",
+      "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app",
+      "cls": "ext"
+    },
+    {
+      "text": "app store",
+      "href": "https://apps.apple.com/in/app/ambitio/id6744845723",
+      "cls": "ext"
+    },
+    {
+      "text": "case study\nreal-time messaging\nhow chat stays correct on flaky networks & an os that keeps killing the socket",
+      "href": "https://krishnagupta.web.app/case-ambitio-chat.html",
+      "cls": "case"
+    },
+    {
+      "text": "case study\nvoice calls\nconnecting calls on bad networks, and the play store fight",
+      "href": "https://krishnagupta.web.app/case-ambitio-calls.html",
+      "cls": "case"
+    },
+    {
+      "text": "all case studies",
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "cls": "text-btn"
+    },
+    {
+      "text": "play store",
+      "href": "https://play.google.com/store/apps/details?id=com.nestafar.partner",
+      "cls": "ext"
+    },
+    {
+      "text": "app store",
+      "href": "https://apps.apple.com/in/app/nestafar-partner/id6502893676",
+      "cls": "ext"
+    },
+    {
+      "text": "flutteryourway.com",
+      "href": "https://www.flutteryourway.com/",
+      "cls": "ext"
+    },
+    {
+      "text": "all my work",
+      "href": "https://krishnagupta.web.app/work.html",
+      "cls": "text-btn"
+    },
+    {
+      "text": "full words on linkedin",
+      "href": "https://linkedin.com/in/ikrishnag",
+      "cls": "ext"
+    },
+    {
+      "text": "e.krishnagupta@gmail.com",
+      "href": "mailto:e.krishnagupta@gmail.com",
+      "cls": "mail"
+    },
+    {
+      "text": "read the human side",
+      "href": "https://krishnagupta.web.app/human.html",
+      "cls": ""
+    },
+    {
+      "text": "the old site",
+      "href": "https://krishnagupta.web.app/v1/",
+      "cls": "old-site"
+    },
+    {
+      "text": "local forecast",
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "cls": ""
+    },
+    {
+      "text": "cc by 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "cls": ""
+    }
+  ],
+  "postcard": {
+    "initial": [
+      {
+        "tag": "A",
+        "text": "send me a postcard",
+        "href": "https://krishnagupta.web.app/postcards.html",
+        "aria": "send me a postcard with one of my paintings as the stamp",
+        "html": "<a class=\"cover-stamp reveal visible\" style=\"--d:1000ms\" href=\"postcards.html\" aria-label=\"send me a postcard with one of my paintings as the stamp\"><span class=\"lbl\">send me a postcard</span><span class=\"stamp\"><span class=\"stp\"><span class=\"stp-pic\"><img src=\"art/t/08.jpg\" alt=\"\" draggable=\"false\"></span></span></span></a>"
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://krishnagupta.web.app/postcards.html?stamp=06",
+        "aria": "send me a postcard with the goldfish stamp",
+        "html": "<a href=\"postcards.html?stamp=06\" aria-label=\"send me a postcard with the goldfish stamp\"><span class=\"stamp\"><span class=\"stp\"><span class=\"stp-pic\"><img src=\"art/t/06.jpg\" alt=\"\" draggable=\"false\"></span></span></span></a>"
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://krishnagupta.web.app/postcards.html?stamp=24",
+        "aria": "send me a postcard with the peacock feather stamp",
+        "html": "<a href=\"postcards.html?stamp=24\" aria-label=\"send me a postcard with the peacock feather stamp\"><span class=\"stamp\"><span class=\"stp\"><span class=\"stp-pic\"><img src=\"art/t/24.jpg\" alt=\"\" draggable=\"false\"></span></span></span></a>"
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://krishnagupta.web.app/postcards.html?stamp=22",
+        "aria": "send me a postcard with the underwater stamp",
+        "html": "<a href=\"postcards.html?stamp=22\" aria-label=\"send me a postcard with the underwater stamp\"><span class=\"stamp\"><span class=\"stp\"><span class=\"stp-pic\"><img src=\"art/t/22.jpg\" alt=\"\" draggable=\"false\"></span></span></span></a>"
+      },
+      {
+        "tag": "A",
+        "text": "",
+        "href": "https://krishnagupta.web.app/postcards.html?stamp=27",
+        "aria": "send me a postcard with the butterfly stamp",
+        "html": "<a href=\"postcards.html?stamp=27\" aria-label=\"send me a postcard with the butterfly stamp\"><span class=\"stamp\"><span class=\"stp\"><span class=\"stp-pic\"><img src=\"art/t/27.jpg\" alt=\"\" draggable=\"false\"></span></span></span></a>"
+      }
+    ],
+    "afterEntryClick": {
+      "url": "https://krishnagupta.web.app/postcards",
+      "title": "krishna / postcards",
+      "body": "k.\nabout\nwork\ncase studies\nhuman.\n\nhome  /  postcards\n\npostcards\n\nsend me one, no strings attached. sign it if you want me to know it’s you, or leave the name off. it goes up on this page, stamped with one of my paintings.\n\npick a stamp\nfrom above,\nor drag one\nhere\nfrom\n\npost it\nthe mailbox\nopening the mailbox...\n\nthanks for writing.\n\ni read every one.\n\nmore about me\n\nmy “maybe i’ll use this someday” pile\n\ndrag it, throw it, tidy up\n\n© 2026 krishna gupta · bengaluru · the old site\ncassette song: local forecast by kevin macleod, edited · cc by 4.0\n\nsound on\n\n2.6×",
+      "dialogs": [],
+      "forms": [
+        "<form class=\"pc pc-blank\" id=\"pc-form\" autocomplete=\"off\"><div class=\"pc-msg\"><textarea id=\"pc-text\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" spellcheck=\"false\" maxlength=\"240\" rows=\"5\" placeholder=\"i'd like to know who's writing.\" aria-label=\"your postcard\"></textarea> <span class=\"pc-count\" id=\"pc-count\" aria-hidden=\"true\"></span><span class=\"type-cursor\" style=\"left: 2px; top: 9px;\"></span></div><div class=\"pc-side\"><div class=\"pc-stamp-slot\" id=\"pc-slot\"><svg class=\"slot-edge\" viewBox=\"-1 -1 98 122\" aria-hidden=\"true\"><path d=\"M2.15 0L3.85 0A2.15 2.15 0 0 0 8.15 0L9.85 0A2.15 2.15 0 0 0 14.15 0L15.85 0A2.15 2.15 0 0 0 20.15 0L21.85 0A2.15 2.15 0 0 0 26.15 0L27.85 0A2.15 2.15 0 0 0 32.15 0L33.85 0A2.15 2.15 0 0 0 38.15 0L39.85 0A2.15 2.15 0 0 0 44.15 0L45.85 0A2.15 2.15 0 0 0 50.15 0L51.85 0A2.15 2.15 0 0 0 56.15 0L57.85 0A2.15 2.15 0 0 0 62.15 0L63.85 0A2.15 2.15 0 0 0 68.15 0L69.85 0A2.15 2.15 0 0 0 74.15 0L75.85 0A2.15 2.15 0 0 0 80.15 0L81.85 0A2.15 2.15 0 0 0 86.15 0L87.85 0A2.15 2.15 0 0 0 92.15 0L93.85 0A2.15 2.15 0 0 0 96 2.15L96 3.85A2.15 2.15 0 0 0 96 8.15L96 9.85A2.15 2.15 0 0 0 96 14.15L96 15.85A2.15 2.15 0 0 0 96 20.15L96 21.85A2.15 2.15 0 0 0 96 26.15L96 27.85A2.15 2.15 0 0 0 96 32.15L96 33.85A2.15 2.15 0 0 0 96 38.15L96 39.85A2.15 2.15 0 0 0 96 44.15L96 45.85A2.15 2.15 0 0 0 96 50.15L96 51.85A2.15 2.15 0 0 0 96 56.15L96 57.85A2.15 2.15 0 0 0 96 62.15L96 63.85A2.15 2.15 0 0 0 96 68.15L96 69.85A2.15 2.15 0 0 0 96 74.15L96 75.85A2.15 2.15 0 0 0 96 80.15L96 81.85A2.15 2.15 0 0 0 96 86.15L96 87.85A2.15 2.15 0 0 0 96 92.15L96 93.85A2.15 2.15 0 0 0 96 98.15L96 99.85A2.15 2.15 0 0 0 96 104.15L96 105.85A2.15 2.15 0 0 0 96 110.15L96 111.85A2.15 2.15 0 0 0 96 116.15L96 117.85A2.15 2.15 0 0 0 93.85 120L92.15 120A2.15 2.15 0 0 0 87.85 120L86.15 120A2.15 2.15 0 0 0 81.85 120L80.15 120A2.15 2.15 0 0 0 75.85 120L74.15 120A2.15 2.15 0 0 0 69.85 120L68.15 120A2.15 2.15 0 0 0 63.85 120L62.15 120A2.15 2.15 0 0 0 57.85 120L56.15 120A2.15 2.15 0 0 0 51.85 120L50.15 120A2.15 2.15 0 0 0 45.85 120L44.15 120A2.15 2.15 0 0 0 39.85 120L38.15 120A2.15 2.15 0 0 0 33.85 120L32.15 120A2.15 2.15 0 0 0 27.85 120L26.15 120A2.15 2.15 0 0 0 21.85 120L20.15 120A2.15 2.15 0 0 0 15.85 120L14.15 120A2.15 2.15 0 0 0 9.85 120L8.15 120A2.15 2.15 0 0 0 3.85 120L2.15 120A2.15 2.15 0 0 0 0 117.85L0 116.15A2.15 2.15 0 0 0 0 111.85L0 110.15A2.15 2.15 0 0 0 0 105.85L0 104.15A2.15 2.15 0 0 0 0 99.85L0 98.15A2.15 2.15 0 0 0 0 93.85L0 92.15A2.15 2.15 0 0 0 0 87.85L0 86.15A2.15 2.15 0 0 0 0 81.85L0 80.15A2.15 2.15 0 0 0 0 75.85L0 74.15A2.15 2.15 0 0 0 0 69.85L0 68.15A2.15 2.15 0 0 0 0 63.85L0 62.15A2.15 2.15 0 0 0 0 57.85L0 56.15A2.15 2.15 0 0 0 0 51.85L0 50.15A2.15 2.15 0 0 0 0 45.85L0 44.15A2.15 2.15 0 0 0 0 39.85L0 38.15A2.15 2.15 0 0 0 0 33.85L0 32.15A2.15 2.15 0 0 0 0 27.85L0 26.15A2.15 2.15 0 0 0 0 21.85L0 20.15A2.15 2.15 0 0 0 0 15.85L0 14.15A2.15 2.15 0 0 0 0 9.85L0 8.15A2.15 2.15 0 0 0 0 3.85L0 2.15A2.15 2.15 0 0 0 2.15 0Z\"></path></svg><span>pick a stamp<br>from above,<br>or drag one<br>here</span></div><label class=\"pc-lines pc-from\"><span class=\"cap\" aria-hidden=\"true\">from</span><i></i><i></i><i></i><textarea id=\"pc-from\" rows=\"3\" maxlength=\"30\" placeholder=\"a stranger\" spellcheck=\"false\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" aria-label=\"sign it, if you want (optional)\"></textarea></label></div></form>"
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "label": "sound on, turn it off",
+          "cls": "sound-toggle"
+        },
+        {
+          "text": "",
+          "label": "switch between light and dark",
+          "cls": "icon-btn theme-btn"
+        },
+        {
+          "text": "",
+          "label": "shuffle: four new stamps",
+          "cls": "sheet-shuffle"
+        },
+        {
+          "text": "post it",
+          "label": null,
+          "cls": "pc-post"
+        },
+        {
+          "text": "tidy up",
+          "label": null,
+          "cls": "pile-tidy"
+        },
+        {
+          "text": "sound on",
+          "label": "sound on, turn it off",
+          "cls": "footer-switch"
+        }
+      ],
+      "inputs": [
+        {
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "name": "",
+          "placeholder": "i'd like to know who's writing.",
+          "aria": "your postcard"
+        },
+        {
+          "tag": "TEXTAREA",
+          "type": "textarea",
+          "name": "",
+          "placeholder": "a stranger",
+          "aria": "sign it, if you want (optional)"
+        }
+      ],
+      "imgs": [
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/me.webp",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-l.webp",
+          "alt": ""
+        },
+        {
+          "src": "https://krishnagupta.web.app/me/brow-r.webp",
+          "alt": ""
+        }
+      ]
+    },
+    "light": {
+      "title": "krishna / postcards",
+      "bg": "rgb(253, 253, 252)",
+      "card": {
+        "x": 384,
+        "y": 425,
+        "width": 672,
+        "height": 448
+      },
+      "scrollWidth": 1440,
+      "scrollHeight": 2377
+    },
+    "dark": {
+      "title": "krishna / postcards",
+      "bg": "rgb(10, 10, 10)",
+      "card": {
+        "x": 384,
+        "y": 425,
+        "width": 672,
+        "height": 448
+      },
+      "scrollWidth": 1440,
+      "scrollHeight": 2377
+    }
+  },
+  "keyboardR": {
+    "before": {
+      "url": "https://krishnagupta.web.app/",
+      "active": "BODY",
+      "body": "k.\nabout\nwork\ncase studies\nhuman.\n01 / 04 · goldfish\ni painted this.\ngo on, ruffle it.\nsend me a postcard\n\nkrishna gupta\n\nmobile engineer with an artist’s eye\n\nmobile engineer at ambitio\n12:41 pm · tuesday\nbengaluru, india\ne.krishnagupta@gmail.com\ncopied\nlinkedin\ngithub\nresume\ninstagram\nbefore you hire me\n\ngo on, ask. i’ll answer from up there.\n\nhow soon can you start?\nwho shouldn’t hire you?\nwhat are you best at?\nwhat makes you dangerous?\nwhat do you still suck at?\nwhy is there a duck?\n\nabout\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, shipping apps in ed-tech, hospitality and social networking, and a few of them i got to take from a rough prototype all the way to the store, and then kept them running long after launch.\n\ni care more about why we're building something than how to build it. i like being there before anything gets built, figuring out who it's actually for, and if something's going to slip, i'll tell you early. i'd rather ask an awk",
+      "classes": [
+        "highlights",
+        "lightbox"
+      ]
+    },
+    "after": {
+      "url": "https://krishnagupta.web.app/",
+      "body": "k.\nabout\nwork\ncase studies\nhuman.\n01 / 04 · goldfish\ni painted this.\ngo on, ruffle it.\nsend me a postcard\n\nkrishna gupta\n\nmobile engineer with an artist’s eye\n\nmobile engineer at ambitio\n12:41 pm · tuesday\nbengaluru, india\ne.krishnagupta@gmail.com\ncopied\nlinkedin\ngithub\nresume\ninstagram\nbefore you hire me\n\ngo on, ask. i’ll answer from up there.\n\nhow soon can you start?\nwho shouldn’t hire you?\nwhat are you best at?\nwhat makes you dangerous?\nwhat do you still suck at?\nwhy is there a duck?\n\nabout\n\ni build mobile apps, mostly with flutter. i've been at it for about two years now, shipping apps in ed-tech, hospitality and social networking, and a few of them i got to take from a rough prototype all the way to the store, and then kept them running long after launch.\n\ni care more about why we're building something than how to build it. i like being there before anything gets built, figuring out who it's actually for, and if something's going to slip, i'll tell you early. i'd rather ask an awk",
+      "classes": [
+        "highlights",
+        "lightbox"
+      ],
+      "scrollY": 0
+    }
+  },
+  "pile": {
+    "count": 0,
+    "before": [],
+    "controls": [
+      {
+        "text": "tidy up",
+        "label": null,
+        "cls": "pile-tidy"
+      }
+    ]
+  },
+  "fish": {
+    "initial": {
+      "tag": "CANVAS",
+      "cls": "",
+      "width": 720,
+      "height": 240,
+      "rect": {
+        "x": 360,
+        "y": 56,
+        "w": 720,
+        "h": 240
+      },
+      "html": "<canvas tabindex=\"0\" role=\"button\" data-haptic=\"none\" aria-label=\"one of my paintings, goldfish, redrawn as brush strokes. move over it to ruffle the paint, click for another.\" width=\"720\" height=\"240\"></canvas>"
+    },
+    "afterMove": {
+      "style": null,
+      "class": "",
+      "hash": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtAAAADwCAYAAAApZFODAAAQAElEQVR4Ae"
+    }
+  }
+}

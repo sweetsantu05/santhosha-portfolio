@@ -8,7 +8,7 @@ const baseUrl = process.env.BASE_URL ?? 'http://127.0.0.1:5173'
 const screenshotDirectory = fileURLToPath(new URL('../docs/homepage-qa/', import.meta.url))
 const routePaths = [
   '/', '/about', '/work', '/case-studies',
-  '/case-studies/ai-developer-platform', '/case-studies/incident-management', '/human',
+  '/case-studies/ai-developer-platform', '/case-studies/incident-management', '/human', '/postcard',
 ]
 const viewports = [
   { name: 'desktop-1920x1080', width: 1920, height: 1080 },
@@ -59,7 +59,7 @@ try {
       const heading = document.querySelector('h1')
       const artwork = document.querySelector('.goldfish-stage')
       const nav = document.querySelector('.primary-nav')
-      const artSlot = document.querySelector('.goldfish-image')
+      const artSlot = document.querySelector('.goldfish-fallback')
       const stageBox = artwork?.getBoundingClientRect()
       const slotBox = artSlot?.getBoundingClientRect()
       const postcardBox = document.querySelector('.postcard-entry')?.getBoundingClientRect()
@@ -109,6 +109,7 @@ try {
   await page.keyboard.press('Enter')
   assert.equal(await firstQuestion.getAttribute('aria-expanded'), 'true', 'Question did not open')
   assert.equal(await firstAnswer.getAttribute('aria-hidden'), 'false', 'Answer did not become available')
+  assert.notEqual(await firstAnswer.evaluate((element) => getComputedStyle(element).display), 'none', 'Selected question answer is still visually hidden')
   assert.ok((await firstAnswer.innerText()).length > 0, 'Answer text was not available to assistive technology')
   assert.equal(await page.locator('.avatar-speech').innerText(), await firstAnswer.innerText(), 'Q&A answer did not trigger the avatar speech')
   await page.screenshot({ path: join(screenshotDirectory, 'home-qa-open-390x844.png') })
@@ -118,16 +119,57 @@ try {
   assert.equal(await qaToggle.getAttribute('aria-expanded'), 'false', 'Q&A entry did not close')
 
   const postcard = page.locator('.postcard-trigger')
+  assert.equal(await postcard.getAttribute('href'), '/postcard', 'Homepage postcard link does not navigate to the postcard page')
   await postcard.click()
-  assert.equal(await postcard.getAttribute('aria-expanded'), 'true', 'Postcard entry did not expand')
-  await page.screenshot({ path: join(screenshotDirectory, 'home-postcard-open-390x844.png') })
-  await postcard.click()
+  assert.equal(new URL(page.url()).pathname, '/postcard', 'Postcard link did not navigate')
+  await page.getByRole('heading', { name: 'postcards' }).waitFor()
+  await page.screenshot({ path: join(screenshotDirectory, 'postcard-mobile-390x844.png'), fullPage: true })
+  const message = page.locator('#postcard-message')
+  await page.getByRole('button', { name: /prepare email/i }).click()
+  assert.match(await page.locator('#postcard-error').innerText(), /add a short note/i, 'Postcard validation message did not appear')
+  await message.fill('A quick hello from the QA run.')
+  await page.locator('.stamp-choice[aria-label^="Goldfish painting"]').click()
+  assert.equal(await page.locator('.stamp-choice[aria-label^="Goldfish painting"]').getAttribute('aria-pressed'), 'true', 'Goldfish stamp selection did not update')
+  await page.locator('#postcard-signature').fill('Santhosha')
+  const eyeStamp = page.locator('.stamp-choice[aria-label^="Eye painting"]')
+  await eyeStamp.focus()
+  await page.keyboard.press('Enter')
+  assert.equal(await eyeStamp.getAttribute('aria-pressed'), 'true', 'Stamp selector did not support keyboard selection')
+  await page.locator('.stamp-choice[aria-label^="Goldfish painting"]').click()
+  await page.getByRole('button', { name: /prepare email/i }).click()
+  const mailDraft = await page.locator('.open-email-link').getAttribute('href')
+  assert.ok(mailDraft?.startsWith('mailto:santoshseadam2323@gmail.com?'), 'Postcard did not create an email draft for the supplied address')
+  assert.equal(await page.locator('.draft-fallback p').innerText(), 'Your email draft is ready. It has not been sent.', 'Postcard delivery status is not honest')
+  await page.getByRole('button', { name: 'copy message' }).click()
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'A quick hello from the QA run.', 'Postcard copy fallback copied different text')
+  await page.goBack()
+  await page.goForward()
+  assert.equal(new URL(page.url()).pathname, '/postcard', 'Browser forward did not restore the postcard route')
+  await page.goBack()
 
   const artwork = page.locator('.goldfish-stage')
   await artwork.scrollIntoViewIfNeeded()
   const artBox = await artwork.boundingBox()
   assert.ok(artBox, 'Featured artwork is not laid out')
-  assert.equal(await page.locator('.goldfish-image').evaluate(image => image.complete && image.naturalWidth === 720), true, 'Authorized local artwork was not loaded at its original 720px canvas width')
+  assert.equal(await page.locator('.goldfish-canvas').evaluate(canvas => canvas.width === 720 && canvas.height === (innerWidth < 560 ? 360 : 240)), true, 'Interactive artwork canvas has incorrect responsive dimensions')
+  await page.waitForFunction(() => {
+    const canvas = document.querySelector('.goldfish-canvas')
+    return canvas instanceof HTMLCanvasElement && canvas.toDataURL().length > 1000
+  })
+  const artPixels = () => page.locator('.goldfish-canvas').evaluate(canvas => {
+    const data = canvas.getContext('2d').getImageData(350, 55, 270, 250).data
+    let hash = 2166136261
+    for (const byte of data) hash = Math.imul(hash ^ byte, 16777619)
+    return hash >>> 0
+  })
+  const artBase = await artPixels()
+  await page.mouse.move(artBox.x + artBox.width * .2, artBox.y + artBox.height * .5)
+  await page.mouse.move(artBox.x + artBox.width * .72, artBox.y + artBox.height * .42, { steps: 8 })
+  await page.waitForTimeout(45)
+  const artRuffled = await artPixels()
+  assert.notEqual(artRuffled, artBase, 'Pointer movement did not deform the goldfish canvas pixels')
+  await page.waitForTimeout(750)
+  assert.equal(await artPixels(), artBase, 'Goldfish distortion did not recover to its static artwork')
   const expectedAspect = (await page.evaluate(() => innerWidth)) < 560 ? 2 : 3
   assert.ok(Math.abs(artBox.width / artBox.height - expectedAspect) < .05, 'Artwork slot aspect ratio differs from the reference')
 
@@ -161,10 +203,14 @@ try {
   await page.mouse.down()
   await page.mouse.move(itemBefore.x + 65, itemBefore.y + 40, { steps: 5 })
   await page.mouse.up()
-  await page.waitForTimeout(900)
+  await page.waitForTimeout(40)
   assert.notEqual(await pileItem.evaluate((element) => getComputedStyle(element).transform), 'none', 'Pile object did not move')
-  await page.getByRole('button', { name: 'Tidy up the object pile' }).click()
-  await page.waitForTimeout(700)
+  const tidyControl = page.getByRole('button', { name: 'Tidy up the object pile' })
+  await tidyControl.click()
+  await tidyControl.click()
+  await page.waitForTimeout(650)
+  const afterTidy = await pileItem.boundingBox()
+  assert.ok(afterTidy && Math.abs(afterTidy.x - itemBefore.x) < 3 && Math.abs(afterTidy.y - itemBefore.y) < 3, 'Tidy did not restore the pile item position while it was moving')
   const beforeKeyboardMove = await pileItem.boundingBox()
   assert.ok(beforeKeyboardMove, 'Pile item is unavailable for keyboard input')
   await pileItem.focus()
@@ -172,7 +218,10 @@ try {
   await page.waitForTimeout(100)
   const afterKeyboardMove = await pileItem.boundingBox()
   assert.ok(afterKeyboardMove && afterKeyboardMove.x > beforeKeyboardMove.x + 5, 'Pile arrow-key movement did not work')
-  await page.getByRole('button', { name: 'Tidy up the object pile' }).click()
+  await page.keyboard.press('Home')
+  await page.waitForTimeout(600)
+  const afterKeyboardTidy = await pileItem.boundingBox()
+  assert.ok(afterKeyboardTidy && Math.abs(afterKeyboardTidy.x - itemBefore.x) < 3, 'Keyboard Home did not tidy the pile')
 
   await page.getByRole('button', { name: 'Switch to dark appearance' }).click()
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark', 'Theme control did not enable dark appearance')
@@ -226,7 +275,9 @@ try {
   assert.ok(reducedBox, 'Goldfish artwork is not laid out with reduced motion')
   await reducedPage.mouse.move(reducedBox.x + reducedBox.width * .7, reducedBox.y + reducedBox.height * .5)
   assert.equal(await reducedPage.locator('.fish-group').count(), 0, 'Reduced-motion preview contains unauthorized fish art')
-  assert.equal(await reducedPage.locator('.goldfish-image').evaluate((element) => getComputedStyle(element).transform), 'none', 'Reduced-motion artwork image should remain static')
+  const reducedBase = await reducedPage.locator('.goldfish-canvas').evaluate((element) => element.toDataURL())
+  await reducedPage.waitForTimeout(80)
+  assert.equal(await reducedPage.locator('.goldfish-canvas').evaluate((element) => element.toDataURL()), reducedBase, 'Reduced-motion artwork should remain static')
   await reducedContext.close()
 
   await page.goto(baseUrl, { waitUntil: 'networkidle' })
@@ -314,7 +365,7 @@ try {
   }
 
   assert.deepEqual(errors, [], `Browser console errors: ${errors.join('; ')}`)
-  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['Q&A keyboard open/close and avatar contextual speech', 'authorized local goldfish image at desktop and mobile aspect ratios', 'original avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'copyable email contact', 'draggable pile pointer movement, arrow keys, and tidy-up', 'theme toggle and cross-route persistence', 'global sound toggle and user-initiated cassette play/pause', 'postcard disclosure with local reference artwork stamp', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
+  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['visible keyboard-accessible Q&A answers and avatar contextual speech', 'authorized local goldfish canvas deformation and recovery at desktop and mobile aspect ratios', 'original avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'copyable email contact', 'draggable pile pointer movement, inertial release, arrow keys, Home tidy, and reset', 'theme toggle and cross-route persistence', 'global sound toggle, persistent preferences, and user-initiated cassette play/pause', 'local authorized postcard stamp selection, validation, mailto draft and copy fallback', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
 } finally {
   await browser.close()
 }

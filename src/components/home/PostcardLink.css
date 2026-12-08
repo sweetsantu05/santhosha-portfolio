@@ -1,5 +1,5 @@
 .postcard-entry { position: absolute; z-index: 3; top: 14px; right: 16px; display: flex; align-items: flex-start; }
-.postcard-trigger { display: inline-flex; align-items: center; gap: 12px; padding: 0; border: 0; color: var(--body); background: transparent; cursor: pointer; text-align: left; font: 400 14px/1.5 var(--sans); }
+.postcard-trigger { display: inline-flex; align-items: center; gap: 12px; padding: 0; border: 0; color: var(--body); background: transparent; cursor: pointer; text-align: left; text-decoration: none; font: 400 14px/1.5 var(--sans); }
 .postcard-trigger > span { padding-bottom: 5px; border-bottom: 1px solid var(--line); }
 .postcard-trigger:hover > span { border-color: var(--muted); color: var(--ink); }
 .postcard-stamp { width: 36px; height: 46px; flex: 0 0 auto; filter: drop-shadow(0 1px 2px #0002); }

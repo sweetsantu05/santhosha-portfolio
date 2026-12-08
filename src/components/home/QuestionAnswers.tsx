@@ -27,7 +27,7 @@ export default function QuestionAnswers() {
               }}>
                 <span className="question-title">{question}</span>
               </button>
-              <div className="question-answer visually-hidden" id={answerId} role="region" aria-labelledby={`home-question-${index + 1}`} aria-hidden={!isOpen}>
+              <div className="question-answer" id={answerId} role="region" aria-labelledby={`home-question-${index + 1}`} aria-hidden={!isOpen} inert={!isOpen}>
                 <p>{answer}</p>
               </div>
             </div>

@@ -6,6 +6,14 @@ import './styles/tokens.css'
 import './styles/typography.css'
 import './styles/global.css'
 
+try {
+  const savedTheme = localStorage.getItem('santhosha-theme')
+  if (savedTheme === 'light' || savedTheme === 'dark') {
+    document.documentElement.dataset.theme = savedTheme
+    document.documentElement.style.colorScheme = savedTheme
+  }
+} catch { /* The default light theme remains available when storage is disabled. */ }
+
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <BrowserRouter><App /></BrowserRouter>

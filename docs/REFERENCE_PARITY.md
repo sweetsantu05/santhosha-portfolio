@@ -9,7 +9,7 @@ Reference inspected live: [krishnagupta.web.app](https://krishnagupta.web.app/).
 | Site frame | Centered 720px column at 1920, 1440, 1366, 1024, and 768 CSS px. At 768 its left edge is 24px; at 430 and below it fills the viewport. Dotted vertical frame edges. | 720px max-width centered frame, 24px tablet inset, full-width mobile, dotted borders. Captured at 320, 360, 375, 390, 430, 768, 1024, 1366, 1440, and 1920px. |
 | Header | 56px high, sticky; small serif italic wordmark at left; four text links and sound/theme controls at right. | Rebuilt with local Instrument Serif/Geist, matching layout and two controls. Haptics affordance is placed in the footer. |
 | Theme | Near-white `#fdfdfc` with dark text; dark theme near-black `#0a0a0a` with off-white text. | Theme tokens match these observed colors; persistence and route behavior covered by browser QA. |
-| Hero artwork | Canvas slot is 720×240 (3:1) on desktop and 390×195 (2:1) at 390px; painterly goldfish painting, counter `01 / 04 · goldfish`, handwritten interaction note and postcard/stamp details. | Exact rendered reference canvas is stored locally at 720×240 and displayed in the responsive stage. Counter and postcard interaction remain. The 2:1 mobile stage uses a centered crop of the original composition. The static export does not reproduce the source canvas's pointer-driven paint deformation. |
+| Hero artwork | Canvas slot is 720×240 (3:1) on desktop and 390×195 (2:1) at 390px; painterly goldfish painting, counter `01 / 04 · goldfish`, handwritten interaction note and postcard/stamp details. Reference canvas pixels change with pointer movement and click advertises another painting. | The authorized 720×240 rendered canvas is now backed by a local interactive 2D canvas; mobile crops the image into a 2:1 stage and renders 720×360 pixels. The local counter is `01 / 01` because only one approved painting is available. |
 | Profile | Overlaps artwork bottom edge: rounded square avatar, 40px Instrument Serif name, compact monospace role line, two-column icon metadata, compact social/action pills. | Recreated layout, type hierarchy, metadata, local time, GitHub/LinkedIn links, availability, education, and question launcher. Email uses the user-provided address with mailto and copy actions; resume is unavailable because no file was supplied. |
 | Avatar | Reference layered illustration uses portrait, eyebrow WebP layers and inline SVG eyes/expression. | The authorized original base, brows, and face overlay are stored locally and wired into the existing focus, gaze, expression, blinking, speech, and click interactions. |
 | Questions | “Before you hire me” opens selectable questions; choosing one shows an answer and contextual avatar speech. | Recreated as keyboard-accessible question chips with answer and avatar-speech event. |
@@ -19,10 +19,29 @@ Reference inspected live: [krishnagupta.web.app](https://krishnagupta.web.app/).
 
 ## Verification and limits
 
-- Local browser QA covers 10 widths, 7 routes, light/dark theme behavior, question selection, avatar speech, profile controls, postcard disclosure, navigation, and responsive image dimensions. See [`HOMEPAGE_QA.md`](HOMEPAGE_QA.md) and [`homepage-qa/`](homepage-qa/).
+- Local browser QA covers 10 widths and 8 routes, light/dark theme behavior, visible Q&A answers, avatar speech, profile controls, postcard form/drafts, navigation, responsive artwork, and pile interaction. See [`HOMEPAGE_QA.md`](HOMEPAGE_QA.md) and [`phase6-qa/local/`](phase6-qa/local/).
 - Reference screenshots are for private comparison only and are kept in `docs/`; they are not application assets.
-- Fine-grained canvas pointer deformation and entrance/page transition timing were not established as stable requirements during inspection; no such response is claimed for the local empty artwork slot.
-- The reference canvas' interactive paint deformation is not carried over by the static local image export. Resume remains unavailable because its file has not been provided.
+- Phase 6 confirmed the reference canvas deformation, route reveal timings, postcard route and mail form, and pile momentum. The local paint deformation and route entrance are implemented with documented differences in [`PHASE_6_INTERACTION_AUDIT.md`](PHASE_6_INTERACTION_AUDIT.md).
+- Resume remains unavailable because no resume file was provided.
+
+## Phase 6 interaction status
+
+| Feature | Status | Phase 6 finding |
+|---|---|---|
+| Homepage, About, Work, case studies, Human | **Verified locally with documented differences** | Shared shell and route content remain; live route entrance timing was measured and local route entrance was added. Local QA covers each route. |
+| Navigation and theme | **Implemented with documented differences** | Internal routes, back/forward, persisted theme, and color transition work. Exact theme-switch timing/sound was not verified. |
+| Artwork pointer response | **Implemented with documented differences** | Approved goldfish canvas deforms locally and recovers; the reference advertises four paintings. Only one painting is approved/present, so local count is truthful and carousel switching is absent. |
+| Avatar and Q&A | **Verified locally; reference timing differs** | Existing authorized avatar interactions remain. Selected answers are visibly rendered and trigger avatar speech. Exact voice/idle timing and avatar cue remain unavailable. |
+| Postcard page and stamp selector | **Implemented with documented differences** | Dedicated route, message/signature limits, keyboard/touch alternatives, and the two authorized local stamps work. Additional shuffle art is missing/not approved. |
+| Postcard delivery and mailbox | **Implemented with documented differences** | Only a user-initiated `mailto:` draft and copy fallback exist. There is no public guestbook backend or delivery animation. |
+| Draggable pile and throwing physics | **Implemented with documented differences** | Shared pointer/keyboard drag, bounds, momentum, spin, foregrounding, resize handling, and tidy work. Exact reference friction and broader object artwork are not reproduced. |
+| Cassette and music | **Implemented with documented differences** | One local, attributed track plays only after activation; mute/volume persist; reels spin during playback. Reference audio and reel timing were not fully verified. |
+| Sound effects and haptics | **Partly implemented / asset-limited** | No unlicensed cue was reused. Haptics are opt-in and feature-detected; reference tidy is marked `poof`. Physical vibration was not device-tested. |
+| `r` keyboard shortcut | **Could not verify** | A transient `sound-pulse` class appeared, but no semantic action/state change was confirmed. No local shortcut was guessed. |
+| Initial and route transitions | **Implemented with documented differences** | Reference reveals use 700ms opacity, 800ms transform and staggered timing. Local uses a 700ms shared route-content entrance and 700ms homepage reveals; there is no exit animation. |
+| Gallery and mobile | **Implemented with documented differences** | Existing two-artwork gallery viewer remains keyboard/touch accessible. Eight local routes pass all ten requested sizes in light and dark; device-only haptics and touch-drag physics are not hardware-verified. |
+
+The detailed interaction matrix is in [`PHASE_6_INTERACTION_AUDIT.md`](PHASE_6_INTERACTION_AUDIT.md). Local screenshots and route/theme/viewport results are under [`phase6-qa/local/`](phase6-qa/local/); reference captures are under [`phase6-qa/reference/`](phase6-qa/reference/). Additional reference art, a public guestbook service, the reference sound file, and the missing avatar cue remain unavailable for this project.
 
 ## Phase 3: About and Work
 

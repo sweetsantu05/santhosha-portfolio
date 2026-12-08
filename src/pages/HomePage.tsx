@@ -23,14 +23,14 @@ export default function HomePage() {
   useGSAP(() => {
     if (!motionAllowed() || !pageRef.current) return
     pageRef.current.querySelectorAll<HTMLElement>('[data-home-reveal]').forEach((element) => {
-      gsap.fromTo(element, { y: 14, opacity: 0.68 }, {
-        y: 0, opacity: 1, duration: 0.65, ease: 'power2.out',
+      gsap.fromTo(element, { y: 8, opacity: 0.68 }, {
+        y: 0, opacity: 1, duration: 0.7, ease: 'power3.out',
         scrollTrigger: { trigger: element, start: 'top 88%', once: true },
       })
     })
     pageRef.current.querySelectorAll<HTMLElement>('[data-section-reveal]').forEach((section) => {
-      gsap.fromTo(section, { y: 14, opacity: 0.68 }, {
-        y: 0, opacity: 1, duration: 0.65, ease: 'power2.out',
+      gsap.fromTo(section, { y: 8, opacity: 0.68 }, {
+        y: 0, opacity: 1, duration: 0.7, ease: 'power3.out',
         scrollTrigger: { trigger: section, start: 'top 88%', once: true },
       })
     })
