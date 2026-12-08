@@ -1,12 +1,17 @@
-import { createContext, useContext, useRef, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 
 type SoundContextValue = {
   available: boolean
   playing: boolean
   muted: boolean
   volume: number
+  currentTime: number
+  duration: number
+  loading: boolean
+  error: boolean
   play: () => Promise<boolean>
   pause: () => void
+  seek: (time: number) => void
   toggleMute: () => void
   setVolume: (value: number) => void
   playAvatarCue: () => Promise<boolean>
@@ -18,10 +23,15 @@ const avatarCueUrl = '/audio/avatar-cue.mp3'
 
 export function SoundProvider({ children }: { children: ReactNode }) {
   const audioRef = useRef<HTMLAudioElement | null>(null)
+  const audioCleanupRef = useRef<() => void>(() => {})
   const avatarCueRef = useRef<HTMLAudioElement | null>(null)
   const [playing, setPlaying] = useState(false)
   const [muted, setMuted] = useState(false)
   const [volume, setVolumeState] = useState(.55)
+  const [currentTime, setCurrentTime] = useState(0)
+  const [duration, setDuration] = useState(0)
+  const [loading, setLoading] = useState(false)
+  const [error, setError] = useState(false)
 
   const available = true
   const avatarCueAvailable = false
@@ -32,17 +42,46 @@ export function SoundProvider({ children }: { children: ReactNode }) {
       if (!audioRef.current) {
         audioRef.current = new Audio(trackUrl)
         audioRef.current.preload = 'none'
-        audioRef.current.loop = true
+        audioRef.current.loop = false
         audioRef.current.volume = volume
         audioRef.current.muted = muted
-        audioRef.current.addEventListener('ended', () => setPlaying(false))
-        audioRef.current.addEventListener('error', () => setPlaying(false))
+        const audio = audioRef.current
+        const onMetadata = () => setDuration(audio.duration || 0)
+        const onTime = () => setCurrentTime(audio.currentTime || 0)
+        const onWaiting = () => setLoading(true)
+        const onCanPlay = () => { setLoading(false); setError(false) }
+        const onPlaying = () => { setLoading(false); setPlaying(true) }
+        const onEnded = () => { setPlaying(false); setCurrentTime(audio.duration || 0) }
+        const onError = () => { setPlaying(false); setLoading(false); setError(true) }
+        audio.addEventListener('loadedmetadata', onMetadata)
+        audio.addEventListener('durationchange', onMetadata)
+        audio.addEventListener('timeupdate', onTime)
+        audio.addEventListener('waiting', onWaiting)
+        audio.addEventListener('canplay', onCanPlay)
+        audio.addEventListener('playing', onPlaying)
+        audio.addEventListener('ended', onEnded)
+        audio.addEventListener('error', onError)
+        audioCleanupRef.current = () => {
+          audio.removeEventListener('loadedmetadata', onMetadata)
+          audio.removeEventListener('durationchange', onMetadata)
+          audio.removeEventListener('timeupdate', onTime)
+          audio.removeEventListener('waiting', onWaiting)
+          audio.removeEventListener('canplay', onCanPlay)
+          audio.removeEventListener('playing', onPlaying)
+          audio.removeEventListener('ended', onEnded)
+          audio.removeEventListener('error', onError)
+        }
       }
+      setError(false)
+      setLoading(true)
+      if (audioRef.current.duration && audioRef.current.currentTime >= audioRef.current.duration) audioRef.current.currentTime = 0
       await audioRef.current.play()
       setPlaying(true)
       return true
     } catch {
       setPlaying(false)
+      setLoading(false)
+      setError(true)
       return false
     }
   }
@@ -59,7 +98,12 @@ export function SoundProvider({ children }: { children: ReactNode }) {
       return true
     } catch { return false }
   }
-  function pause() { audioRef.current?.pause(); setPlaying(false) }
+  function pause() { audioRef.current?.pause(); setPlaying(false); setLoading(false) }
+  function seek(time: number) {
+    if (!audioRef.current || !Number.isFinite(time)) return
+    audioRef.current.currentTime = Math.max(0, Math.min(audioRef.current.duration || 0, time))
+    setCurrentTime(audioRef.current.currentTime)
+  }
   function toggleMute() {
     const next = !muted
     setMuted(next)
@@ -73,7 +117,9 @@ export function SoundProvider({ children }: { children: ReactNode }) {
     if (avatarCueRef.current) avatarCueRef.current.volume = Math.min(.18, next)
   }
 
-  return <SoundContext.Provider value={{ available, playing, muted, volume, play, pause, toggleMute, setVolume, playAvatarCue }}>{children}</SoundContext.Provider>
+  useEffect(() => () => { audioRef.current?.pause(); avatarCueRef.current?.pause(); audioCleanupRef.current() }, [])
+
+  return <SoundContext.Provider value={{ available, playing, muted, volume, currentTime, duration, loading, error, play, pause, seek, toggleMute, setVolume, playAvatarCue }}>{children}</SoundContext.Provider>
 }
 
 export function useSound() {

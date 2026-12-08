@@ -8,7 +8,7 @@ import WorkPage from './pages/WorkPage'
 import CaseStudiesPage from './pages/CaseStudiesPage'
 import AiDeveloperPlatform from './pages/case-studies/AiDeveloperPlatform'
 import IncidentManagement from './pages/case-studies/IncidentManagement'
-import { pageContent } from './data/profile'
+import HumanPage from './pages/HumanPage'
 import { SoundProvider } from './components/audio/SoundProvider'
 
 export default function App() {
@@ -21,7 +21,7 @@ export default function App() {
     <Route path="/case-studies" element={<CaseStudiesPage />} />
     <Route path="/case-studies/ai-developer-platform" element={<AiDeveloperPlatform />} />
     <Route path="/case-studies/incident-management" element={<IncidentManagement />} />
-    <Route path="/human" element={<PlaceholderPage {...pageContent.human} />} />
+    <Route path="/human" element={<HumanPage />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
   </Routes></SiteLayout></SoundProvider>
 }
