@@ -43,33 +43,6 @@ export const engineeringContributions = [
   },
 ]
 
-export const workProjects = [
-  {
-    number: '01',
-    title: 'AI Developer Collaboration Platform',
-    category: 'personal project · in progress',
-    path: '/case-studies/ai-developer-platform',
-    github: 'https://github.com/sweetsantu05/AI-Developer-Collaboration-Platform',
-    description: 'A backend-focused collaboration platform in development, planned around workspace and project workflows, task coordination, and role-aware access. The current repository is an early Spring Boot scaffold with a JPA user model; the broader features are planned, not presented as finished.',
-    confirmed: ['Java', 'Spring Boot', 'Spring Security', 'JPA', 'PostgreSQL'],
-    exploring: ['Redis', 'RabbitMQ', 'JWT', 'Docker'],
-    visual: 'collaboration' as const,
-    visualDescription: 'Conceptual service flow from a workspace interface through a Spring API to PostgreSQL. This is a schematic, not a production screenshot.',
-  },
-  {
-    number: '02',
-    title: 'Incident Management System',
-    category: 'personal project',
-    path: '/case-studies/incident-management',
-    github: 'https://github.com/sweetsantu05/incident-management-system',
-    description: 'A personal project that accepts monitoring signals, groups repeated events into incidents, and models an incident lifecycle. Its FastAPI backend and React interface explore queue-based processing, debouncing, and root-cause notes.',
-    confirmed: ['Python', 'FastAPI', 'React', 'async queue', 'in-memory storage'],
-    exploring: [],
-    visual: 'incidents' as const,
-    visualDescription: 'Conceptual flow showing monitoring signals being queued, grouped, and represented as an incident. This is a schematic, not a production screenshot.',
-  },
-]
-
 export const toolkit = [
   { name: 'Python & FastAPI', description: 'API and backend work in the incident management project and personal practice.', context: 'personal project' },
   { name: 'Java & Spring Boot', description: 'Backend application setup and persistence in a collaboration platform under development.', context: 'personal project' },

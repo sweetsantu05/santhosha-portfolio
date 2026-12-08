@@ -5,6 +5,9 @@ import HomePage from './pages/HomePage'
 import PlaceholderPage from './pages/PlaceholderPage'
 import AboutPage from './pages/AboutPage'
 import WorkPage from './pages/WorkPage'
+import CaseStudiesPage from './pages/CaseStudiesPage'
+import AiDeveloperPlatform from './pages/case-studies/AiDeveloperPlatform'
+import IncidentManagement from './pages/case-studies/IncidentManagement'
 import { pageContent } from './data/profile'
 import { SoundProvider } from './components/audio/SoundProvider'
 
@@ -15,9 +18,9 @@ export default function App() {
     <Route path="/" element={<HomePage />} />
     <Route path="/about" element={<AboutPage />} />
     <Route path="/work" element={<WorkPage />} />
-    <Route path="/case-studies" element={<PlaceholderPage {...pageContent.caseStudies} />} />
-    <Route path="/case-studies/ai-developer-platform" element={<PlaceholderPage {...pageContent.aiCase} />} />
-    <Route path="/case-studies/incident-management" element={<PlaceholderPage {...pageContent.incidentCase} />} />
+    <Route path="/case-studies" element={<CaseStudiesPage />} />
+    <Route path="/case-studies/ai-developer-platform" element={<AiDeveloperPlatform />} />
+    <Route path="/case-studies/incident-management" element={<IncidentManagement />} />
     <Route path="/human" element={<PlaceholderPage {...pageContent.human} />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
   </Routes></SiteLayout></SoundProvider>
