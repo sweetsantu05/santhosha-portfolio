@@ -102,3 +102,24 @@
   .pile-character-art,.pile-speech,.pile-character .me-pupil { animation: none !important; transition: none !important; }
   .pile-object { will-change: auto; }
 }
+/* Phase 7.1D: alpha-aware toy lift shadows and character-anchored dialogue. */
+.pile-character-wrap { position: absolute; right: 4%; bottom: 18px; z-index: 10; width: min(230px,33%); aspect-ratio: 1; pointer-events: none; }
+.pile-character-wrap .pile-character { position: relative; inset: auto; width: 100%; height: 100%; margin: 0; }
+.pile-character-wrap .pile-character-art { pointer-events: none; }
+.pile-speech { position: absolute; right: 64%; top: 2%; bottom: auto; z-index: 12; width: max-content; max-width: min(390px,65vw); padding: 6px 15px 7px; border: 1px solid var(--ink); border-radius: 24px 22px 20px 7px; background: var(--paper); color: var(--ink); font: 400 17px/1.25 var(--handwriting); transform: rotate(-1.2deg); animation: avatar-note-in 180ms ease-out both; pointer-events: none; }
+.pile-character[data-expression='ticklish'] .me-mouth-rest { opacity: 0; }
+.pile-character[data-expression='ticklish'] .me-mouth-smile { opacity: 1; }
+.pile-character[data-expression='ticklish'] .me-blush { opacity: .72; }
+.pile-character.is-ticklish .pile-character-art { animation: character-tickle .18s ease-in-out infinite alternate; }
+@keyframes character-tickle { from { translate: -1px 0; rotate: -1deg; } to { translate: 1px -1px; rotate: 1deg; } }
+.pile-object { -webkit-appearance: none; appearance: none; border: 0; border-radius: 0; outline: 0; background: transparent !important; background-image: none !important; box-shadow: none !important; -webkit-user-drag: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.pile-object:hover,.pile-object.is-dragging,.pile-object.is-resetting { filter: none !important; }
+.pile-object:hover > .pile-object-art,.pile-object.is-dragging > .pile-object-art { filter: drop-shadow(0 3px 4px #0004); }
+.pile-object.is-resetting > .pile-object-art { filter: drop-shadow(0 1px 2px #0003); }
+.pile-object:focus:not(:focus-visible) { outline: none; }
+.pile-object:focus-visible { outline: 2px solid var(--muted); outline-offset: 4px; }
+@media (max-width: 700px) { .pile-character-wrap { right: 2%; bottom: 15px; width: min(33vw,150px); } .pile-speech { font-size: 14px; padding: 5px 10px; } }
+@media (max-width: 420px) { .pile-character-wrap { width: 35vw; } .pile-speech { max-width: 65vw; } }
+@media (prefers-reduced-motion: reduce) { .pile-character.is-ticklish .pile-character-art { animation: none; } }
+.pile-character-wrap .pile-character { pointer-events: auto; cursor: pointer; }
+.pile-character:focus-visible { outline: 1.5px solid var(--muted); outline-offset: 3px; }

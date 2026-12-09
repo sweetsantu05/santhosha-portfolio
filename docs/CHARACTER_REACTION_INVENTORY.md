@@ -37,3 +37,12 @@ The dark and light portrait base, brows, pupils and mouth use the original local
 The original implementation did not consistently map the inventory's `dialogue` property to the speech event's `message`, so a collision could change expression without showing its line. Events now explicitly carry `message`, `expression`, priority, and `kind` (`pickup` or `impact`). A paced browser throw of the phone into the footer character verified the existing phone line and an impact event. The reaction uses separate head, shoulder, and torso collision bodies and a brief directional shake. Pickup is separately identified; the existing inventory copy is reused.
 
 Tab sleep/wake is delivered through the same page-level presence listener. Hidden state closes the SVG overlay eyes; returning holds the closed pupils, opens them, raises the curious expression, and displays the known return sentence. QA verifies the API event sequence, not an OS-level recording of background-tab scheduling. Other reaction rows above are inventory/copy status, not individually re-tested impact behaviors in 7.1C.
+
+
+## Phase 7.1D character interaction
+
+| Trigger | Dialogue | Eyes / brows / mouth | Blush | Local animation / verification |
+|---|---|---|---|---|
+| Activate the footer illustration by click/tap, Enter, or Space | that tickles. | Original face overlay retains gaze/brows; rest mouth fades and the original smile path appears | Original blush paths fade to 0.72 opacity | Short tickle wiggle, 1.8s reaction lifetime; Playwright verified dialogue, expression, blush, and character-anchored bubble. |
+
+The interaction inventory above documents 12 toy-specific configured pickup/collision lines. They use the original SVG toy set and dialogue already stored in `src/data/toyReactions.ts`; the reference-specific examples are flute, phone, tumbler, and the shared glass warning for magnifier. The tripod has no verified line and is deliberately silent. Phase 7.1C browser QA verified the phone collision line; Phase 7.1D verified the direct tickle interaction. The remaining per-toy impact triggers and expression timings were not individually re-recorded against the live site, so they are not claimed as timing-parity measurements.

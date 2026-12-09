@@ -4,32 +4,30 @@
 .human-essay-header h1 { max-width: 640px; margin: 15px 0 0; font: 400 52px/1.04 var(--display); letter-spacing: -.035em; }
 .human-byline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0 0; color: var(--muted); font: 12px/19px var(--meta); }
 .human-player-wrap { padding: 0 24px 30px; }
-.human-player { display: flex; align-items: center; gap: 18px; min-height: 112px; padding: 16px 18px; background: var(--paper-deep); border: 1px solid var(--line); }
-.human-player-button { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: var(--ink); color: var(--paper); cursor: pointer; }
+.human-player { display: flex; align-items: center; gap: 18px; min-height: 112px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); }
+.human-player-button { display: grid; place-items: center; flex: 0 0 66px; width: 66px; height: 66px; padding: 0; border: 0; border-radius: 50%; background: var(--ink); color: var(--paper); cursor: pointer; }
+.human-player-button:hover { opacity: .82; }
+.human-player-button:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
 .human-player-button svg { width: 18px; height: 18px; }
-.human-player-button:hover { opacity: .78; }
 .player-loading { font: 20px/1 var(--meta); }
 .human-player-body { min-width: 0; flex: 1; }
-.human-player-top,.human-player-time { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font: 11.5px/16px var(--meta); }
-.human-player-top span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: right; }
-.human-player-seek { display: block; width: 100%; height: 16px; margin: 8px 0 6px; appearance: none; background: transparent; cursor: pointer; }
-.human-player-seek::-webkit-slider-runnable-track { height: 2px; background: linear-gradient(to right,var(--ink) var(--player-progress),var(--line) var(--player-progress)); }
-.human-player-seek::-moz-range-track { height: 2px; background: var(--line); }
-.human-player-seek::-moz-range-progress { height: 2px; background: var(--ink); }
-.human-player-seek::-webkit-slider-thumb { width: 9px; height: 9px; margin-top: -3.5px; appearance: none; border-radius: 50%; background: var(--ink); }
-.human-player-seek::-moz-range-thumb { width: 9px; height: 9px; border: 0; border-radius: 50%; background: var(--ink); }
-.human-player-seek:disabled { cursor: default; opacity: .6; }
+.human-player-top,.human-player-time { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font: 12px/18px var(--meta); }
+.human-player-top span:last-child { text-align: right; }
+.human-player-top span:nth-child(2) { color: var(--muted); opacity: .7; }
+.human-player-wave { display: flex; align-items: center; justify-content: space-between; width: 100%; height: 38px; margin: 8px 0 6px; padding: 0; overflow: hidden; border: 0; border-radius: 4px; background: transparent; cursor: pointer; touch-action: pan-y; }
+.human-wave-bar { display: block; flex: 1 1 0; min-width: 2px; max-width: 8px; height: var(--bar-height); min-height: 6px; border-radius: 3px; background: var(--line); transition: background-color 100ms linear; }
+.human-wave-bar.is-played { background: color-mix(in srgb,var(--ink) 80%,var(--muted)); }
+.human-player-wave:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
+.human-player-time { font-size: 14px; line-height: 18px; }
+.human-player-time span:last-child { text-align: right; }
+.human-player-attribution { margin: 7px 0 0 84px; color: var(--muted); font: 10px/1.4 var(--meta); }
+.human-player-attribution a { text-decoration: none; border-bottom: 1px solid var(--line); }
+.human-player-attribution a:hover { color: var(--ink); }
 .human-essay { padding: 34px 24px 40px; color: var(--body); font: 400 16px/1.9 var(--sans); }
 .human-essay p { max-width: 672px; margin: 0 0 22px; white-space: pre-line; }
 .human-essay .human-greeting { margin-bottom: 20px; color: var(--ink); font: italic 30px/1.2 var(--display); }
 .human-pull-quote { margin: 34px 0; padding-left: 16px; border-left: 1px solid var(--grid-line); color: var(--ink); font: italic 24px/1.35 var(--display); }
 .human-essay .human-signoff { margin: 5px 0 0; color: var(--ink); font: italic 28px/1.2 var(--handwriting); }
-.human-art-section { padding: 50px 24px 36px; border-top: 1px dotted var(--grid-line); }
-.human-art-heading { margin-bottom: 30px; }
-.human-art-heading h2 { margin: 0; color: var(--ink); font: 400 64px/1 var(--display); letter-spacing: -.035em; }
-.human-art-heading p { margin: 9px 0 2px; color: var(--body); font-size: 14px; line-height: 1.6; }
-.human-art-heading > span { color: var(--muted); font: 10px/16px var(--meta); }
-.human-gallery-note { margin: 16px 0 0; color: var(--muted); text-align: center; font: 10px/16px var(--meta); }
 .human-closing { display: flex; justify-content: center; padding: 25px 20px 40px; border-top: 1px dotted var(--grid-line); }
 .human-closing a { color: var(--ink); text-decoration: none; font: 12px/20px var(--meta); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
 .human-closing a span { margin-left: 6px; color: var(--muted); }
@@ -38,11 +36,16 @@
   .human-essay-header h1 { max-width: 350px; font-size: 38px; line-height: 1.04; }
   .human-byline { gap: 6px; font-size: 10px; }
   .human-player-wrap { padding: 0 20px 30px; }
-  .human-player { gap: 14px; padding: 14px 13px; }
-  .human-player-button { flex-basis: 40px; width: 40px; height: 40px; }
-  .human-player-top,.human-player-time { font-size: 10px; }
+  .human-player { gap: 14px; min-height: 112px; padding: 14px 13px; border-radius: 16px; }
+  .human-player-button { flex-basis: 52px; width: 52px; height: 52px; }
+  .human-player-top { font-size: 10px; }
+  .human-player-time { font-size: 12px; }
+  .human-player-attribution { margin-left: 66px; font-size: 9px; }
   .human-essay { padding: 34px 20px 40px; font-size: 16px; line-height: 1.9; }
-  .human-art-section { padding: 40px 20px 30px; }
-  .human-art-heading h2 { font-size: 46px; }
-  .human-gallery-note { font-size: 9px; }
 }
+@media (max-width: 380px) { .human-player { gap: 10px; padding-inline: 10px; } .human-player-button { flex-basis: 44px; width: 44px; height: 44px; } .human-player-top { font-size: 9px; } .human-player-attribution { margin-left: 54px; } }
+
+.human-gallery-frame { aspect-ratio: 1; }
+.human-gallery-frame img { height: 100%; }
+.human-player-button:disabled { cursor: not-allowed; opacity: 1; }
+.human-player-wave.is-unavailable { cursor: default; }

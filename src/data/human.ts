@@ -18,11 +18,6 @@ export const humanEssay = {
   ],
 } as const
 
-export const humanArtwork = [
-  { src: '/artwork/art-08.jpg', alt: 'Eye painting by Santhosha’s brother', title: 'eye', credit: 'artwork by my brother' },
-  { src: '/artwork/goldfish-original.jpg', alt: 'Goldfish painting by Santhosha’s brother', title: 'goldfish', credit: 'artwork by my brother' },
-]
-
 const words = humanEssay.paragraphs.map((part) => 'text' in part ? part.text : 'quote' in part ? part.quote : '').join(' ').trim().split(/\s+/).length
 export const humanWordCount = words
 export const humanReadingMinutes = Math.max(1, Math.ceil(words / 200))

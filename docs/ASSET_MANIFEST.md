@@ -16,9 +16,9 @@
 | Profile gaze/expression layer | `src/components/home/face-overlay.svg` | Extracted from the reference page's original layered avatar markup at the user's explicit authorization | Original SVG pupils, clip paths, blush, and mouth; locally bundled inline so gaze/expression interactions remain active. |
 | Original goldfish painting source | `public/artwork/goldfish-original.jpg` | Retrieved from `https://krishnagupta.web.app/art/t/06.jpg`, the source named by the reference canvas's `goldfish` entry; user explicitly authorized the original artwork (belongs to their brother) | 560×557 source painting stored locally. |
 | Featured goldfish canvas rendering | `public/artwork/goldfish-reference-canvas.png` | Exported as a PNG from the reference website's rendered 2D canvas, which paints the original goldfish source above; user explicitly authorized this artwork | 720×240 reference canvas composition used for the hero's normal display, keeping the visible painterly treatment. Mobile uses `object-fit: cover` in the preserved 2:1 stage. |
-| Eye painting thumbnail | `public/artwork/art-08.jpg` | Retrieved from the reference stamp source `https://krishnagupta.web.app/art/t/08.jpg`; existing project authorization record identifies this specific thumbnail as authorized | Used in the Human gallery and credited to the user's brother. No other reference gallery works are assumed authorized. |
+| Eye painting thumbnail | `public/artwork/art-08.jpg` | Retrieved from the reference stamp source `https://krishnagupta.web.app/art/t/08.jpg`; existing project authorization record identifies this specific thumbnail as authorized | Used in the Human gallery and credited to the user's brother. This earlier inventory note was superseded by the owner?s express Phase 7.1D authorization of the original Human gallery collection; see the Phase 7.1D record below. |
 | Human page goldfish painting | `public/artwork/goldfish-original.jpg` | Original goldfish artwork specifically authorized by the user for this project; original reference source `https://krishnagupta.web.app/art/t/06.jpg` | Reused locally in the Human gallery and credited to the user's brother. |
-| Human page listening track | `public/audio/local-forecast.mp3` | Kevin MacLeod / Incompetech, Creative Commons Attribution 4.0; track attribution/source retained in `public/audio/README.md` | Reused through the global sound provider. No autoplay and no third-party hotlink. The reference page's `music.mp3` was inspected but not reused because its license was not established. |
+| Site-wide cassette track | `public/audio/local-forecast.mp3` | Kevin MacLeod / Incompetech, Creative Commons Attribution 4.0; track attribution/source retained in `public/audio/README.md` | Used only by the site-wide cassette control. It is not the Human page reading track; the reference `music.mp3` is not redistributed because its license is unverified. |
 
 ## Reference-only materials inspected
 
@@ -55,4 +55,20 @@ The user expressly reaffirmed that the brother-owned original artwork, portrait 
 
 The artwork used by the postcard stamp IDs is `public/artwork/painting-06.jpg` (goldfish), `painting-24.jpg` (peacock feather), `painting-02.jpg` (Krishna), `painting-03.jpg` (moon and vines), and `art-08.jpg` (eye). The centered entrance portrait reuses `public/avatar/me.webp`, its dark SVG layer, `brow-l.webp`, `brow-r.webp` and dark variants, and `src/components/home/face-overlay.svg`. Footer toy illustration files remain in `src/assets/toys/*.svg`. These specific local file families are covered by the user's express authorization for this portfolio.
 
+Phase 7.1C also uses the same authorized local `public/avatar/me.webp` inside `public/favicon.svg` for the browser tab icon. It references only a local project asset; no remote image is hotlinked.
+
 Postcard data is subject to Firestore security rules and owner moderation. Text entered by a visitor is shown as text, not imported HTML. Backend configuration and live project verification are documented in `docs/POSTCARD_BACKEND_SETUP.md` and `docs/POSTCARD_SECURITY_AUDIT.md`.
+
+
+## Phase 7.1D gallery, character, and favicon authorization
+
+The user explicitly authorized using the original goldfish artwork and profile illustration and, for this phase, the brother-owned original gallery artwork, portrait/expression assets, footer toys, and interaction design in this portfolio without further permission. The original painting gallery is stored locally and is not hotlinked. This authorization note applies to the 54 artworks served by the reference gallery. The page does not add per-image attribution captions; the authorized source/rights record stays here.
+
+- Full-resolution art: `public/artwork/human-gallery/full/{01..54}.jpg` (54 files), fetched from the reference's verified `/art/f/{id}.jpg` source paths.
+- Gallery thumbnails: `public/artwork/human-gallery/thumbs/{01..54}.jpg` (54 files), fetched from `/art/t/{id}.jpg`.
+- Exact catalog order, titles, dimensions, local paths, and animation positions: `src/data/humanGallery.ts`. All 108 art files were retrieved and returned successfully.
+- Portrait favicon: `public/favicon-32.png` and `public/favicon-192.png`, retrieved from the original portrait icon assets at `/me/icon-32.png` and `/me/icon-192.png`, under the user's profile illustration authorization.
+- Footer toy and face assets remain the existing original local files in `src/assets/toys/`, `public/avatar/`, and `src/components/home/face-overlay.svg`; they remain covered by the user's express Phase 7.1D authorization.
+- The reference Human audio `/music.mp3` was inspected but is not in the project: redistribution rights were not established. The Human audio player now reports that asset unavailable instead of substituting the global licensed music.
+
+Earlier Phase 5/6 notes that limited the Human wall to two authorized images are superseded by the owner's later explicit 7.1D authorization above.

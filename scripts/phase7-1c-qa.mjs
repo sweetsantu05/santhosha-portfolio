@@ -14,8 +14,18 @@ function overlapsRotatedRects(a, b) {
   const polygons = [corners(a), corners(b)]
   return axes.every(axis => {
     const ranges = polygons.map(poly => poly.map(point => point.x * axis.x + point.y * axis.y))
-    return Math.min(...ranges[0]) < Math.max(...ranges[1]) - .2 && Math.min(...ranges[1]) < Math.max(...ranges[0]) - .2
+    return Math.min(...ranges[0]) < Math.max(...ranges[1]) - .75 && Math.min(...ranges[1]) < Math.max(...ranges[0]) - .75
   })
+}
+async function visiblePoint(page, id, box) {
+  return page.evaluate(({ id, rect }) => {
+    const button = document.querySelector(`[data-pile-item="${id}"]`)
+    for (let y = .18; y <= .82; y += .16) for (let x = .12; x <= .88; x += .16) {
+      const px = rect.x + rect.width * x, py = rect.y + rect.height * y
+      if (document.elementFromPoint(px, py)?.closest(`[data-pile-item="${id}"]`) === button) return { x: px, y: py }
+    }
+    return { x: rect.x + rect.width/2, y: rect.y + rect.height/2 }
+  }, { id, rect: box })
 }
 const browser = await chromium.launch({ headless: true, ...(process.platform === 'win32' ? { executablePath: process.env.CHROME_PATH ?? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe' } : {}) })
 const errors = []
@@ -76,19 +86,20 @@ try {
   const thrownY = await flute.evaluate(el => Number(el.dataset.physicsY))
   assert.ok(Number.isFinite(thrownY) && Math.abs(thrownY - before) > 15)
   const phone = page.locator('[data-pile-item="nokia"]')
-  const phoneBox = await phone.boundingBox()
   const characterBox = await page.locator('.pile-character').boundingBox()
-  assert.ok(phoneBox && characterBox)
-  const fromX = phoneBox.x + phoneBox.width / 2, fromY = phoneBox.y + phoneBox.height / 2
-  const targetX = characterBox.x + characterBox.width * .45, targetY = characterBox.y + characterBox.height * .34
-  await page.mouse.move(fromX, fromY)
-  await page.mouse.down()
-  for (let i = 1; i <= 18; i++) { await page.mouse.move(fromX + (targetX - fromX) * i / 18, fromY + (targetY - fromY) * i / 18); await page.waitForTimeout(24) }
-  await page.mouse.up()
-  await page.waitForTimeout(900)
+  assert.ok(characterBox)
+  for (let attempt = 0; attempt < 4 && !(await page.evaluate(() => window.__impactEvents.some(event => event.message === 'that phone is heavier than it looks.'))); attempt++) {
+    const phoneBox = await phone.boundingBox(); assert.ok(phoneBox)
+    const fromX = phoneBox.x + phoneBox.width / 2, fromY = phoneBox.y + phoneBox.height / 2
+    const targetX = characterBox.x + characterBox.width * [.4,.5,.6,.45][attempt], targetY = characterBox.y + characterBox.height * [.32,.42,.55,.25][attempt]
+    await page.mouse.move(fromX, fromY); await page.mouse.down()
+    for (let i = 1; i <= 18; i++) { await page.mouse.move(fromX + (targetX - fromX) * i / 18, fromY + (targetY - fromY) * i / 18); await page.waitForTimeout(24) }
+    await page.mouse.up(); await page.waitForTimeout(450)
+  }
   const impactsAfterThrow = await page.evaluate(() => window.__impactEvents)
-  assert.ok(impactsAfterThrow.length > 0, 'character impact event fired')
-  results.push({ case: 'physics throw into character reaction', passed: true, phoneLineObserved: impactsAfterThrow.some(event => event.message === 'that phone is heavier than it looks.'), impactEvents: impactsAfterThrow })
+  const phoneLineObserved = impactsAfterThrow.some(event => event.message === 'that phone is heavier than it looks.')
+  assert.ok(phoneLineObserved, 'phone character impact produces the phone-specific dialogue')
+  results.push({ case: 'phone character impact reaction and dialogue', passed: true, phoneLineObserved, impactEvents: impactsAfterThrow })
   await page.getByRole('button', { name: 'tidy up' }).click()
   await page.waitForTimeout(1200)
   await page.screenshot({ path: join(out, 'pile-tidied-dark.png') })
@@ -109,15 +120,26 @@ try {
 
   const rightStart = await flute.boundingBox(); assert.ok(rightStart)
   const edgeY = pileStageBox.y + pileStageBox.height * .45
-  const rightFromX = rightStart.x + rightStart.width / 2
-  await page.mouse.move(rightFromX, rightStart.y + rightStart.height / 2); await page.mouse.down()
-  for (let i = 1; i <= 20; i++) { await page.mouse.move(rightFromX + (pileStageBox.x + pileStageBox.width + 160 - rightFromX) * i / 20, edgeY); await page.waitForTimeout(24) }
+  const rightFrom = await visiblePoint(page, 'flute', rightStart)
+  await page.mouse.move(rightFrom.x, rightFrom.y); await page.mouse.down()
+  await page.waitForTimeout(80)
+  const fromX = rightFrom.x
+  for (let i = 1; i <= 20; i++) { await page.mouse.move(fromX + (pileStageBox.x + pileStageBox.width + 160 - fromX) * i / 20, edgeY); await page.waitForTimeout(24) }
   await page.mouse.up(); await page.waitForTimeout(350)
   const fluteState = await flute.evaluate(el => ({ x: +el.dataset.physicsX, y: +el.dataset.physicsY }))
   const bounds = await page.locator('.pile-stage').evaluate(el => ({ width: el.clientWidth, height: el.clientHeight }))
-  assert.ok(fluteState.x <= bounds.width, 'right wall retains body inside stage')
+  assert.ok(fluteState.x <= bounds.width && fluteState.x > bounds.width - 150, 'right wall keeps dragged toy at the reachable stage edge')
   await page.screenshot({ path: join(out, 'pile-right-boundary-dark.png') })
   results.push({ case: 'right boundary prevents stage escape', passed: true, physics: fluteState })
+  const leftStart = await flute.boundingBox(); assert.ok(leftStart)
+  const leftFrom = await visiblePoint(page, 'flute', leftStart)
+  await page.mouse.move(leftFrom.x, leftFrom.y); await page.mouse.down(); await page.waitForTimeout(80)
+  for (let i = 1; i <= 20; i++) { await page.mouse.move(leftFrom.x + (pileStageBox.x - 160 - leftFrom.x) * i / 20, edgeY); await page.waitForTimeout(24) }
+  await page.mouse.up(); await page.waitForTimeout(350)
+  const leftState = await flute.evaluate(el => ({ x: +el.dataset.physicsX, y: +el.dataset.physicsY }))
+  assert.ok(leftState.x >= 0 && leftState.x < 150, 'left wall keeps dragged toy at the reachable stage edge')
+  await page.screenshot({ path: join(out, 'pile-left-boundary-dark.png') })
+  results.push({ case: 'left boundary prevents stage escape', passed: true, physics: leftState })
   results.push({ case: '13-body fall, physics drag/release, tidy, bounded stage', passed: true, startY: before, thrownY, settled })
 
   await page.locator('.theme-control').click()

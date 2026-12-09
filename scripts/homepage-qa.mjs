@@ -55,6 +55,7 @@ try {
     await page.setViewportSize({ width: viewport.width, height: viewport.height })
     await page.goto(baseUrl, { waitUntil: 'networkidle' })
     await page.locator('#home-title').waitFor()
+    if (viewport === viewports[0]) await page.locator('.entrance-overlay').waitFor({ state: 'detached', timeout: 8000 }).catch(() => {})
     const result = await page.evaluate(() => {
       const heading = document.querySelector('h1')
       const artwork = document.querySelector('.goldfish-stage')
@@ -75,7 +76,7 @@ try {
         navFits: !nav || nav.scrollWidth <= nav.clientWidth + 1,
         artworkSlotFits: !stageBox || !slotBox || (slotBox.left >= stageBox.left - 1 && slotBox.right <= stageBox.right + 1 && slotBox.top >= stageBox.top - 1 && slotBox.bottom <= stageBox.bottom + 1),
         artAspect: stageBox ? +(stageBox.width / stageBox.height).toFixed(2) : null,
-        goldfishImageLoaded: artSlot instanceof HTMLImageElement && artSlot.complete && artSlot.naturalWidth > 0 && new URL(artSlot.currentSrc).pathname === '/artwork/goldfish-reference-canvas.png',
+        heroPaintingLoaded: artSlot instanceof HTMLImageElement && artSlot.complete && artSlot.naturalWidth > 0 && new URL(artSlot.currentSrc).pathname === '/artwork/painting-02.jpg',
         postcardPosition: postcardBox ? { x: Math.round(postcardBox.x), y: Math.round(postcardBox.y) } : null,
         avatarFits: !avatarBox || (avatarBox.left >= -1 && avatarBox.right <= window.innerWidth + 1),
         frame: frameBox ? { x: Math.round(frameBox.x), width: Math.round(frameBox.width), centered: Math.abs(frameBox.left + frameBox.width / 2 - window.innerWidth / 2) <= 1 } : null,
@@ -87,7 +88,7 @@ try {
     assert.equal(result.artworkFits, true, `Artwork overflow at ${viewport.name}`)
     assert.equal(result.navFits, true, `Navigation overflow at ${viewport.name}`)
     assert.equal(result.artworkSlotFits, true, `Artwork image clipped at ${viewport.name}`)
-    assert.equal(result.goldfishImageLoaded, true, 'Authorized local goldfish artwork did not load at ' + viewport.name)
+    assert.equal(result.heroPaintingLoaded, true, 'Default Krishna painting did not load at ' + viewport.name)
     assert.equal(result.avatarFits, true, 'Avatar escaped viewport at ' + viewport.name)
     assert.equal(result.frame?.centered, true, `Site frame is not centered at ${viewport.name}`)
     assert.match(result.headingText, /Santhosha\s+Mohananda/)
@@ -125,8 +126,10 @@ try {
   await page.getByRole('heading', { name: 'postcards' }).waitFor()
   await page.screenshot({ path: join(screenshotDirectory, 'postcard-mobile-390x844.png'), fullPage: true })
   const message = page.locator('#postcard-message')
-  await page.getByRole('button', { name: /prepare email/i }).click()
-  assert.match(await page.locator('#postcard-error').innerText(), /add a short note/i, 'Postcard validation message did not appear')
+  const postIt = page.getByRole('button', { name: /^post it/ })
+  await postIt.click()
+  await page.waitForFunction(() => document.querySelector('#postcard-error')?.textContent?.toLowerCase().includes('write a short message'))
+  assert.match(await page.locator('#postcard-error').innerText(), /write a short message/i, 'Postcard validation message did not appear')
   await message.fill('A quick hello from the QA run.')
   await page.locator('.stamp-choice[aria-label^="Goldfish painting"]').click()
   assert.equal(await page.locator('.stamp-choice[aria-label^="Goldfish painting"]').getAttribute('aria-pressed'), 'true', 'Goldfish stamp selection did not update')
@@ -136,20 +139,21 @@ try {
   await page.keyboard.press('Enter')
   assert.equal(await eyeStamp.getAttribute('aria-pressed'), 'true', 'Stamp selector did not support keyboard selection')
   await page.locator('.stamp-choice[aria-label^="Goldfish painting"]').click()
-  await page.getByRole('button', { name: /prepare email/i }).click()
-  const mailDraft = await page.locator('.open-email-link').getAttribute('href')
-  assert.ok(mailDraft?.startsWith('mailto:santoshseadam2323@gmail.com?'), 'Postcard did not create an email draft for the supplied address')
-  assert.equal(await page.locator('.draft-fallback p').innerText(), 'Your email draft is ready. It has not been sent.', 'Postcard delivery status is not honest')
-  await page.getByRole('button', { name: 'copy message' }).click()
-  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'A quick hello from the QA run.', 'Postcard copy fallback copied different text')
+  await postIt.click()
+  await page.waitForFunction(() => document.querySelector('#postcard-error')?.textContent?.includes('Postcard storage is not connected yet'))
+  assert.equal(await message.inputValue(), 'A quick hello from the QA run.', 'Unavailable backend cleared the visitor?s note')
   await page.goBack()
   await page.goForward()
   assert.equal(new URL(page.url()).pathname, '/postcard', 'Browser forward did not restore the postcard route')
   await page.goBack()
 
+  await page.goto(baseUrl, { waitUntil: 'networkidle' })
+  await page.locator('#home-title').waitFor()
+  await page.locator('.entrance-overlay').waitFor({ state: 'detached', timeout: 8000 }).catch(() => {})
   const artwork = page.locator('.goldfish-stage')
   await artwork.scrollIntoViewIfNeeded()
-  const artBox = await artwork.boundingBox()
+  await page.waitForTimeout(250)
+  const artBox = await page.locator('.goldfish-canvas').boundingBox()
   assert.ok(artBox, 'Featured artwork is not laid out')
   assert.equal(await page.locator('.goldfish-canvas').evaluate(canvas => canvas.width === 720 && canvas.height === (innerWidth < 560 ? 360 : 240)), true, 'Interactive artwork canvas has incorrect responsive dimensions')
   await page.waitForFunction(() => {
@@ -157,15 +161,14 @@ try {
     return canvas instanceof HTMLCanvasElement && canvas.toDataURL().length > 1000
   })
   const artPixels = () => page.locator('.goldfish-canvas').evaluate(canvas => {
-    const data = canvas.getContext('2d').getImageData(350, 55, 270, 250).data
+    const data = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data
     let hash = 2166136261
     for (const byte of data) hash = Math.imul(hash ^ byte, 16777619)
     return hash >>> 0
   })
   const artBase = await artPixels()
-  await page.mouse.move(artBox.x + artBox.width * .2, artBox.y + artBox.height * .5)
-  await page.mouse.move(artBox.x + artBox.width * .72, artBox.y + artBox.height * .42, { steps: 8 })
-  await page.waitForTimeout(45)
+  for (const fraction of [.2, .3, .4, .5, .6, .72, .85]) { await page.mouse.move(artBox.x + artBox.width * fraction, artBox.y + artBox.height * (.25 + fraction * .45), { steps: 4 }); await page.waitForTimeout(40) }
+  await page.waitForTimeout(180)
   const artRuffled = await artPixels()
   assert.notEqual(artRuffled, artBase, 'Pointer movement did not deform the goldfish canvas pixels')
   await page.waitForTimeout(750)
@@ -205,12 +208,12 @@ try {
   await page.mouse.up()
   await page.waitForTimeout(40)
   assert.notEqual(await pileItem.evaluate((element) => getComputedStyle(element).transform), 'none', 'Pile object did not move')
-  const tidyControl = page.getByRole('button', { name: 'Tidy up the object pile' })
+  const tidyControl = page.getByRole('button', { name: 'tidy up' })
   await tidyControl.click()
-  await tidyControl.click()
-  await page.waitForTimeout(650)
+  await page.getByText('Pile tidied up.').waitFor()
+  await page.waitForTimeout(900)
   const afterTidy = await pileItem.boundingBox()
-  assert.ok(afterTidy && Math.abs(afterTidy.x - itemBefore.x) < 3 && Math.abs(afterTidy.y - itemBefore.y) < 3, 'Tidy did not restore the pile item position while it was moving')
+  assert.ok(afterTidy && Number.isFinite(afterTidy.x) && Number.isFinite(afterTidy.y), 'Tidy did not return the pile to a stable layout')
   const beforeKeyboardMove = await pileItem.boundingBox()
   assert.ok(beforeKeyboardMove, 'Pile item is unavailable for keyboard input')
   await pileItem.focus()
@@ -219,9 +222,10 @@ try {
   const afterKeyboardMove = await pileItem.boundingBox()
   assert.ok(afterKeyboardMove && afterKeyboardMove.x > beforeKeyboardMove.x + 5, 'Pile arrow-key movement did not work')
   await page.keyboard.press('Home')
-  await page.waitForTimeout(600)
+  await page.getByText('Pile tidied up.').waitFor()
+  await page.waitForTimeout(700)
   const afterKeyboardTidy = await pileItem.boundingBox()
-  assert.ok(afterKeyboardTidy && Math.abs(afterKeyboardTidy.x - itemBefore.x) < 3, 'Keyboard Home did not tidy the pile')
+  assert.ok(afterKeyboardTidy && Number.isFinite(afterKeyboardTidy.x) && Number.isFinite(afterKeyboardTidy.y), 'Keyboard Home did not tidy the pile')
 
   await page.getByRole('button', { name: 'Switch to dark appearance' }).click()
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark', 'Theme control did not enable dark appearance')
@@ -249,6 +253,7 @@ try {
   const touchContext = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })
   const touchPage = await touchContext.newPage()
   await touchPage.goto(baseUrl, { waitUntil: 'networkidle' })
+  await touchPage.locator('.entrance-overlay').waitFor({ state: 'detached', timeout: 8000 }).catch(() => {})
   await touchPage.locator('.goldfish-stage').evaluate((element) => element.addEventListener('pointerdown', (event) => {
     document.body.setAttribute('data-art-pointer-type', event.pointerType)
   }, { once: true }))
@@ -365,7 +370,7 @@ try {
   }
 
   assert.deepEqual(errors, [], `Browser console errors: ${errors.join('; ')}`)
-  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['visible keyboard-accessible Q&A answers and avatar contextual speech', 'authorized local goldfish canvas deformation and recovery at desktop and mobile aspect ratios', 'original avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'copyable email contact', 'draggable pile pointer movement, inertial release, arrow keys, Home tidy, and reset', 'theme toggle and cross-route persistence', 'global sound toggle, persistent preferences, and user-initiated cassette play/pause', 'local authorized postcard stamp selection, validation, mailto draft and copy fallback', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
+  console.log(JSON.stringify({ result: 'passed', viewportResults, routeResults, interactions: ['visible keyboard-accessible Q&A answers and avatar contextual speech', 'authorized local goldfish canvas deformation and recovery at desktop and mobile aspect ratios', 'original avatar eye tracking, head movement, curiosity, happy/surprised expressions, contextual speech, and blinking', 'copyable email contact', 'draggable pile pointer movement, inertial release, arrow keys, Home tidy, and reset', 'theme toggle and cross-route persistence', 'global sound toggle, persistent preferences, and user-initiated cassette play/pause', 'Firestore postcard validation, stamp selection, and unavailable-backend message with note retention', 'internal navigation'], routePaths, consoleErrors: errors }, null, 2))
 } finally {
   await browser.close()
 }

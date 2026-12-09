@@ -30,7 +30,7 @@ const pointerSpeedLimit = .72
 const toSvg = (source: string) => source.replace(/width="\d+" height="\d+"/, 'width="100%" height="100%"')
 type LiveToy = { config: FooterToy; body: Matter.Body; node: HTMLButtonElement | null; scale: number; baseZ: number }
 type DragState = { id: string; pointerId: number; constraint: Matter.Constraint; x: number; y: number; lastX: number; lastY: number; lastTime: number; vx: number; vy: number; moved: number }
-type Reaction = { message?: string | null; expression?: 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy'; priority?: number; kind?: 'pickup' | 'impact' | 'sleep' | 'wake'; impact?: number; direction?: number }
+type Reaction = { message?: string | null; expression?: 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy' | 'ticklish'; priority?: number; durationMs?: number; kind?: 'pickup' | 'impact' | 'sleep' | 'wake'; impact?: number; direction?: number }
 
 const dynamicOptions = (config: FooterToy) => ({ label: config.id, density: config.density, friction: config.friction, frictionStatic: Math.min(1, config.friction * 1.5), frictionAir: config.air, restitution: config.restitution, sleepThreshold: 45, slop: .015 })
 
@@ -91,7 +91,7 @@ export default function DraggableScene() {
   const reactionRef = useRef({ priority: 0, time: 0, timer: 0 as number | ReturnType<typeof setTimeout> })
   const characterRef = useRef<HTMLDivElement>(null)
   const [speech, setSpeech] = useState('')
-  const [expression, setExpression] = useState<'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy'>('neutral')
+  const [expression, setExpression] = useState<'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy' | 'ticklish'>('neutral')
   const [status, setStatus] = useState('')
   const [tidyCount, setTidyCount] = useState(0)
   const art = useMemo(() => Object.fromEntries(Object.entries(svgById).map(([id, svg]) => [id, toSvg(svg)])), [])
@@ -124,7 +124,7 @@ export default function DraggableScene() {
       setExpression(detail.expression ?? 'neutral')
       state.priority = detail.priority ?? 1; state.time = performance.now()
       if (detail.kind === 'impact') shakeCharacter(detail.impact ?? 1, detail.direction ?? 1)
-      if (detail.message) state.timer = window.setTimeout(() => { setSpeech(''); setExpression('neutral'); state.priority = 0 }, 2600)
+      if (detail.message) state.timer = window.setTimeout(() => { setSpeech(''); setExpression('neutral'); state.priority = 0 }, detail.durationMs ?? 2600)
     }
     function shakeCharacter(impact: number, direction: number) {
       const art = characterRef.current?.querySelector<HTMLElement>('.pile-character-art')
@@ -423,6 +423,12 @@ export default function DraggableScene() {
     if (reaction) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.dialogue, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup' } }))
   }
 
+  function pokeCharacter() {
+    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: 'that tickles.', expression: 'ticklish', priority: 4, durationMs: 1800, kind: 'pickup' } }))
+  }
+  function onCharacterKeyDown(event: KeyboardEvent<HTMLDivElement>) {
+    if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); pokeCharacter() }
+  }
   function tidy() {
     const stage = stageRef.current
     if (!stage) return
@@ -475,10 +481,10 @@ export default function DraggableScene() {
     <div className="pile-closing"><h2 data-reveal>done for the day? go do something fun :)</h2><Link to="/human">read the human side <span aria-hidden="true">→</span></Link></div>
     <div className="pile-heading" data-reveal><h3 id="pile-title">my “maybe I’ll use this someday” pile</h3><div className="pile-actions"><span>drag it, throw it, </span><button type="button" data-haptic="poof" onClick={tidy}>tidy up</button></div></div>
     <div className="pile-stage" ref={stageRef} data-reveal>
-      <div className={`pile-character${expression !== 'neutral' ? ` is-${expression}` : ''}`} ref={characterRef} data-expression={expression} role="img" aria-label="Original illustrated character reacting to the things in the pile">
+      <div className="pile-character-wrap"><div className={`pile-character${expression !== 'neutral' ? ` is-${expression}` : ''}`} ref={characterRef} data-expression={expression} role="button" tabIndex={0} aria-label="Tap the illustrated character to get a reaction" onClick={pokeCharacter} onKeyDown={onCharacterKeyDown}>
         <div className="pile-character-art"><img className="character-base character-light" src="/avatar/me.webp" alt="" /><img className="character-base character-dark" src="/avatar/me-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-l.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-l-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-r.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-r-dark.svg" alt="" /><div className="avatar-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay.replaceAll('me1-', 'footer-me-') }} /></div>
       </div>
-      {speech && <span className="pile-speech" role="status" aria-live="polite">{speech}</span>}
+      {speech && <span className="pile-speech" role="status" aria-live="polite">{speech}</span>}</div>
       {footerToys.map((toy, index) => <button key={toy.id} ref={node => { const current = toysRef.current.find(value => value.config.id === toy.id); if (current) current.node = node }} type="button" className="pile-object" data-pile-item={toy.id} aria-label={`${toy.label}. Drag to throw, use arrow keys to move, or Home to tidy the pile.`} style={{ '--toy-z': String(2 + index), width: `${toy.width * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${toy.height * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, toy.id)} onPointerMove={move} onPointerUp={event => end(event, toy.id)} onPointerCancel={event => end(event, toy.id, true)} onKeyDown={event => onKey(event, toy.id)}><span className="pile-object-art" dangerouslySetInnerHTML={{ __html: art[toy.id] }} /></button>)}
     </div>
     <span className="visually-hidden" aria-live="polite">{status}{tidyCount ? ` ${tidyCount}` : ''}</span>

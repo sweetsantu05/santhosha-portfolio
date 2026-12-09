@@ -1,26 +1,28 @@
-import { useSound } from '../audio/SoundProvider'
+import { useMemo } from 'react'
 
-function timeLabel(seconds: number) {
-  if (!Number.isFinite(seconds) || seconds < 0) return '0:00'
-  return `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`
+function waveform() {
+  return Array.from({ length: 64 }, (_, index) => {
+    const x = index / 64
+    const raw = .28 + .22 * Math.sin(17.3 * x) * Math.sin(5.1 * x + 1) + .18 * Math.sin(41.7 * x + 2) * Math.sin(3.3 * x)
+    return Math.max(.12, Math.min(.9, raw + .18))
+  })
 }
 
 export default function ReadingAudioPlayer() {
-  const sound = useSound()
-  const total = sound.duration
+  const bars = useMemo(waveform, [])
   return <section className="human-player-wrap" aria-label="Listen while you read">
-    <div className="human-player">
-      <button className="human-player-button" type="button" onClick={() => sound.playing ? sound.pause() : void sound.play()} aria-label={sound.playing ? 'Pause Local Forecast' : sound.loading ? 'Loading Local Forecast' : 'Play Local Forecast'} aria-pressed={sound.playing} aria-busy={sound.loading} disabled={sound.loading}>
-        {sound.loading ? <span className="player-loading" aria-hidden="true">…</span> : sound.playing
-          ? <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 4h3v10H5zm5 0h3v10h-3z" fill="currentColor"/></svg>
-          : <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.6c0-.7.8-1.1 1.4-.7l7.3 4.5c.6.4.6 1.2 0 1.6l-7.3 4.5c-.6.4-1.4 0-1.4-.7z" fill="currentColor"/></svg>}
+    <div className="human-player" data-audio-unavailable="true">
+      <button className="human-player-button" type="button" aria-label="Original reference audio is unavailable" disabled>
+        <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.6c0-.7.8-1.1 1.4-.7l7.3 4.5c.6.4.6 1.2 0 1.6l-7.3 4.5c-.6.4-1.4 0-1.4-.7z" fill="currentColor" /></svg>
       </button>
       <div className="human-player-body">
-        <div className="human-player-top"><span>listen while you read</span><span>{sound.error ? 'audio unavailable' : 'Local Forecast · Kevin MacLeod'}</span></div>
-        <input className="human-player-seek" aria-label="Seek through Local Forecast" type="range" min="0" max={total || 1} step="0.1" value={Math.min(sound.currentTime, total || 1)} disabled={!total || sound.error} onChange={(event) => sound.seek(Number(event.currentTarget.value))} style={{ '--player-progress': `${total ? (sound.currentTime / total) * 100 : 0}%` } as React.CSSProperties} />
-        <div className="human-player-time"><span aria-live="off">{timeLabel(sound.currentTime)}</span><span>{total ? timeLabel(total) : '–:––'}</span></div>
-        <span className="visually-hidden" aria-live="polite">{sound.error ? 'Audio could not be played.' : sound.loading ? 'Audio is loading.' : ''}</span>
+        <div className="human-player-top"><span>listen while you read</span><span>your ears will thank you</span></div>
+        <div className="human-player-wave is-unavailable" role="img" aria-label="Original audio waveform; playback unavailable">
+          {bars.map((height, index) => <i key={index} className="human-wave-bar" style={{ '--bar-height': `${height * 100}%` } as React.CSSProperties} aria-hidden="true" />)}
+        </div>
+        <div className="human-player-time"><span>0:00</span><span>–:––</span></div>
       </div>
     </div>
+    <p className="human-player-attribution">The reference track was not reused because its redistribution license could not be verified.</p>
   </section>
 }

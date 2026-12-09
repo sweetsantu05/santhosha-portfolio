@@ -1,0 +1,130 @@
+{
+  "status": "passed",
+  "results": [
+    {
+      "case": "featured gallery, 48 image expansion, shared viewer, wrap navigation, keyboard and escape",
+      "passed": true
+    },
+    {
+      "case": "favicon links resolve to local PNG portrait assets",
+      "passed": true,
+      "faviconLinks": [
+        "/favicon-32.png?v=phase-7-1d-portrait",
+        "/favicon-192.png?v=phase-7-1d-portrait"
+      ]
+    },
+    {
+      "case": "stable 64-bar reference waveform and truthful unlicensed-track state",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 1920x1080 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 1440x900 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 1366x768 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 1280x800 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 1024x768 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 768x1024 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 430x932 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 390x844 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 375x812 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 360x800 light/dark",
+      "passed": true
+    },
+    {
+      "case": "responsive no-overflow 320x720 light/dark",
+      "passed": true
+    },
+    {
+      "case": "reading progress tracks the Human page scroll to completion",
+      "passed": true,
+      "progressBefore": "720px",
+      "progressAtEnd": "transform: scaleX(1);",
+      "progressAfter": "320px"
+    },
+    {
+      "case": "transparent toy controls and anchored ticklish character expression",
+      "passed": true,
+      "blushOpacity": "0.717761",
+      "idleToy": {
+        "background": "rgba(0, 0, 0, 0)",
+        "border": "0px",
+        "shadow": "none",
+        "wrapperFilter": "none"
+      }
+    }
+  ],
+  "errors": [],
+  "viewports": [
+    [
+      1920,
+      1080
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1280,
+      800
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      430,
+      932
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      360,
+      800
+    ],
+    [
+      320,
+      720
+    ]
+  ]
+}

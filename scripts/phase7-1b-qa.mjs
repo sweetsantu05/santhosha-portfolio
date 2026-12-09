@@ -9,6 +9,16 @@ const root = fileURLToPath(new URL('../docs/phase7-1b-qa/', import.meta.url))
 const browser = await chromium.launch({ headless: true, ...(process.platform === 'win32' ? { executablePath: process.env.CHROME_PATH ?? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe' } : {}) })
 const results = []
 const errors = []
+async function visiblePoint(page, id, rect) {
+  return page.evaluate(({ id, rect }) => {
+    const target = document.querySelector(`[data-pile-item="${id}"]`)
+    for (let y=.18;y<=.82;y+=.16) for(let x=.12;x<=.88;x+=.16) {
+      const px=rect.x+rect.width*x, py=rect.y+rect.height*y
+      if(document.elementFromPoint(px,py)?.closest(`[data-pile-item="${id}"]`)===target)return{x:px,y:py}
+    }
+    return{x:rect.x+rect.width/2,y:rect.y+rect.height/2}
+  }, { id, rect })
+}
 try {
   await mkdir(join(root, 'entrance'), { recursive: true })
   await mkdir(join(root, 'toys'), { recursive: true })
@@ -64,9 +74,10 @@ try {
   const toy = page.locator('[data-pile-item="flute"]')
   const before = await toy.boundingBox()
   assert.ok(before)
-  await page.mouse.move(before.x + before.width / 2, before.y + before.height / 2)
+  const grabPoint = await visiblePoint(page, 'flute', before)
+  await page.mouse.move(grabPoint.x, grabPoint.y)
   await page.mouse.down()
-  await page.mouse.move(before.x + before.width / 2 + 24, before.y + before.height / 2 - 12, { steps: 3 })
+  await page.mouse.move(grabPoint.x + 24, grabPoint.y - 12, { steps: 3 })
   await toy.dispatchEvent('pointercancel', { pointerId: 1, bubbles: true })
   await page.mouse.up()
   const cancelled = await toy.boundingBox()
@@ -76,10 +87,12 @@ try {
   await page.getByRole('button', { name: 'tidy up' }).click()
   await page.waitForTimeout(850)
   const resetBeforeThrow = await toy.boundingBox()
-  await page.mouse.move(before.x + before.width / 2, before.y + before.height / 2)
+  assert.ok(resetBeforeThrow)
+  const throwPoint = await visiblePoint(page, 'flute', resetBeforeThrow)
+  await page.mouse.move(throwPoint.x, throwPoint.y)
   await page.mouse.down()
   for (let step = 1; step <= 12; step++) {
-    await page.mouse.move(before.x + before.width / 2 + 90 * step / 12, before.y + before.height / 2 - 55 * step / 12)
+    await page.mouse.move(throwPoint.x + 90 * step / 12, throwPoint.y - 55 * step / 12)
     await page.waitForTimeout(20)
   }
   await page.mouse.up()

@@ -24,11 +24,11 @@ The character uses separate head, shoulders, and torso collision bodies. Collisi
 
 - Reference motion recording: [`phase7-1c-qa/reference/page@ef6ed6d45a544c58d1abe159da416e2a.webm`](phase7-1c-qa/reference/page@ef6ed6d45a544c58d1abe159da416e2a.webm).
 - Reference observations: [`physics-observations.json`](phase7-1c-qa/reference/physics-observations.json). It records the original book/cassette slow push, phone throw, and tidy action.
-- Local recording: [`page@4fd84c87ae2c80f06c41826cb46cf618.webm`](phase7-1c-qa/local/page@4fd84c87ae2c80f06c41826cb46cf618.webm).
-- Local QA: [`phase7-1c-results.json`](phase7-1c-qa/local/phase7-1c-results.json), including a 13-object staggered fall, a paced physics drag/release, phone impact dialogue, tidy, bounded-stage coordinates, and no browser errors.
+- Local recording: [`page@a3d648372407e2a6acfb3c9fc7d8f962.webm`](phase7-1c-qa/local/page@a3d648372407e2a6acfb3c9fc7d8f962.webm).
+- Local QA: [`phase7-1c-results.json`](phase7-1c-qa/local/phase7-1c-results.json), including a 13-object staggered fall, a paced physics drag/release, the phone-specific impact dialogue, an oriented-rectangle flute/book separation check with subpixel tolerance, attempted drags against both side boundaries, tidy, and no browser errors.
 - Both-theme transparency captures: [`pile-settled-dark.png`](phase7-1c-qa/local/pile-settled-dark.png) and [`theme-light.png`](phase7-1c-qa/local/theme-light.png).
 - Responsive route/theme suite: `npm run test:phase6` passed 8 routes × 10 viewport widths × 2 themes. Phase 7.1B browser QA also passed its drag/cancel, tidy, resize, and postcard form checks.
 
 ## Limits
 
-The captured original is a behavioral comparison, not an instrumented source physics implementation. Local and original constants cannot be claimed identical. QA verifies the recorded tested paths, not every possible toy pair, every high-speed corner case, touch hardware, or all resize-during-drag combinations. The irregular silhouettes are approximated, and collision geometry can differ from visible ink by a few pixels. No live device haptics check was performed. Continue to review the saved videos if tuning these values further.
+The captured original is a behavioral comparison, not an instrumented source physics implementation. Local and original constants cannot be claimed identical. QA verifies the recorded tested paths, not every possible toy pair, every high-speed corner case, touch hardware, or all resize-during-drag combinations. The oriented-rectangle stress check allows .75 CSS px for solver/angle rounding; visible penetration beyond that threshold fails. The irregular silhouettes are approximated, and collision geometry can differ from visible ink by a few pixels. No live device haptics check was performed. Continue to review the saved videos if tuning these values further.
