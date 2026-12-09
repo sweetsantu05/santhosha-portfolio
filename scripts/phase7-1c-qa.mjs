@@ -1,0 +1,136 @@
+import assert from 'node:assert/strict'
+import { mkdir, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import { chromium } from 'playwright'
+
+const out = 'docs/phase7-1c-qa/local'
+await mkdir(out, { recursive: true })
+function overlapsRotatedRects(a, b) {
+  const axes = [a.angle, b.angle].flatMap(angle => [{ x: Math.cos(angle), y: Math.sin(angle) }, { x: -Math.sin(angle), y: Math.cos(angle) }])
+  const corners = body => {
+    const c = Math.cos(body.angle), s = Math.sin(body.angle)
+    return [[-body.w/2,-body.h/2],[body.w/2,-body.h/2],[body.w/2,body.h/2],[-body.w/2,body.h/2]].map(([x,y]) => ({ x: body.x + x*c - y*s, y: body.y + x*s + y*c }))
+  }
+  const polygons = [corners(a), corners(b)]
+  return axes.every(axis => {
+    const ranges = polygons.map(poly => poly.map(point => point.x * axis.x + point.y * axis.y))
+    return Math.min(...ranges[0]) < Math.max(...ranges[1]) - .2 && Math.min(...ranges[1]) < Math.max(...ranges[0]) - .2
+  })
+}
+const browser = await chromium.launch({ headless: true, ...(process.platform === 'win32' ? { executablePath: process.env.CHROME_PATH ?? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe' } : {}) })
+const errors = []
+const results = []
+try {
+  const context = await browser.newContext({ viewport: { width: 1440, height: 900 }, recordVideo: { dir: out, size: { width: 1440, height: 900 } } })
+  const page = await context.newPage()
+  page.on('pageerror', error => errors.push(error.message))
+  page.on('console', message => { if (message.type() === 'error') errors.push(message.text()) })
+  await page.addInitScript(() => localStorage.setItem('santhosha-theme', 'dark'))
+  await page.goto('http://127.0.0.1:5173/', { waitUntil: 'domcontentloaded' })
+  await page.locator('.entrance-overlay').waitFor({ state: 'visible' })
+  const center = await page.locator('.entrance-portrait').boundingBox()
+  assert.ok(center && Math.abs(center.x + center.width / 2 - 720) < 1 && Math.abs(center.y + center.height / 2 - 450) < 1)
+  await page.locator('.entrance-overlay').waitFor({ state: 'detached', timeout: 7000 })
+  await page.reload({ waitUntil: 'domcontentloaded' })
+  await page.locator('.entrance-overlay').waitFor({ state: 'visible' })
+  await page.locator('.entrance-overlay').waitFor({ state: 'detached', timeout: 7000 })
+  results.push({ case: 'homepage entrance replays on full reload', passed: true })
+
+  const favicon = await page.request.get('http://127.0.0.1:5173/favicon.svg')
+  assert.equal(favicon.status(), 200)
+  assert.match(await favicon.text(), /\/avatar\/me\.webp/)
+  const avatarImage = page.locator('[data-profile-avatar] .avatar-base.avatar-light-layer')
+  assert.equal(await avatarImage.evaluate(image => image.complete && image.naturalWidth === 640), true)
+  await page.screenshot({ path: join(out, 'profile-avatar-dark.png') })
+
+  await page.evaluate(() => {
+    Object.defineProperty(document, 'visibilityState', { configurable: true, value: 'hidden' })
+    document.dispatchEvent(new Event('visibilitychange'))
+  })
+  assert.equal(await page.title(), 'i noticed you left.')
+  await page.screenshot({ path: join(out, 'profile-avatar-sleep.png') })
+  await page.evaluate(() => { Object.defineProperty(document, 'visibilityState', { configurable: true, value: 'visible' }); document.dispatchEvent(new Event('visibilitychange')) })
+  await page.getByText("you're back. i didn't go anywhere.").first().waitFor({ timeout: 1500 })
+  await page.waitForTimeout(450)
+  await page.screenshot({ path: join(out, 'profile-avatar-wake.png') })
+  results.push({ case: 'tab title and wake dialogue', passed: true })
+
+  await page.locator('.pile-stage').scrollIntoViewIfNeeded()
+  await page.evaluate(() => { window.__impactEvents = []; window.addEventListener('portfolio:avatar-speech', event => { if (event.detail?.kind === 'impact') window.__impactEvents.push(event.detail) }) })
+  const toys = page.locator('.pile-object')
+  await toys.first().waitFor()
+  const first = toys.first()
+  const before = await first.evaluate(el => Number(el.dataset.physicsY))
+  await page.waitForFunction(() => Number(document.querySelector('.pile-object')?.getAttribute('data-physics-y')) > 0, null, { timeout: 5000 }).catch(() => {})
+  await page.waitForTimeout(2400)
+  const settled = await page.evaluate(() => [...document.querySelectorAll('.pile-object')].map(el => ({ id: el.dataset.pileItem, x: Number(el.dataset.physicsX), y: Number(el.dataset.physicsY), sleeping: el.dataset.physicsSleeping })))
+  assert.equal(settled.length, 13)
+  assert.ok(settled.every(item => Number.isFinite(item.x) && Number.isFinite(item.y) && item.x >= 0 && item.x <= 720 && item.y <= 400), 'all toys remain in bounded stage')
+  await page.screenshot({ path: join(out, 'pile-settled-dark.png') })
+  const flute = page.locator('[data-pile-item="flute"]')
+  const fluteBox = await flute.boundingBox()
+  assert.ok(fluteBox)
+  await page.mouse.move(fluteBox.x + fluteBox.width / 2, fluteBox.y + fluteBox.height / 2)
+  await page.mouse.down(); await page.mouse.move(fluteBox.x + 45, fluteBox.y - 100, { steps: 10 }); await page.mouse.up()
+  await page.waitForTimeout(500)
+  const thrownY = await flute.evaluate(el => Number(el.dataset.physicsY))
+  assert.ok(Number.isFinite(thrownY) && Math.abs(thrownY - before) > 15)
+  const phone = page.locator('[data-pile-item="nokia"]')
+  const phoneBox = await phone.boundingBox()
+  const characterBox = await page.locator('.pile-character').boundingBox()
+  assert.ok(phoneBox && characterBox)
+  const fromX = phoneBox.x + phoneBox.width / 2, fromY = phoneBox.y + phoneBox.height / 2
+  const targetX = characterBox.x + characterBox.width * .45, targetY = characterBox.y + characterBox.height * .34
+  await page.mouse.move(fromX, fromY)
+  await page.mouse.down()
+  for (let i = 1; i <= 18; i++) { await page.mouse.move(fromX + (targetX - fromX) * i / 18, fromY + (targetY - fromY) * i / 18); await page.waitForTimeout(24) }
+  await page.mouse.up()
+  await page.waitForTimeout(900)
+  const impactsAfterThrow = await page.evaluate(() => window.__impactEvents)
+  assert.ok(impactsAfterThrow.length > 0, 'character impact event fired')
+  results.push({ case: 'physics throw into character reaction', passed: true, phoneLineObserved: impactsAfterThrow.some(event => event.message === 'that phone is heavier than it looks.'), impactEvents: impactsAfterThrow })
+  await page.getByRole('button', { name: 'tidy up' }).click()
+  await page.waitForTimeout(1200)
+  await page.screenshot({ path: join(out, 'pile-tidied-dark.png') })
+  const book = page.locator('[data-pile-item="book"]')
+  const bookBox = await book.boundingBox(), fluteAfterTidy = await flute.boundingBox()
+  const pileStageBox = await page.locator('.pile-stage').boundingBox()
+  assert.ok(bookBox && fluteAfterTidy && pileStageBox)
+  const pushFrom = { x: fluteAfterTidy.x + fluteAfterTidy.width / 2, y: fluteAfterTidy.y + fluteAfterTidy.height / 2 }
+  const pushTo = { x: bookBox.x + bookBox.width / 2, y: bookBox.y + bookBox.height / 2 }
+  await page.mouse.move(pushFrom.x, pushFrom.y); await page.mouse.down()
+  for (let i = 1; i <= 18; i++) { await page.mouse.move(pushFrom.x + (pushTo.x - pushFrom.x) * i / 18, pushFrom.y + (pushTo.y - pushFrom.y) * i / 18); await page.waitForTimeout(24) }
+  await page.mouse.up(); await page.waitForTimeout(900)
+  const pair = await page.evaluate(() => ['book','flute'].map(id => { const el = document.querySelector(`[data-pile-item="${id}"]`); return { id, x: +el.dataset.physicsX, y: +el.dataset.physicsY, angle: +el.dataset.physicsAngle } }))
+  const unit = Math.min(.72, pileStageBox.width / 720 * .72)
+  assert.equal(overlapsRotatedRects({ ...pair[0], w: 100 * unit, h: 72 * unit }, { ...pair[1], w: 212 * unit, h: 12 * unit }), false, 'pushed flute and book settle without persistent body overlap')
+  await page.screenshot({ path: join(out, 'pile-pushed-into-book-dark.png') })
+  results.push({ case: 'flute pushed into book settles without oriented-body overlap', passed: true, pair })
+
+  const rightStart = await flute.boundingBox(); assert.ok(rightStart)
+  const edgeY = pileStageBox.y + pileStageBox.height * .45
+  const rightFromX = rightStart.x + rightStart.width / 2
+  await page.mouse.move(rightFromX, rightStart.y + rightStart.height / 2); await page.mouse.down()
+  for (let i = 1; i <= 20; i++) { await page.mouse.move(rightFromX + (pileStageBox.x + pileStageBox.width + 160 - rightFromX) * i / 20, edgeY); await page.waitForTimeout(24) }
+  await page.mouse.up(); await page.waitForTimeout(350)
+  const fluteState = await flute.evaluate(el => ({ x: +el.dataset.physicsX, y: +el.dataset.physicsY }))
+  const bounds = await page.locator('.pile-stage').evaluate(el => ({ width: el.clientWidth, height: el.clientHeight }))
+  assert.ok(fluteState.x <= bounds.width, 'right wall retains body inside stage')
+  await page.screenshot({ path: join(out, 'pile-right-boundary-dark.png') })
+  results.push({ case: 'right boundary prevents stage escape', passed: true, physics: fluteState })
+  results.push({ case: '13-body fall, physics drag/release, tidy, bounded stage', passed: true, startY: before, thrownY, settled })
+
+  await page.locator('.theme-control').click()
+  await page.waitForTimeout(500)
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'light')
+  await page.screenshot({ path: join(out, 'theme-light.png') })
+  await page.locator('.theme-control').click()
+  await page.waitForTimeout(500)
+  assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark')
+  await page.screenshot({ path: join(out, 'theme-dark.png') })
+  assert.deepEqual(errors, [], `browser errors: ${errors.join('; ')}`)
+  await context.close()
+  results.push({ case: 'theme transition and favicon', passed: true })
+  await writeFile(join(out, 'phase7-1c-results.json'), JSON.stringify({ status: 'passed', results, errors }, null, 2))
+  console.log(JSON.stringify({ status: 'passed', cases: results.length, capture: out, video: await page.video().path() }, null, 2))
+} finally { await browser.close() }

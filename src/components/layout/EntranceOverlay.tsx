@@ -9,21 +9,31 @@ export default function EntranceOverlay({ onComplete }: { onComplete: () => void
   useEffect(() => {
     const portrait = portraitRef.current
     const target = document.querySelector<HTMLElement>('[data-profile-avatar]')
-    if (!portrait || !target || !motionAllowed()) { onComplete(); return }
+    if (!portrait || !target || !motionAllowed()) {
+      document.documentElement.dataset.entrance = 'done'
+      gsap.set('.app-content', { clearProps: 'filter,opacity' })
+      onComplete()
+      return
+    }
     const size = Math.min(200, window.visualViewport?.height ?? innerHeight)
     gsap.set(portrait, { width: size, height: size, x: 0, y: 0, opacity: 1, scale: 1, borderRadius: size * .18 })
     const timeline = gsap.timeline()
-    timeline.to(portrait, { duration: .82 })
+    const lids = portrait.querySelectorAll('.me-eyelid')
+    const pupils = portrait.querySelectorAll('.me-pupil')
+    gsap.set(lids, { opacity: 0 })
+    timeline.to(portrait, { duration: 1.35 })
+    timeline.to(lids, { opacity: 1, duration: .08 }).to(pupils, { scaleY: .08, duration: .08 }, '<')
+      .to(lids, { opacity: 0, duration: .1 }).to(pupils, { scaleY: 1, duration: .1 }, '<')
     timeline.call(() => {
       document.documentElement.dataset.entrance = 'active'
       const box = target.getBoundingClientRect()
-      gsap.to('.app-content', { opacity: 1, filter: 'blur(0px)', duration: .68, ease: 'power2.out' })
+      gsap.to('.app-content', { opacity: 1, filter: 'blur(0px)', duration: .42, ease: 'power2.out' })
       const x = box.left + box.width / 2 - innerWidth / 2, y = box.top + box.height / 2 - innerHeight / 2, width = box.width, height = box.height
-      gsap.to(portrait, { x, y, width, height, borderRadius: getComputedStyle(target).borderRadius, duration: .78, ease: 'power3.inOut', onComplete: () => {
+      gsap.to(portrait, { x, y, width, height, borderRadius: getComputedStyle(target).borderRadius, duration: .95, ease: 'power3.inOut', onComplete: () => {
         target.style.opacity = '1'
-        gsap.to(portrait, { opacity: 0, duration: .14, onComplete: () => {
+        gsap.to(portrait, { opacity: 0, duration: .38, onComplete: () => {
           document.documentElement.dataset.entrance = 'done'
-          try { localStorage.setItem('santhosha-entry-complete', 'yes') } catch { /* The page remains available if storage is blocked. */ }
+          gsap.set('.app-content', { clearProps: 'filter,opacity' })
           onComplete()
         } })
       } })

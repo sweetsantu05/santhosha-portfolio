@@ -3,6 +3,14 @@
 @font-face { font-family: Instrument Serif; src: url('/fonts/InstrumentSerif-Regular.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
 @font-face { font-family: Instrument Serif; src: url('/fonts/InstrumentSerif-Italic.woff2') format('woff2'); font-style: italic; font-weight: 400; font-display: swap; }
 @font-face { font-family: Architects Daughter; src: url('/fonts/ArchitectsDaughter-Regular.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@property --paper { syntax: '<color>'; inherits: true; initial-value: #fdfdfc; }
+@property --paper-deep { syntax: '<color>'; inherits: true; initial-value: #f4f3ef; }
+@property --ink { syntax: '<color>'; inherits: true; initial-value: #0a0a0a; }
+@property --body { syntax: '<color>'; inherits: true; initial-value: #404040; }
+@property --muted { syntax: '<color>'; inherits: true; initial-value: #737373; }
+@property --accent { syntax: '<color>'; inherits: true; initial-value: #737373; }
+@property --line { syntax: '<color>'; inherits: true; initial-value: #e6e6e4; }
+@property --grid-line { syntax: '<color>'; inherits: true; initial-value: #d9d9d6; }
 :root {
   color-scheme: light;
   --paper: #fdfdfc;
@@ -23,6 +31,7 @@
   --radius: 9px;
   --duration: 220ms;
   --ease: cubic-bezier(.2,.7,.2,1);
+  transition: --paper .42s var(--ease), --paper-deep .42s var(--ease), --ink .42s var(--ease), --body .42s var(--ease), --muted .42s var(--ease), --accent .42s var(--ease), --line .42s var(--ease), --grid-line .42s var(--ease);
 }
 :root[data-theme='dark'] {
   color-scheme: dark;

@@ -59,6 +59,7 @@
 .pile-character .avatar-face-overlay svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .pile-character .me-pupil { fill: var(--pile-ink); transform-box: fill-box; transform-origin: 50% 50%; translate: var(--look-x, 0) var(--look-y, 0); transition: translate 100ms ease-out; }
 .pile-character .me-mouth { fill: none; stroke: var(--pile-ink); stroke-width: 14px; stroke-linecap: round; }
+.pile-character .me-eyelid { fill: none; stroke: var(--pile-ink); stroke-width: 14px; stroke-linecap: round; opacity: 0; }
 .pile-character .me-mouth-o { fill: var(--pile-ink); stroke: none; opacity: 0; }
 .pile-character .me-mouth-smile { stroke-width: 12px; opacity: 0; }
 .pile-character .me-blush { opacity: 0; transition: opacity 180ms ease; }
@@ -67,7 +68,8 @@
 .pile-character[data-expression='happy'] .me-blush { opacity: .65; }
 .pile-character.is-curious .pile-character-art { --character-lean: -1.4deg; }
 .pile-character.is-surprised .pile-character-art { --character-lean: 1deg; }
-.pile-character.is-sleepy .me-pupil { scale: 1 .35; }
+.pile-character.is-sleepy .me-eyelid { opacity: 1; }
+.pile-character.is-sleepy .me-pupil { opacity: 0; }
 .pile-speech { position: absolute; right: clamp(160px, 34%, 330px); bottom: 245px; z-index: 10; max-width: min(390px, 62%); padding: 6px 15px 7px; border: 1px solid var(--ink); border-radius: 24px 22px 20px 7px; background: var(--paper); color: var(--ink); font: 400 17px/1.25 var(--handwriting); transform: rotate(-1.2deg); animation: avatar-note-in 180ms ease-out both; }
 .pile-object { position: absolute; z-index: var(--toy-z, 2); left: 0; top: 0; display: block; margin: 0; padding: 0; border: 0; border-radius: 2px; background: transparent; box-shadow: none; color: var(--pile-ink); cursor: grab; touch-action: none; user-select: none; transition: filter 120ms ease; will-change: transform; }
 .pile-object:hover,.pile-object.is-dragging { z-index: 28; filter: drop-shadow(0 3px 4px #0003); }

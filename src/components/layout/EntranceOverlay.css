@@ -12,6 +12,7 @@
 .entrance-face-overlay .me-mouth { fill: none; stroke: var(--ink); stroke-width: 14px; stroke-linecap: round; }
 .entrance-face-overlay .me-mouth-o { fill: var(--ink); stroke: none; opacity: 0; }
 .entrance-face-overlay .me-mouth-smile { stroke-width: 12px; opacity: 0; }
+.entrance-face-overlay .me-eyelid { fill: none; stroke: var(--ink); stroke-width: 14px; stroke-linecap: round; opacity: 0; }
 :root[data-theme='dark'] .entrance-face-overlay .me-pupil { fill: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth { stroke: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth-o { fill: #ededed; }

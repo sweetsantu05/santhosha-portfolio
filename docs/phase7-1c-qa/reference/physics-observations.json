@@ -1,0 +1,355 @@
+{
+  "observations": [
+    {
+      "action": "slow push first into second",
+      "before": {
+        "first": {
+          "x": 626.1837768554688,
+          "y": 836.0164184570312,
+          "width": 72.23248291015625,
+          "height": 52.15155029296875
+        },
+        "second": {
+          "x": 470.2723083496094,
+          "y": 837.7338256835938,
+          "width": 80.68038940429688,
+          "height": 50.47930908203125
+        }
+      },
+      "after": [
+        {
+          "id": "book",
+          "rect": {
+            "x": 494.14306640625,
+            "y": 836.0989990234375,
+            "width": 72.11383056640625,
+            "height": 51.9864501953125,
+            "top": 836.0989990234375,
+            "right": 566.2568969726562,
+            "bottom": 888.08544921875,
+            "left": 494.14306640625
+          },
+          "style": "width: 72px; height: 51.84px; transform-origin: 36px 25.92px; transform: translate3d(134.2px, 278.1px, 0px) rotate(-0.0022rad);"
+        },
+        {
+          "id": "cassette",
+          "rect": {
+            "x": 413.6020812988281,
+            "y": 837.821044921875,
+            "width": 80.82089233398438,
+            "height": 50.7047119140625,
+            "top": 837.821044921875,
+            "right": 494.4229736328125,
+            "bottom": 888.5257568359375,
+            "left": 413.6020812988281
+          },
+          "style": "width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(53.7px, 279.9px, 0px) rotate(0.0039rad);"
+        }
+      ]
+    },
+    {
+      "action": "fast throw toward character",
+      "after": {
+        "x": 819.2181396484375,
+        "y": 720.3468017578125,
+        "width": 78.48675537109375,
+        "height": 52.45245361328125
+      },
+      "dialogue": [
+        "",
+        "that phone is h"
+      ]
+    },
+    {
+      "action": "tidy",
+      "state": [
+        {
+          "id": "book",
+          "style": "width: 72px; height: 51.84px; transform-origin: 36px 25.92px; transform: translate3d(133.6px, 278.2px, 0px) rotate(0.0024rad);"
+        },
+        {
+          "id": "cassette",
+          "style": "width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(99px, 222.4px, 0px) rotate(0.1592rad);"
+        },
+        {
+          "id": "camera",
+          "style": "width: 77.76px; height: 57.6px; transform-origin: 38.88px 28.8px; transform: translate3d(55.8px, 272.5px, 0px) rotate(0.0023rad);"
+        },
+        {
+          "id": "nokia",
+          "style": "width: 33.12px; height: 72px; transform-origin: 16.56px 36px; transform: translate3d(325.2px, 257.7px, 0px) rotate(-0.0465rad);"
+        },
+        {
+          "id": "watch",
+          "style": "width: 48.96px; height: 56.16px; transform-origin: 24.48px 33.12px; transform: translate3d(237.7px, 239.6px, 0px) rotate(1.4801rad);"
+        },
+        {
+          "id": "duck",
+          "style": "width: 51.84px; height: 44.64px; transform-origin: 25.92px 22.32px; transform: translate3d(361.5px, 284px, 0px) rotate(-0.1781rad);"
+        },
+        {
+          "id": "chai",
+          "style": "width: 33.12px; height: 43.2px; transform-origin: 16.56px 21.6px; transform: translate3d(452px, 91.2px, 0px) rotate(-0.1716rad);"
+        },
+        {
+          "id": "hourglass",
+          "style": "width: 40.32px; height: 63.36px; transform-origin: 20.16px 31.68px; transform: translate3d(285.1px, 265.9px, 0px) rotate(-0.0527rad);"
+        },
+        {
+          "id": "feather",
+          "style": "width: 44.64px; height: 108px; transform-origin: 22.32px 54px; transform: translate3d(14.5px, 222.2px, 0px) rotate(0.0853rad);"
+        },
+        {
+          "id": "flute",
+          "style": "width: 152.64px; height: 11.52px; transform-origin: 76.32px 5.76px; transform: translate3d(261.2px, 199.3px, 0px) rotate(0.1442rad);"
+        },
+        {
+          "id": "nautilus",
+          "style": "width: 45.36px; height: 35.28px; transform-origin: 22.68px 17.64px; transform: translate3d(375.6px, 123.9px, 0px) rotate(-0.2016rad);"
+        },
+        {
+          "id": "magnifier",
+          "style": "width: 83.52px; height: 38.88px; transform-origin: 41.76px 19.44px; transform: translate3d(189.1px, 272.1px, 0px) rotate(1.0334rad);"
+        },
+        {
+          "id": "tripod",
+          "style": "width: 50.4px; height: 108px; transform-origin: 25.2px 60.338px; transform: translate3d(13.8px, -145.1px, 0px) rotate(-1.573rad);"
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "title": "krishna gupta",
+      "pile": {
+        "x": 360,
+        "y": 558.078125,
+        "width": 720,
+        "height": 330,
+        "top": 558.078125,
+        "right": 1080,
+        "bottom": 888.078125,
+        "left": 360
+      },
+      "item": [
+        {
+          "id": "book",
+          "text": "",
+          "rect": {
+            "x": 626.1837768554688,
+            "y": 836.0164184570312,
+            "width": 72.23248291015625,
+            "height": 52.15155029296875,
+            "top": 836.0164184570312,
+            "right": 698.416259765625,
+            "bottom": 888.16796875,
+            "left": 626.1837768554688
+          },
+          "style": "width: 72px; height: 51.84px; transform-origin: 36px 25.92px; transform: translate3d(266.3px, 278.1px, 0px) rotate(0.0045rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"book\" style=\"width: 72px; height: 51.84px; transform-origin: 36px 25.92px; transform: translate3d(266.3px, 278.1px, 0px) rotate(0.0045rad);\"><svg viewBox=\"0 0 100 72\" width=\"100\" height=\"72\" fill=\"none\" stroke=\"var(--p"
+        },
+        {
+          "id": "cassette",
+          "text": "mix, side a",
+          "rect": {
+            "x": 470.2723083496094,
+            "y": 837.7338256835938,
+            "width": 80.68038940429688,
+            "height": 50.47930908203125,
+            "top": 837.7338256835938,
+            "right": 550.9526977539062,
+            "bottom": 888.213134765625,
+            "left": 470.2723083496094
+          },
+          "style": "width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(110.3px, 279.7px, 0px) rotate(0.0011rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"cassette\" style=\"width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(110.3px, 279.7px, 0px) rotate(0.0011rad);\"><svg viewBox=\"0 0 112 70\" width=\"112\" height=\"70\" fill=\"none\" stroke="
+        },
+        {
+          "id": "camera",
+          "text": "",
+          "rect": {
+            "x": 568.298828125,
+            "y": 810.2120361328125,
+            "width": 58.36865234375,
+            "height": 78.322265625,
+            "top": 810.2120361328125,
+            "right": 626.66748046875,
+            "bottom": 888.5343017578125,
+            "left": 568.298828125
+          },
+          "style": "width: 77.76px; height: 57.6px; transform-origin: 38.88px 28.8px; transform: translate3d(198.6px, 262.5px, 0px) rotate(1.5808rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"camera\" style=\"width: 77.76px; height: 57.6px; transform-origin: 38.88px 28.8px; transform: translate3d(198.6px, 262.5px, 0px) rotate(1.5808rad);\"><svg viewBox=\"0 0 108 80\" width=\"108\" height=\"80\" fill=\"none\" stroke=\"v"
+        },
+        {
+          "id": "nokia",
+          "text": "",
+          "rect": {
+            "x": 807.0830078125,
+            "y": 822.6676025390625,
+            "width": 77.747802734375,
+            "height": 69.012451171875,
+            "top": 822.6676025390625,
+            "right": 884.830810546875,
+            "bottom": 891.6800537109375,
+            "left": 807.0830078125
+          },
+          "style": "width: 33.12px; height: 72px; transform-origin: 16.56px 36px; transform: translate3d(469.4px, 263.1px, 0px) rotate(0.9449rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"nokia\" style=\"width: 33.12px; height: 72px; transform-origin: 16.56px 36px; transform: translate3d(469.4px, 263.1px, 0px) rotate(0.9449rad);\"><svg viewBox=\"0 0 46 100\" width=\"46\" height=\"100\" fill=\"none\" stroke=\"var(--"
+        },
+        {
+          "id": "watch",
+          "text": "XII",
+          "rect": {
+            "x": 415.3046875,
+            "y": 825.7145385742188,
+            "width": 73.69305419921875,
+            "height": 74.49395751953125,
+            "top": 825.7145385742188,
+            "right": 488.99774169921875,
+            "bottom": 900.20849609375,
+            "left": 415.3046875
+          },
+          "style": "width: 48.96px; height: 56.16px; transform-origin: 24.48px 33.12px; transform: translate3d(64.4px, 275.6px, 0px) rotate(0.7067rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"watch\" style=\"width: 48.96px; height: 56.16px; transform-origin: 24.48px 33.12px; transform: translate3d(64.4px, 275.6px, 0px) rotate(0.7067rad);\"><svg viewBox=\"0 0 68 78\" width=\"68\" height=\"78\" fill=\"none\" stroke=\"var"
+        },
+        {
+          "id": "duck",
+          "text": "",
+          "rect": {
+            "x": 741.0620727539062,
+            "y": 826.6708984375,
+            "width": 68.31756591796875,
+            "height": 68.035400390625,
+            "top": 826.6708984375,
+            "right": 809.379638671875,
+            "bottom": 894.706298828125,
+            "left": 741.0620727539062
+          },
+          "style": "width: 51.84px; height: 44.64px; transform-origin: 25.92px 22.32px; transform: translate3d(389.3px, 280.3px, 0px) rotate(0.7577rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"duck\" style=\"width: 51.84px; height: 44.64px; transform-origin: 25.92px 22.32px; transform: translate3d(389.3px, 280.3px, 0px) rotate(0.7577rad);\"><svg viewBox=\"0 0 72 62\" width=\"72\" height=\"62\" fill=\"none\" stroke=\"var"
+        },
+        {
+          "id": "chai",
+          "text": "",
+          "rect": {
+            "x": 698.08642578125,
+            "y": 844.7625732421875,
+            "width": 33.93670654296875,
+            "height": 43.81842041015625,
+            "top": 844.7625732421875,
+            "right": 732.0231323242188,
+            "bottom": 888.5809936523438,
+            "left": 698.08642578125
+          },
+          "style": "width: 33.12px; height: 43.2px; transform-origin: 16.56px 21.6px; transform: translate3d(338.5px, 287px, 0px) rotate(0.0193rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"chai\" style=\"width: 33.12px; height: 43.2px; transform-origin: 16.56px 21.6px; transform: translate3d(338.5px, 287px, 0px) rotate(0.0193rad);\"><svg viewBox=\"0 0 46 60\" width=\"46\" height=\"60\" fill=\"none\" stroke=\"var(--p"
+        },
+        {
+          "id": "hourglass",
+          "text": "",
+          "rect": {
+            "x": 359.4995422363281,
+            "y": 789.2430419921875,
+            "width": 48.513397216796875,
+            "height": 68.2305908203125,
+            "top": 789.2430419921875,
+            "right": 408.012939453125,
+            "bottom": 857.4736328125,
+            "left": 359.4995422363281
+          },
+          "style": "width: 40.32px; height: 63.36px; transform-origin: 20.16px 31.68px; transform: translate3d(3.6px, 233.6px, 0px) rotate(-0.1357rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"hourglass\" style=\"width: 40.32px; height: 63.36px; transform-origin: 20.16px 31.68px; transform: translate3d(3.6px, 233.6px, 0px) rotate(-0.1357rad);\"><svg viewBox=\"0 0 56 88\" width=\"56\" height=\"88\" fill=\"none\" stroke="
+        },
+        {
+          "id": "feather",
+          "text": "",
+          "rect": {
+            "x": 408.7193908691406,
+            "y": 772.279052734375,
+            "width": 116.79598999023438,
+            "height": 79.7840576171875,
+            "top": 772.279052734375,
+            "right": 525.515380859375,
+            "bottom": 852.0631103515625,
+            "left": 408.7193908691406
+          },
+          "style": "width: 44.64px; height: 108px; transform-origin: 22.32px 54px; transform: translate3d(84.8px, 200.1px, 0px) rotate(1.2111rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"feather\" style=\"width: 44.64px; height: 108px; transform-origin: 22.32px 54px; transform: translate3d(84.8px, 200.1px, 0px) rotate(1.2111rad);\"><svg viewBox=\"0 0 62 150\" width=\"62\" height=\"150\" fill=\"none\" stroke=\"var("
+        },
+        {
+          "id": "flute",
+          "text": "",
+          "rect": {
+            "x": 358.09075927734375,
+            "y": 813.447265625,
+            "width": 146.44290161132812,
+            "height": 65.983154296875,
+            "top": 813.447265625,
+            "right": 504.5336608886719,
+            "bottom": 879.430419921875,
+            "left": 358.09075927734375
+          },
+          "style": "width: 152.64px; height: 11.52px; transform-origin: 76.32px 5.76px; transform: translate3d(-5px, 282.6px, 0px) rotate(-0.3704rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"flute\" style=\"width: 152.64px; height: 11.52px; transform-origin: 76.32px 5.76px; transform: translate3d(-5px, 282.6px, 0px) rotate(-0.3704rad);\"><svg viewBox=\"0 0 212 16\" width=\"212\" height=\"16\" fill=\"none\" stroke=\"va"
+        },
+        {
+          "id": "nautilus",
+          "text": "",
+          "rect": {
+            "x": 710.134521484375,
+            "y": 796.2207641601562,
+            "width": 51.104248046875,
+            "height": 56.000244140625,
+            "top": 796.2207641601562,
+            "right": 761.23876953125,
+            "bottom": 852.2210083007812,
+            "left": 710.134521484375
+          },
+          "style": "width: 45.36px; height: 35.28px; transform-origin: 22.68px 17.64px; transform: translate3d(353px, 248.5px, 0px) rotate(2.0061rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"nautilus\" style=\"width: 45.36px; height: 35.28px; transform-origin: 22.68px 17.64px; transform: translate3d(353px, 248.5px, 0px) rotate(2.0061rad);\"><svg viewBox=\"0 0 63 49\" width=\"63\" height=\"49\" fill=\"none\" stroke=\"v"
+        },
+        {
+          "id": "magnifier",
+          "text": "",
+          "rect": {
+            "x": 747.9100341796875,
+            "y": 783.84375,
+            "width": 89.6995849609375,
+            "height": 82.14208984375,
+            "top": 783.84375,
+            "right": 837.609619140625,
+            "bottom": 865.98583984375,
+            "left": 747.9100341796875
+          },
+          "style": "width: 83.52px; height: 38.88px; transform-origin: 41.76px 19.44px; transform: translate3d(391px, 247.4px, 0px) rotate(0.6654rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"magnifier\" title=\"click to inspect · drag to throw\" style=\"width: 83.52px; height: 38.88px; transform-origin: 41.76px 19.44px; transform: translate3d(391px, 247.4px, 0px) rotate(0.6654rad);\"><svg viewBox=\"0 0 116 54\" w"
+        },
+        {
+          "id": "tripod",
+          "text": "",
+          "rect": {
+            "x": 677.5377197265625,
+            "y": 840.5945434570312,
+            "width": 113.344482421875,
+            "height": 63.20025634765625,
+            "top": 840.5945434570312,
+            "right": 790.8822021484375,
+            "bottom": 903.7947998046875,
+            "left": 677.5377197265625
+          },
+          "style": "width: 50.4px; height: 108px; transform-origin: 25.2px 60.338px; transform: translate3d(355.3px, 253px, 0px) rotate(-1.6932rad);",
+          "html": "<div class=\"pile-item in\" data-pile-item=\"tripod\" style=\"width: 50.4px; height: 108px; transform-origin: 25.2px 60.338px; transform: translate3d(355.3px, 253px, 0px) rotate(-1.6932rad);\"><svg viewBox=\"0 0 70 150\" width=\"70\" height=\"150\" fill=\"none\" stroke=\"var"
+        }
+      ],
+      "labels": [],
+      "buttons": [
+        {
+          "label": null,
+          "title": "",
+          "text": "tidy up"
+        }
+      ]
+    }
+  ],
+  "video": "C:\\Dev\\santhosha-portfolio\\docs\\phase7-1c-qa\\reference\\page@ef6ed6d45a544c58d1abe159da416e2a.webm"
+}

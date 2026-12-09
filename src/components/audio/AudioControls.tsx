@@ -5,8 +5,14 @@ export function ThemeControl() {
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light')
   function toggleTheme() {
     const next = theme === 'dark' ? 'light' : 'dark'
-    document.documentElement.dataset.theme = next
-    document.documentElement.style.colorScheme = next
+    const root = document.documentElement
+    const commit = () => { root.dataset.theme = next; root.style.colorScheme = next }
+    const rect = document.querySelector('.theme-control')?.getBoundingClientRect()
+    if (rect) { root.style.setProperty('--theme-x', `${rect.left + rect.width / 2}px`); root.style.setProperty('--theme-y', `${rect.top + rect.height / 2}px`) }
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (!reduced && 'startViewTransition' in document) {
+      (document as Document & { startViewTransition: (callback: () => void) => { finished: Promise<void> } }).startViewTransition(commit)
+    } else commit()
     try { localStorage.setItem('santhosha-theme', next) } catch { /* Theme still works for this visit. */ }
     setTheme(next)
   }

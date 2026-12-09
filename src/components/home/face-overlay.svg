@@ -13,6 +13,8 @@
                     </g>
                     <g clip-path="url(#me1-l)"><ellipse class="me-pupil" cx="485.40" cy="524.07" rx="18" ry="17.74"></ellipse></g>
                     <g clip-path="url(#me1-r)"><ellipse class="me-pupil" cx="656.60" cy="514.64" rx="20.5" ry="20.21"></ellipse></g>
+                    <path class="me-eyelid" d="M420 554 Q485 581 548 553"></path>
+                    <path class="me-eyelid" d="M586 550 Q655 579 722 549"></path>
                     <path class="me-mouth me-mouth-rest" d="M543 695.5 Q560 700 576 709.5"></path>
                     <ellipse class="me-mouth me-mouth-o" cx="559" cy="704" rx="10" ry="13"></ellipse>
                     <path class="me-mouth me-mouth-smile" d="M540 699 Q559 715 580 702"></path>

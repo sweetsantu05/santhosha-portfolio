@@ -29,7 +29,7 @@ try {
     assert.ok(Math.abs(start.y + start.height / 2 - height / 2) <= 1, `${name} entrance portrait vertical center`)
     assert.equal(await page.locator('nav').first().evaluate(element => getComputedStyle(element).visibility), 'hidden')
     await page.screenshot({ path: join(root, 'entrance', `${name}-${theme}-centered.png`) })
-    await page.waitForFunction(() => localStorage.getItem('santhosha-entry-complete') === 'yes', null, { timeout: 5000 })
+    await page.waitForFunction(() => document.documentElement.dataset.entrance === 'done', null, { timeout: 7000 })
     const avatar = page.locator('[data-profile-avatar]')
     const avatarBox = await avatar.boundingBox()
     assert.ok(avatarBox)
@@ -38,7 +38,8 @@ try {
     assert.ok(settled.width <= width)
     await page.screenshot({ path: join(root, 'entrance', `${name}-${theme}-profile.png`) })
     await page.reload({ waitUntil: 'domcontentloaded' })
-    assert.equal(await page.locator('.entrance-overlay').count(), 0, 'warm visit skips intro')
+    await page.locator('.entrance-overlay').waitFor({ state: 'visible' })
+    await page.waitForFunction(() => document.documentElement.dataset.entrance === 'done', null, { timeout: 7000 })
     await context.close()
     results.push({ kind: 'first-entry', viewport: `${width}x${height}`, theme, start, avatarBox })
   }
@@ -77,7 +78,10 @@ try {
   const resetBeforeThrow = await toy.boundingBox()
   await page.mouse.move(before.x + before.width / 2, before.y + before.height / 2)
   await page.mouse.down()
-  await page.mouse.move(before.x + before.width / 2 + 90, before.y + before.height / 2 - 55, { steps: 8 })
+  for (let step = 1; step <= 12; step++) {
+    await page.mouse.move(before.x + before.width / 2 + 90 * step / 12, before.y + before.height / 2 - 55 * step / 12)
+    await page.waitForTimeout(20)
+  }
   await page.mouse.up()
   await page.waitForTimeout(220)
   const thrown = await toy.boundingBox()
@@ -105,6 +109,6 @@ try {
   await page.screenshot({ path: join(root, 'toys', 'mobile-postcard-validation.png'), fullPage: true })
   await context.close()
   assert.deepEqual(errors, [], `browser errors: ${errors.join('; ')}`)
-  await writeFile(join(root, 'phase7-1b-results.json'), JSON.stringify({ result: 'passed', entrance: results, reducedMotion: 'passed', deepLink: 'passed', toyDrag: 'passed', pointerCancel: 'passed', tidy: 'passed', resize: 'passed', postcardValidation: 'passed', unavailableBackendDraftPreserved: 'passed', browserErrors: errors }, null, 2))
-  console.log(JSON.stringify({ result: 'passed', entrance: results.length, reducedMotion: true, deepLink: true, toyDrag: true, pointerCancel: true, tidy: true, resize: true, postcardValidation: true, unavailableBackendDraftPreserved: true, captures: root }, null, 2))
+  await writeFile(join(root, 'phase7-1b-results.json'), JSON.stringify({ result: 'passed', entrance: results, entranceReplaysOnReload: true, reducedMotion: 'passed', deepLink: 'passed', toyDrag: 'passed', pointerCancel: 'passed', tidy: 'passed', resize: 'passed', postcardValidation: 'passed', unavailableBackendDraftPreserved: 'passed', browserErrors: errors }, null, 2))
+  console.log(JSON.stringify({ result: 'passed', entrance: results.length, entranceReplaysOnReload: true, reducedMotion: true, deepLink: true, toyDrag: true, pointerCancel: true, tidy: true, resize: true, postcardValidation: true, unavailableBackendDraftPreserved: true, captures: root }, null, 2))
 } finally { await browser.close() }

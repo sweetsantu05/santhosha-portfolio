@@ -6,7 +6,6 @@ import { useSound } from '../audio/SoundProvider'
 import './ProfileAvatar.css'
 
 type Expression = 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy'
-let entrancePlayed = false
 
 export default function ProfileAvatar() {
   const rootRef = useRef<HTMLButtonElement>(null)
@@ -44,18 +43,12 @@ export default function ProfileAvatar() {
     if (message !== undefined) speak(message)
     if (!changed || !motionAllowed()) return
 
-    const poses: Record<Expression, { rotation: number; y: number }> = {
-      neutral: { rotation: 0, y: 0 },
-      happy: { rotation: 0, y: 0 },
-      curious: { rotation: -1.6, y: -1 },
-      surprised: { rotation: 1.2, y: -1 },
-      sleepy: { rotation: 2, y: 2 },
-    }
-    gsap.to(art, { ...poses[next], transformOrigin: '50% 72%', duration: .38, ease: 'power2.out', overwrite: true })
     const brows = root.querySelectorAll('.avatar-brow')
     gsap.to(brows, { y: next === 'surprised' ? -1.3 : next === 'sleepy' ? 1.2 : next === 'curious' ? -.6 : 0, duration: .24, ease: 'power2.out', overwrite: true })
     const pupils = root.querySelectorAll('.me-pupil')
     gsap.to(pupils, { scaleY: next === 'sleepy' ? .67 : 1, transformOrigin: '50% 50%', duration: .26, overwrite: true })
+    const lids = root.querySelectorAll('.me-eyelid')
+    gsap.to(lids, { opacity: next === 'sleepy' ? 1 : 0, duration: .18, overwrite: true })
   }, [speak])
 
   useEffect(() => {
@@ -64,7 +57,21 @@ export default function ProfileAvatar() {
       transition(detail.expression ?? 'happy', detail.message ?? null)
     }
     window.addEventListener('portfolio:avatar-speech', onAvatarSpeech)
-    return () => window.removeEventListener('portfolio:avatar-speech', onAvatarSpeech)
+    const onSleep = () => transition('sleepy')
+    const onWake = (event: Event) => {
+      const detail = (event as CustomEvent<{ message?: string }>).detail
+      const root = rootRef.current
+      const pupils = root?.querySelectorAll('.me-pupil')
+      const lids = root?.querySelectorAll('.me-eyelid')
+      if (pupils?.length && lids?.length) {
+        gsap.set(lids, { opacity: 1 }); gsap.set(pupils, { scaleY: .02 })
+        gsap.timeline({ onComplete: () => transition('curious', detail?.message ?? "you're back. i didn't go anywhere.") })
+          .to({}, { duration: .24 }).to(lids, { opacity: 0, duration: .16 }).to(pupils, { scaleY: 1, duration: .22 }, '<')
+      } else transition('curious', detail?.message ?? "you're back. i didn't go anywhere.")
+    }
+    window.addEventListener('portfolio:avatar-sleep', onSleep)
+    window.addEventListener('portfolio:avatar-wake', onWake)
+    return () => { window.removeEventListener('portfolio:avatar-speech', onAvatarSpeech); window.removeEventListener('portfolio:avatar-sleep', onSleep); window.removeEventListener('portfolio:avatar-wake', onWake) }
   }, [transition])
 
   useGSAP(() => {
@@ -73,14 +80,8 @@ export default function ProfileAvatar() {
     const pupils = root?.querySelectorAll<SVGGraphicsElement>('.me-pupil')
     if (!root || !art || !pupils?.length || !motionAllowed()) return
 
-    if (!entrancePlayed) {
-      gsap.fromTo(root, { opacity: .35, scale: .96, y: 5 }, { opacity: 1, scale: 1, y: 0, duration: .48, ease: 'power2.out', onComplete: () => { entrancePlayed = true } })
-    }
-
     const pupilX = [...pupils].map(pupil => gsap.quickTo(pupil, 'x', { duration: .2, ease: 'power3.out' }))
     const pupilY = [...pupils].map(pupil => gsap.quickTo(pupil, 'y', { duration: .2, ease: 'power3.out' }))
-    const headTurn = gsap.quickTo(art, 'rotation', { duration: .38, ease: 'power2.out' })
-    const headLift = gsap.quickTo(art, 'y', { duration: .38, ease: 'power2.out' })
     const blink = gsap.timeline({ repeat: -1, repeatDelay: 5.5 + Math.random() * 2.5, onRepeat: () => { root.dataset.blinking = 'true'; gsap.delayedCall(.18, () => { delete root.dataset.blinking }) } })
       .to(pupils, { scaleY: .08, duration: .075, onStart: () => { root.dataset.blinking = 'true' } })
       .to(pupils, { scaleY: 1, duration: .09, onComplete: () => { delete root.dataset.blinking } })
@@ -100,12 +101,8 @@ export default function ProfileAvatar() {
       const distance = Math.hypot(dx, dy) || 1
       const ux = dx / distance
       const uy = dy / distance
-      const horizontal = gsap.utils.clamp(-1, 1, dx / (rect.width * 1.35))
-      const vertical = gsap.utils.clamp(-1, 1, dy / (rect.height * 1.35))
       pupilX.forEach(move => move(ux * 1.05))
       pupilY.forEach(move => move(uy * .72))
-      headTurn(horizontal * 1.65)
-      headLift(vertical * .7)
       if (idle.isActive()) idle.restart(true)
 
       const close = distance < Math.max(rect.width, rect.height) * 1.2
@@ -123,11 +120,11 @@ export default function ProfileAvatar() {
       if (!pointerAttached) return
       pointerAttached = false
       document.removeEventListener('pointermove', pointAtCursor)
-      pupilX.forEach(move => move(0)); pupilY.forEach(move => move(0)); headTurn(0); headLift(0)
+      pupilX.forEach(move => move(0)); pupilY.forEach(move => move(0))
     }
     const suspend = () => {
       detachPointer()
-      blink.pause(0)
+      blink.pause()
       idle.pause()
       delete root.dataset.blinking
     }

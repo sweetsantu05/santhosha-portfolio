@@ -1,4 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="24" fill="#f7f6f2"/>
-  <text x="11" y="34" fill="#252622" font-family="Georgia,serif" font-size="34" letter-spacing="-3">s.</text>
+  <defs><clipPath id="portrait"><rect x="2" y="2" width="44" height="44" rx="14"/></clipPath></defs>
+  <rect width="48" height="48" rx="15" fill="#f7f6f2"/>
+  <image href="/avatar/me.webp" x="-8" y="-4" width="64" height="64" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+  <rect x="2.5" y="2.5" width="43" height="43" rx="13.5" fill="none" stroke="#252622" stroke-opacity=".22"/>
 </svg>

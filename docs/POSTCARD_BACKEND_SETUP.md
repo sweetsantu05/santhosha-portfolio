@@ -16,3 +16,30 @@ Install dependencies, then run `npm run test:postcard-rules` and `npm run test:p
 6. To review submissions, open Firestore's `postcards` collection. Verify a note, then change only `moderationStatus` from `pending` to `approved` in the trusted Firebase Console. For abuse or removal, delete the document in the console. The public client cannot approve, edit, or delete a postcard.
 
 Firestore's published no-cost quota and billing behavior depend on the current Firebase plan and usage; review [Firebase pricing](https://firebase.google.com/docs/firestore/pricing) before enabling production traffic. This repository does not enable billing or create a Firebase project. No project credentials are present here, so live writes and App Check enforcement remain unverified until the owner completes setup.
+
+## Phase 7.1C project-specific status and setup checklist
+
+The local inspection found no `.env.local`, Firebase project ID, or configured production web app. The following values are empty/missing in `.env.example` and read directly by `src/lib/firebaseConfig.ts`:
+
+- `VITE_FIREBASE_API_KEY`
+- `VITE_FIREBASE_AUTH_DOMAIN`
+- `VITE_FIREBASE_PROJECT_ID`
+- `VITE_FIREBASE_APP_ID`
+
+The existing code does not require Firebase Authentication for postcard creation. It uses anonymous Firestore `addDoc`, sets `createdAt` with `serverTimestamp()`, and hard-codes `moderationStatus: 'pending'`. The mailbox queries only `approved` notes, ordered by `createdAt` descending with a 24-item limit. `firestore.rules` validates fields, the five allowed stamp IDs, message (1–240 non-whitespace characters), signature (0–30 characters), server timestamp and pending status; public updates/deletes are denied. An owner moderates through the Firebase console, not the public client.
+
+When ready, do this in your own Firebase account:
+
+1. Create a Firebase project. Do not add billing for this setup; review current plan quotas before enabling production traffic. Create Cloud Firestore in Native mode and select a nearby region that you can keep for the life of the database.
+2. In Project settings → General → Your apps, register a Web app for this portfolio. Copy its `apiKey`, `authDomain`, `projectId`, and `appId` into a local copy of this project's `.env.example` named `.env.local`. Keep `VITE_USE_FIREBASE_EMULATOR=false` for live mode. Do not add a service-account JSON or private key to the frontend.
+3. In App Check, register the same web app with reCAPTCHA v3 and use its site key as `VITE_FIREBASE_APPCHECK_SITE_KEY`. `src/lib/firebase.ts` initializes `ReCaptchaV3Provider` only when this key is present and emulator mode is off. Validate app requests before enabling Firestore enforcement. Never commit debug tokens. App Check enforcement is a Console setting and is not enabled by setting this variable alone.
+4. Review `firestore.rules` and `firestore.indexes.json`, then deploy only those resources to the intended project: `npx firebase deploy --only firestore:rules,firestore:indexes --project YOUR_PROJECT_ID`. Replace the placeholder with the exact project ID. Do not use permissive test rules.
+5. Start a production-mode local build with `npm run dev`. With the four values present and emulator mode false, the postcard page should query the mailbox. Select one of the five allowed stamps, enter a nonblank message of at most 240 characters and optional signature of at most 30, then press “post it.” The UI only confirms after `addDoc` succeeds; failure keeps the draft. Verify the new `postcards` document has a server timestamp and `pending` status in the Firebase Console.
+6. For moderation, open that document in the Console and change only `moderationStatus` to `approved`. Refresh the public postcard page in a separate browser session and confirm it appears. For removal, delete it in the Console. Public rules prohibit client moderation.
+7. A live test postcard is not submitted yet. After the project is configured, tell me the live test is approved; then the submission and separate-session mailbox check can be performed and reported. Do not send this test to the reference website.
+
+For local emulator mode, set `VITE_USE_FIREBASE_EMULATOR=true` and retain the existing host/port defaults (`127.0.0.1:8080`); the emulator uses a demo project and cannot create live records. The passed rules and browser-emulator tests establish only local behavior. No Firebase value, App Check enforcement state, deployed index/rule state, or live mailbox has been verified. Creating a live project or running the live submission remains an owner action; this project has not enabled billing or deployed anything.
+
+## Current no-billing note (checked 2026-12-08)
+
+Firebase currently describes Spark as no-cost without payment information, and lists Cloud Firestore with daily free quota. Firestore's current published free quota is one qualifying database per project, 1 GiB stored data, 50,000 document reads/day, 20,000 writes/day, 20,000 deletes/day, and 10 GiB/month egress. On Spark, exceeding the relevant no-cost quota can shut off that product for the rest of the billing cycle; linking billing upgrades the project to Blaze. App Check is listed as no-cost, with provider-specific limits; the existing integration uses reCAPTCHA v3. Review the current [Firebase pricing plans](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans), [Firestore usage and billing](https://firebase.google.com/docs/firestore/pricing), and [App Check reCAPTCHA v3 setup](https://firebase.google.com/docs/app-check/web/recaptcha-provider) in the console before enabling anything. No service was enabled in this project and no billing account was linked.

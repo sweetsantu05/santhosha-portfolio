@@ -31,3 +31,9 @@ All timing numbers above are local implementation choices. The original may trig
 | Drag toy | Footer portrait pupils follow the pointer within a bounded range; character lean and facial expression follow reactions | Local interactive reconstruction; source gaze limits/timing were not measured. |
 
 The dark and light portrait base, brows, pupils and mouth use the original locally stored layers. The two presentations share the expression vocabulary where the layers support it; this does not assert that reference avatar and footer character have identical behavior.
+
+## Phase 7.1C correction
+
+The original implementation did not consistently map the inventory's `dialogue` property to the speech event's `message`, so a collision could change expression without showing its line. Events now explicitly carry `message`, `expression`, priority, and `kind` (`pickup` or `impact`). A paced browser throw of the phone into the footer character verified the existing phone line and an impact event. The reaction uses separate head, shoulder, and torso collision bodies and a brief directional shake. Pickup is separately identified; the existing inventory copy is reused.
+
+Tab sleep/wake is delivered through the same page-level presence listener. Hidden state closes the SVG overlay eyes; returning holds the closed pupils, opens them, raises the curious expression, and displays the known return sentence. QA verifies the API event sequence, not an OS-level recording of background-tab scheduling. Other reaction rows above are inventory/copy status, not individually re-tested impact behaviors in 7.1C.
