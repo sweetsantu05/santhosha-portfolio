@@ -8,8 +8,7 @@ export default function ExperiencePreview() {
     <div className="home-section-content">
       <div className="experience-list" data-reveal>
         {experience.map((item) => <article className="experience-entry" key={`${item.company}-${item.title}`}>
-          <div className="experience-heading"><h3>{item.company}</h3><span>{item.location}</span></div>
-          <div className="experience-role"><p>{item.title}</p>{item.period && <span>{item.period}</span>}</div>
+          <div className="experience-company-row"><span className="wise-work-mark" aria-label="W monogram">W</span><div className="experience-company-copy"><div className="experience-company-name"><h3>{item.company}</h3><span className="experience-status">completed</span></div><p>{item.title}</p></div><div className="experience-meta"><span>{item.location}</span>{item.period && <span>{item.period}</span>}</div></div>
           <p className="experience-summary">{item.summary}</p>
         </article>)}
       </div>

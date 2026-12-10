@@ -1,0 +1,8557 @@
+{
+  "baseline": {
+    "items": [
+      {
+        "id": "book",
+        "cls": "pile-item in",
+        "box": {
+          "x": 542.279296875,
+          "y": 736.349365234375,
+          "width": 72.04144287109375,
+          "height": 51.88568115234375,
+          "top": 736.349365234375,
+          "right": 614.3207397460938,
+          "bottom": 788.2350463867188,
+          "left": 542.279296875
+        }
+      },
+      {
+        "id": "cassette",
+        "cls": "pile-item in",
+        "box": {
+          "x": 418.0527648925781,
+          "y": 695.3906860351562,
+          "width": 90.33688354492188,
+          "height": 94.19244384765625,
+          "top": 695.3906860351562,
+          "right": 508.3896484375,
+          "bottom": 789.5831298828125,
+          "left": 418.0527648925781
+        }
+      },
+      {
+        "id": "camera",
+        "cls": "pile-item in",
+        "box": {
+          "x": 462.69232177734375,
+          "y": 666.279052734375,
+          "width": 93.97698974609375,
+          "height": 96.60986328125,
+          "top": 666.279052734375,
+          "right": 556.6693115234375,
+          "bottom": 762.888916015625,
+          "left": 462.69232177734375
+        }
+      },
+      {
+        "id": "nokia",
+        "cls": "pile-item in",
+        "box": {
+          "x": 684.730712890625,
+          "y": 719.4633178710938,
+          "width": 76.0516357421875,
+          "height": 72.23760986328125,
+          "top": 719.4633178710938,
+          "right": 760.7823486328125,
+          "bottom": 791.700927734375,
+          "left": 684.730712890625
+        }
+      },
+      {
+        "id": "watch",
+        "cls": "pile-item in",
+        "box": {
+          "x": 602.8960571289062,
+          "y": 720.1007080078125,
+          "width": 74.04693603515625,
+          "height": 72.23822021484375,
+          "top": 720.1007080078125,
+          "right": 676.9429931640625,
+          "bottom": 792.3389282226562,
+          "left": 602.8960571289062
+        }
+      },
+      {
+        "id": "duck",
+        "cls": "pile-item in",
+        "box": {
+          "x": 357.466796875,
+          "y": 732.1318969726562,
+          "width": 52.8936767578125,
+          "height": 58.74676513671875,
+          "top": 732.1318969726562,
+          "right": 410.3604736328125,
+          "bottom": 790.878662109375,
+          "left": 357.466796875
+        }
+      },
+      {
+        "id": "chai",
+        "cls": "pile-item in",
+        "box": {
+          "x": 656.7607421875,
+          "y": 754.9409790039062,
+          "width": 43.61114501953125,
+          "height": 33.66387939453125,
+          "top": 754.9409790039062,
+          "right": 700.3718872070312,
+          "bottom": 788.6048583984375,
+          "left": 656.7607421875
+        }
+      },
+      {
+        "id": "hourglass",
+        "cls": "pile-item in",
+        "box": {
+          "x": 816.8867797851562,
+          "y": 723.804931640625,
+          "width": 42.13897705078125,
+          "height": 64.5054931640625,
+          "top": 723.804931640625,
+          "right": 859.0257568359375,
+          "bottom": 788.3104248046875,
+          "left": 816.8867797851562
+        }
+      },
+      {
+        "id": "feather",
+        "cls": "pile-item in",
+        "box": {
+          "x": 735.3985595703125,
+          "y": 685.656982421875,
+          "width": 110.841796875,
+          "height": 52.02734375,
+          "top": 685.656982421875,
+          "right": 846.2403564453125,
+          "bottom": 737.684326171875,
+          "left": 735.3985595703125
+        }
+      },
+      {
+        "id": "flute",
+        "cls": "pile-item in",
+        "box": {
+          "x": 656.458251953125,
+          "y": 659.7308349609375,
+          "width": 117.1158447265625,
+          "height": 115.0009765625,
+          "top": 659.7308349609375,
+          "right": 773.5740966796875,
+          "bottom": 774.7318115234375,
+          "left": 656.458251953125
+        }
+      },
+      {
+        "id": "nautilus",
+        "cls": "pile-item in",
+        "box": {
+          "x": 364.2140808105469,
+          "y": 688.26904296875,
+          "width": 56.938507080078125,
+          "height": 53.285400390625,
+          "top": 688.26904296875,
+          "right": 421.152587890625,
+          "bottom": 741.554443359375,
+          "left": 364.2140808105469
+        }
+      },
+      {
+        "id": "magnifier",
+        "cls": "pile-item in",
+        "box": {
+          "x": 545.418701171875,
+          "y": 659.7757568359375,
+          "width": 87.6827392578125,
+          "height": 85.278076171875,
+          "top": 659.7757568359375,
+          "right": 633.1014404296875,
+          "bottom": 745.0538330078125,
+          "left": 545.418701171875
+        }
+      },
+      {
+        "id": "tripod",
+        "cls": "pile-item in",
+        "box": {
+          "x": 713.907958984375,
+          "y": 737.2060546875,
+          "width": 109.71563720703125,
+          "height": 54.1810302734375,
+          "top": 737.2060546875,
+          "right": 823.6235961914062,
+          "bottom": 791.3870849609375,
+          "left": 713.907958984375
+        }
+      }
+    ],
+    "sounds": "sound on, turn it off"
+  },
+  "magnifierHover": {
+    "bodyClass": "",
+    "acts": [
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-me me",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "BODY.",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      }
+    ]
+  },
+  "magnifierDouble": {
+    "state": "pile pile-ready",
+    "zoom": [
+      {
+        "cls": "page-magnifier on",
+        "style": "transform: translate3d(480.7px, 612.8px, 0px);"
+      }
+    ],
+    "acts": [
+      {
+        "type": "bufferSource",
+        "time": 4.261333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 4.272
+      },
+      {
+        "type": "oscillator",
+        "time": 4.272
+      },
+      {
+        "type": "oscillator",
+        "time": 4.272
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready holding",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 4.290666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 4.290666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in magnifier-picked",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in magnifier-picked",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pm-copy",
+        "added": [
+          "DIV.page"
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pm-copy",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pm-copy",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "HEADER.nav wide-line",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.page-magnifier",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pm-copy",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "BODY.magnifier-active",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "BODY.magnifier-active",
+        "added": [
+          "DIV.toast"
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.toast-text",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.toast",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 4.32
+      },
+      {
+        "type": "oscillator",
+        "time": 4.32
+      },
+      {
+        "type": "oscillator",
+        "time": 4.32
+      },
+      {
+        "type": "oscillator",
+        "time": 4.32
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.page-magnifier",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "BODY.",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.page-magnifier on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.toast on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pm-copy",
+        "added": []
+      }
+    ]
+  },
+  "magnifierHold": {
+    "classes": [
+      {
+        "cls": "page-magnifier on",
+        "style": "transform: translate3d(480.7px, 612.8px, 0px);"
+      }
+    ],
+    "acts": [
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 5.232
+      },
+      {
+        "type": "oscillator",
+        "time": 5.232
+      },
+      {
+        "type": "oscillator",
+        "time": 5.232
+      },
+      {
+        "type": "oscillator",
+        "time": 5.232
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready holding",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      }
+    ]
+  },
+  "camera": {
+    "polaroids": [
+      {
+        "class": "pile-item pile-polaroid in developed",
+        "html": "<div class=\"pol-frame\"><div class=\"pol-win\"><img alt=\"\" draggable=\"false\" src=\"https://krishnagupta.web.app/human/photo-6.jpeg\"></div><span class=\"pol-cap\"></span></div>",
+        "attrs": [
+          [
+            "class",
+            "pile-item pile-polaroid in developed"
+          ],
+          [
+            "style",
+            "width: 46.08px; height: 59.76px; transform-origin: 23.04px 29.88px; transform: translate3d(179.8px, 45.7px, 0px) rotate(0.0098rad);"
+          ]
+        ]
+      }
+    ],
+    "dialogs": [],
+    "acts": [
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.352
+      },
+      {
+        "type": "oscillator",
+        "time": 7.352
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.352
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.352
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready holding",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held flash",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 7.36
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.36
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": [
+          "DIV.pile-flash on"
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-flash on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-flash on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-flash on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-flash on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.toast",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 7.570666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.570666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 7.570666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 7.570666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 7.570666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.621333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-items",
+        "added": [
+          "DIV.pile-item pile-polaroid in"
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pol-win",
+        "added": [
+          "IMG."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.632
+      },
+      {
+        "type": "bufferSource",
+        "time": 7.632
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 7.741333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 7.741333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 7.741333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      }
+    ]
+  },
+  "photoOpen": {
+    "dialogs": [
+      {
+        "cls": "pol-view on",
+        "html": "<img class=\"pol-view-photo\" alt=\"a polaroid from the pile: \" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABLAAAAYdCAYAAADZPKDWAAAQAElEQVR4Aez9W882T5veB52/xzOeYBs7QyKIIyVmmHjsvQikbIFIFCMLEcnZya6FkEFii91A4lnPvO87i3cMkYgSaXas+QYoO0RsGQFCkQAJCSEkdvMx3ivnUdV1dXV39bqv1X2f/fTRVXWu66jqvq67n+d//3/Y8vFLrv7n/9P/+D/6d/7z/+P/4X/3X/zf/tn/+f/1//i//pf/3//P//P2/////b8DwUHsgdgDsQdiD8QeiD0QeyD2QOyB2AOxB2IPxB74jD0Q6xTr9BZ7QO+U9G5J75j0rknvnPTuyaF3UN60z6UXWP/iX/zFn/+j/+L//s/+87//9//ef/bf/df/9f/V3/m7f/t/8Bt/+2//zb/1r/4r9i//y38zEBzEHog9EHsg9kDsgdgDsQdiD8QeiD3wjfZA/AwUPwfGHog9EHvg7B7QOyW9W9I7Jr1r0jsnvXv6i3/65//IX139i47m2XyB9Q/+wT/4O/+Xf/Z/+vO/92/9m//J3/mNv/1v/Ev/0n/L/tpf+6v2y7/8ywY0A4UwGAgGgoFgIBgIBoKBYCAYWGUgDIKBYCAYCAaCgWDg2zMApHdMetekd0569/T3/u1/8z/Ruyi9k2oRNHmB9dPf//3/8e/81r//n/36r//av/urv/qrKWDLMWTBQDAQ"
+      }
+    ],
+    "links": [],
+    "acts": [
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 8.56
+      },
+      {
+        "type": "bufferSource",
+        "time": 8.56
+      },
+      {
+        "type": "bufferSource",
+        "time": 8.56
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 8.770666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 8.770666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.861333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 8.864
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "oscillator",
+        "time": 8.872
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-me me mouth-smile",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-me me mouth-smile",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-me me",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say on",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 10.570666666666666
+      },
+      {
+        "type": "oscillator",
+        "time": 10.570666666666666
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready holding",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 10.570666666666666
+      },
+      {
+        "type": "bufferSource",
+        "time": 10.570666666666666
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "BODY.",
+        "added": [
+          "DIV.pol-view"
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "IMG.pol-view-photo",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "IMG.pol-view-photo",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "IMG.pol-view-photo",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "IMG.pol-view-photo",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pol-view-bar",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "IMG.pol-view-photo",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pol-view on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      }
+    ]
+  },
+  "flute": {
+    "speech": [],
+    "acts": [
+      {
+        "type": "oscillator",
+        "time": 11.472
+      },
+      {
+        "type": "bufferSource",
+        "time": 11.472
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pol-view",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "BODY.",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 11.872
+      },
+      {
+        "type": "oscillator",
+        "time": 11.872
+      },
+      {
+        "type": "oscillator",
+        "time": 11.872
+      },
+      {
+        "type": "oscillator",
+        "time": 11.872
+      },
+      {
+        "type": "oscillator",
+        "time": 11.872
+      },
+      {
+        "type": "bufferSource",
+        "time": 11.872
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready holding",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "P.me-say",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      }
+    ]
+  },
+  "cassette": {
+    "audio": [],
+    "cassette": "<div class=\"pile-item in\" data-pile-item=\"cassette\" style=\"width: 80.64px; height: 50.4px; transform-origin: 40.32px 25.2px; transform: translate3d(64.6px, 264.7px, 0px) rotate(-1.5653rad);\"><svg viewBox=\"0 0 112 70\" width=\"112\" height=\"70\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3 L109 3 C111 3 112 4 112 6 L112 66 C112 68 111 69 109 69 L3 69 C1 69 0 68 0 66 L0 6 C0 4 1 3 3 3 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\"></path><path d=\"M9 9 L103 9 L103 46 L9 46 Z\" fill=\"var(--pile-fill)\" stroke-width=\"0.8\"></path><text",
+    "acts": [
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 12.850666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 12.850666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 12.850666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 12.850666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 12.850666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 12.850666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in held",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready holding",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 12.861333333333333
+      },
+      {
+        "type": "bufferSource",
+        "time": 12.861333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile pile-ready",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 12.872
+      },
+      {
+        "type": "oscillator",
+        "time": 12.872
+      },
+      {
+        "type": "oscillator",
+        "time": 12.872
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 13.072
+      },
+      {
+        "type": "oscillator",
+        "time": 13.072
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      }
+    ]
+  },
+  "name": {
+    "button": "<button type=\"button\" class=\"say-name playing\" id=\"say-name\" aria-label=\"play my name on a flute\" data-haptic=\"none\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18V5l11-2v13\"></path><circle cx=\"6\" cy=\"18\" r=\"3\"></circle><circle cx=\"17\" cy=\"16\" r=\"3\"></circle></svg></button>",
+    "name": "<span class=\"name-text\" aria-label=\"krishna gupta\"><span class=\"l\">k</span><span class=\"l\">r</span><span class=\"l\">i</span><span class=\"l\">s</span><span class=\"l\">h</span><span class=\"l\">n</span><span class=\"l\">a</span><span class=\"\"> </span><span class=\"l\">g</span><span class=\"l\">u</span><span class=\"l\">p</span><span class=\"l\">t</span><span class=\"l\">a</span></span><button type=\"button\" class=\"say-name playing\" id=\"say-name\" aria-label=\"play my name on a flute\" data-haptic=\"none\"><svg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18V5l11-2v13\"></path><circle cx=\"6\" cy=\"18\" r=\"3\"></circle><circle cx=\"17\" cy=\"16\" r=\"3\"></circle></svg></button>",
+    "acts": [
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item pile-polaroid in developed",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in flash",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pile-item in",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 14.021333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float on",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.272
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.341333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.4
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.pv-float",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.472
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.541333333333334
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.610666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.68
+      },
+      {
+        "type": "mutation",
+        "target": "BUTTON.say-name playing",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me mouth-smile",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me mouth-smile",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 14.712
+      },
+      {
+        "type": "oscillator",
+        "time": 14.712
+      },
+      {
+        "type": "oscillator",
+        "time": 14.712
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.712
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.741333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.810666666666666
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 14.850666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 14.850666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 14.850666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.850666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.88
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 14.952
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 15
+      },
+      {
+        "type": "oscillator",
+        "time": 15
+      },
+      {
+        "type": "oscillator",
+        "time": 15
+      },
+      {
+        "type": "bufferSource",
+        "time": 15
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.032
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.112
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 15.141333333333334
+      },
+      {
+        "type": "oscillator",
+        "time": 15.141333333333334
+      },
+      {
+        "type": "oscillator",
+        "time": 15.141333333333334
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.141333333333334
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.181333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "DIV.me-art",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.261333333333333
+      },
+      {
+        "type": "oscillator",
+        "time": 15.301333333333334
+      },
+      {
+        "type": "oscillator",
+        "time": 15.301333333333334
+      },
+      {
+        "type": "oscillator",
+        "time": 15.301333333333334
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.301333333333334
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.330666666666668
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.392
+      },
+      {
+        "type": "oscillator",
+        "time": 15.450666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 15.450666666666667
+      },
+      {
+        "type": "oscillator",
+        "time": 15.450666666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.450666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.472
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.530666666666667
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 15.6
+      },
+      {
+        "type": "oscillator",
+        "time": 15.6
+      },
+      {
+        "type": "oscillator",
+        "time": 15.6
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.6
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.6
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.68
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 15.752
+      },
+      {
+        "type": "oscillator",
+        "time": 15.752
+      },
+      {
+        "type": "oscillator",
+        "time": 15.752
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.752
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.752
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.832
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 15.890666666666666
+      },
+      {
+        "type": "oscillator",
+        "time": 15.890666666666666
+      },
+      {
+        "type": "oscillator",
+        "time": 15.890666666666666
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.890666666666666
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 15.912
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": []
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16
+      },
+      {
+        "type": "oscillator",
+        "time": 16.04
+      },
+      {
+        "type": "oscillator",
+        "time": 16.04
+      },
+      {
+        "type": "oscillator",
+        "time": 16.04
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.04
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.072
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.152
+      },
+      {
+        "type": "oscillator",
+        "time": 16.192
+      },
+      {
+        "type": "oscillator",
+        "time": 16.192
+      },
+      {
+        "type": "oscillator",
+        "time": 16.192
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.192
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.21066666666667
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.28
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "oscillator",
+        "time": 16.341333333333335
+      },
+      {
+        "type": "oscillator",
+        "time": 16.341333333333335
+      },
+      {
+        "type": "oscillator",
+        "time": 16.341333333333335
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.341333333333335
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l sing",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.352
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.421333333333333
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.48
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.clock-slot",
+        "added": [
+          "SPAN."
+        ]
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.552
+      },
+      {
+        "type": "mutation",
+        "target": "SPAN.l",
+        "added": []
+      },
+      {
+        "type": "bufferSource",
+        "time": 16.632
+      }
+    ],
+    "audio": []
+  }
+}

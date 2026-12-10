@@ -1,12 +1,14 @@
 import type { ReactNode } from 'react'
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { profile } from '../../data/profile'
 import QuestionAnswers from './QuestionAnswers'
 import ProfileAvatar from './ProfileAvatar'
 import BengaluruClock from './BengaluruClock'
+import { gsap } from '../../animations/gsap'
+import { useSound } from '../audio/SoundProvider'
 import './HeroIntroduction.css'
 
-function Icon({ kind }: { kind: 'work' | 'clock' | 'pin' | 'education' | 'email' | 'github' | 'linkedin' | 'resume' }) {
+function Icon({ kind }: { kind: 'work' | 'clock' | 'pin' | 'education' | 'email' | 'github' | 'linkedin' | 'resume' | 'instagram' }) {
   const paths: Record<typeof kind, ReactNode> = {
     work: <><path d="M3 6.5h14v10H3z"/><path d="M7 6.5v-2h6v2m-10 4h14m-8-1v2h2v-2"/></>,
     clock: <><circle cx="10" cy="10" r="7"/><path d="M10 5.7v4.5l3 1.8"/></>,
@@ -16,12 +18,39 @@ function Icon({ kind }: { kind: 'work' | 'clock' | 'pin' | 'education' | 'email'
     github: <><path d="M10 2.5a7.5 7.5 0 0 0-2.4 14.6c.4.1.5-.2.5-.4v-1.5c-2 .4-2.5-.8-2.5-.8-.3-.8-.8-1-.8-1-.7-.5.1-.5.1-.5.7.1 1 .7 1 .7.6 1 1.5.7 2 .5.1-.5.3-.8.5-1-1.6-.2-3.3-.8-3.3-3.7 0-.8.3-1.4.7-1.9-.1-.2-.3-.9.1-1.9 0 0 .6-.2 2 .7a6.8 6.8 0 0 1 3.7 0c1.4-.9 2-.7 2-.7.4 1 .2 1.7.1 1.9.5.5.7 1.1.7 1.9 0 2.9-1.7 3.5-3.3 3.7.3.2.5.7.5 1.4v2.2c0 .2.1.5.5.4A7.5 7.5 0 0 0 10 2.5Z"/></>,
     linkedin: <><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M6.5 8v6m0-8v.1m3 8V8h2.2c1.8 0 2.8 1 2.8 3v3m-5 0v-3c0-2 1-3 2.5-3"/></>,
     resume: <><path d="M5 2.5h7l4 4v11H5z"/><path d="M12 2.5v4h4m-8 3h4m-4 3h4m-4 3h3"/></>,
+    instagram: <><rect x="3" y="3" width="14" height="14" rx="4"/><circle cx="10" cy="10" r="3.2"/><circle cx="14.6" cy="5.6" r=".7" fill="currentColor" stroke="none"/></>,
   }
   return <svg className="profile-icon" viewBox="0 0 20 20" aria-hidden="true">{paths[kind]}</svg>
 }
 
 export default function HeroIntroduction() {
   const [emailCopied, setEmailCopied] = useState(false)
+  const [namePlaying, setNamePlaying] = useState(false)
+  const nameRef = useRef<HTMLHeadingElement>(null)
+  const nameTimeline = useRef<gsap.core.Timeline | null>(null)
+  const sound = useSound()
+
+  const playName = () => {
+    if (namePlaying) {
+      nameTimeline.current?.kill()
+      sound.stopFluteSequence()
+      if (nameRef.current) gsap.set(nameRef.current.querySelectorAll('.name-letter'), { clearProps: 'transform' })
+      setNamePlaying(false)
+      return
+    }
+    const letters = nameRef.current?.querySelectorAll<HTMLElement>('.name-letter')
+    if (!letters?.length) return
+    const notes = [523.25, 587.33, 659.25, 783.99, 659.25, 587.33, 523.25, 587.33, 659.25, 587.33, 523.25, 392]
+    sound.pause()
+    sound.playFluteSequence(notes)
+    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: 'a little tune for you.', expression: 'happy', priority: 4, durationMs: 2400, kind: 'pickup' } }))
+    setNamePlaying(true)
+    nameTimeline.current = gsap.timeline({ onComplete: () => setNamePlaying(false) })
+      .to(letters, { y: -7, rotation: (index: number) => index % 2 ? 3 : -3, duration: .12, stagger: .035, ease: 'power2.out' })
+      .to(letters, { y: 0, rotation: 0, duration: .2, stagger: .026, ease: 'bounce.out' }, '+=.02')
+      .to(letters, { y: -5, rotation: (index: number) => index % 2 ? -2 : 2, duration: .11, stagger: .03, ease: 'power1.out' }, '+=.03')
+      .to(letters, { y: 0, rotation: 0, duration: .2, stagger: .025, ease: 'bounce.out' })
+  }
 
   const copyEmail = async () => {
     try {
@@ -64,7 +93,7 @@ export default function HeroIntroduction() {
     <div className="profile-intro-row">
       <ProfileAvatar />
       <div className="profile-title-block" data-reveal data-reveal-delay="0.08">
-        <h1 id="home-title">Santhosha Mohananda</h1>
+        <div className="name-title-row"><h1 id="home-title" ref={nameRef} aria-label="Santhosha Mohananda"><span className="visually-hidden">Santhosha Mohananda</span><span className="name-letters" aria-hidden="true">{'Santhosha Mohananda'.split('').map((letter, index) => letter === ' ' ? <span className="name-space" key={index}> </span> : <span className="name-letter" key={index}>{letter}</span>)}</span></h1><button className={`say-name${namePlaying ? ' is-playing' : ''}`} type="button" aria-label={namePlaying ? 'stop the musical name animation' : 'play my name on a flute'} aria-pressed={namePlaying} onClick={playName}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button></div>
         <p className="hero-lede"><span>{profile.title}</span><span aria-hidden="true"> · </span>{profile.introduction}</p>
       </div>
     </div>
@@ -77,9 +106,10 @@ export default function HeroIntroduction() {
     </div>
     <div className="profile-action-row" data-reveal data-reveal-delay="0.24">
       <nav className="profile-socials" aria-label="Profile links">
-        <a className="profile-pill" href={profile.github} target="_blank" rel="noreferrer"><Icon kind="github"/>github</a>
         <a className="profile-pill" href={profile.linkedin} target="_blank" rel="noreferrer"><Icon kind="linkedin"/>linkedin</a>
+        <a className="profile-pill" href={profile.github} target="_blank" rel="noreferrer"><Icon kind="github"/>github</a>
         <span className="profile-pill is-unavailable" aria-disabled="true" title="A resume file has not been provided"><Icon kind="resume"/>resume</span>
+        <a className="profile-pill" href={profile.instagram} target="_blank" rel="noreferrer"><Icon kind="instagram"/>instagram</a>
       </nav>
       <QuestionAnswers />
     </div>

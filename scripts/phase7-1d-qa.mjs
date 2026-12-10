@@ -81,9 +81,10 @@ try {
   const audio = page.locator('.human-player')
   assert.equal(await audio.locator('.human-wave-bar').count(), 64)
   assert.equal(await audio.locator('button').isDisabled(), true)
-  assert.match(await page.locator('.human-player-attribution').innerText(), /license could not be verified/)
+  assert.equal(await page.locator('.human-player-attribution').count(), 0)
+  assert.match(await page.locator('.human-player-top').innerText(), /audio unavailable/)
   await page.screenshot({ path: join(out, 'audio-player-unavailable-dark.png') })
-  results.push({ case: 'stable 64-bar reference waveform and truthful unlicensed-track state', passed: true })
+  results.push({ case: 'stable 64-bar waveform placeholder with visitor-facing unavailable state', passed: true })
 
   const progressBefore = await page.locator('.human-reading-progress').evaluate(el => getComputedStyle(el).width).catch(() => null)
   await page.evaluate(() => window.scrollTo(0, 0))

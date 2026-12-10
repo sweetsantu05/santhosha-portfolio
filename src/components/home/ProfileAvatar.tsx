@@ -7,7 +7,7 @@ import './ProfileAvatar.css'
 
 type Expression = 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy'
 
-export default function ProfileAvatar() {
+export default function ProfileAvatar({ variant = 'home' }: { variant?: 'home' | 'editorial' }) {
   const rootRef = useRef<HTMLButtonElement>(null)
   const artRef = useRef<HTMLDivElement>(null)
   const expressionRef = useRef<Expression>('neutral')
@@ -74,6 +74,16 @@ export default function ProfileAvatar() {
     return () => { window.removeEventListener('portfolio:avatar-speech', onAvatarSpeech); window.removeEventListener('portfolio:avatar-sleep', onSleep); window.removeEventListener('portfolio:avatar-wake', onWake) }
   }, [transition])
 
+  useEffect(() => {
+    const onThemeChange = (event: Event) => {
+      if (expressionRef.current === 'sleepy') return
+      const next = (event as CustomEvent<{ to?: 'light' | 'dark' }>).detail?.to
+      transition(next === 'dark' ? 'surprised' : 'curious', next === 'dark' ? 'who turned off the lights?' : 'oh, that is better.')
+    }
+    window.addEventListener('portfolio:theme-change', onThemeChange)
+    return () => window.removeEventListener('portfolio:theme-change', onThemeChange)
+  }, [transition])
+
   useGSAP(() => {
     const root = rootRef.current
     const art = artRef.current
@@ -106,7 +116,7 @@ export default function ProfileAvatar() {
       if (idle.isActive()) idle.restart(true)
 
       const close = distance < Math.max(rect.width, rect.height) * 1.2
-      if (expressionRef.current === 'sleepy') transition(close ? 'curious' : 'neutral', close ? 'curious?' : null)
+      if (expressionRef.current === 'sleepy') return
       else if (close && expressionRef.current !== 'curious') transition('curious', 'curious?')
       else if (!close && expressionRef.current === 'curious') transition('neutral', null)
     }
@@ -160,8 +170,9 @@ export default function ProfileAvatar() {
     lastClickRef.current = now
     const count = ++pokeCountRef.current
     sound.playAvatarCue()
-    if (count % 8 === 0) transition('happy', `you've poked me ${count} times. we're friends now.`)
-    else if (rapid) transition('surprised', 'oh, hi.')
+    if (count % 8 === 0) { transition('happy', `you've poked me ${count} times. we're friends now.`); return }
+    if (expressionRef.current === 'sleepy') { transition('curious', "i wasn't sleeping. i was thinking."); return }
+    if (rapid) transition('surprised', 'oh, hi.')
     else {
       const responses = ['hi :)', "i'm right here.", "that’s enough.", 'seriously?', 'stop it.', "you can’t see me", '...', '...']
       transition(count > 8 ? 'curious' : count > 4 ? 'sleepy' : 'happy', responses[(count - 1) % responses.length])
@@ -169,7 +180,7 @@ export default function ProfileAvatar() {
   }, [sound, transition])
 
   return <>
-    <button ref={rootRef} type="button" className="profile-avatar" data-profile-avatar data-expression="neutral" data-reveal aria-label="Illustrated profile character. Move the pointer to look around; click to say hello." onClick={onClick} onPointerEnter={() => transition('curious', 'curious?')} onFocus={() => transition('curious', 'yes?')} onBlur={() => transition('neutral', null)}>
+    <button ref={rootRef} type="button" className={`profile-avatar profile-avatar-${variant}`} data-profile-avatar data-expression="neutral" data-reveal aria-label="Illustrated profile character. Move the pointer to look around; click to say hello." onClick={onClick} onPointerEnter={() => transition('curious', expressionRef.current === 'sleepy' ? "hey, i can't see." : 'curious?')} onFocus={event => { if (event.nativeEvent.isTrusted) transition('curious', 'yes?') }} onBlur={() => transition('neutral', null)}>
       <div className="avatar-art" ref={artRef} aria-hidden="true">
         <img className="avatar-base avatar-light-layer" src="/avatar/me.webp" alt="" draggable={false} />
         <img className="avatar-base avatar-dark-layer" src="/avatar/me-dark.svg" alt="" draggable={false} />
@@ -179,6 +190,7 @@ export default function ProfileAvatar() {
         <img className="avatar-brow avatar-brow-right avatar-dark-layer" src="/avatar/brow-r-dark.svg" alt="" draggable={false} />
         <div className="avatar-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay }} />
       </div>
+      <span className="avatar-sleep-z" aria-hidden="true">z<span>z</span></span>
     </button>
     {speech && <span className="avatar-speech" role="status" aria-live="polite">{speech}</span>}
   </>

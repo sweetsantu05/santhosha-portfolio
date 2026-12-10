@@ -14,7 +14,7 @@
       ]
     },
     {
-      "case": "stable 64-bar reference waveform and truthful unlicensed-track state",
+      "case": "stable 64-bar waveform placeholder with visitor-facing unavailable state",
       "passed": true
     },
     {
@@ -71,7 +71,7 @@
     {
       "case": "transparent toy controls and anchored ticklish character expression",
       "passed": true,
-      "blushOpacity": "0.717761",
+      "blushOpacity": "0.72",
       "idleToy": {
         "background": "rgba(0, 0, 0, 0)",
         "border": "0px",

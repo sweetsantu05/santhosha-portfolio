@@ -8,11 +8,13 @@ export const aboutNarrative = [
 ]
 
 export const rightNow = [
-  { label: 'building', description: 'Personal projects exploring backend architecture, authentication, AI integration, and distributed application components.' },
-  { label: 'learning', description: 'Data structures and algorithms with Python, backend engineering, and system design fundamentals.' },
-  { label: 'experimenting', description: 'LLM integrations, embeddings, and small AI-assisted developer workflows.' },
-  { label: 'interested in', description: 'Engineering teams where I can contribute to real software, learn from experienced developers, and gradually take ownership of features.' },
+  { label: 'building', description: 'Personal software projects exploring backend architecture, collaboration systems, monitoring and AI-powered developer tools.' },
+  { label: 'learning', description: 'Data structures and algorithms with Python, Java fundamentals, backend engineering and software architecture.' },
+  { label: 'experimenting', description: 'Using AI to prototype product ideas, integrate language models into applications and explore better development workflows.' },
+  { label: 'interested in', description: 'Engineering teams where I can contribute to real products, learn from experienced developers and gradually take ownership of features.' },
 ]
+
+export const educationNarrative = 'During my MCA, I developed an interest in software development and started exploring how programming, databases and application architecture come together. Since graduating, I have continued learning through practical software projects and professional experience.'
 
 export const apprenticeshipSummary = 'During a one-year software development apprenticeship, I worked across backend development, frontend engineering, automation testing, and monitoring-related application work. I contributed to REST APIs, React interfaces, real-time updates, and automated quality validation.'
 

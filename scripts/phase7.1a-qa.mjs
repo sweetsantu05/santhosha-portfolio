@@ -39,7 +39,7 @@ try {
     for (let i=0;i<4;i++) await canvas.click({ position: { x: 20+i*10,y: 20 } })
     assert.match(await page.locator('.goldfish-meta').innerText(),/^03 \/ 04/)
     const avatar = page.locator('.profile-avatar')
-    for (let i=0;i<8;i++) { await avatar.click({ force: true }); if (i<7) await page.waitForTimeout(720) }
+    for (let i=0;i<8;i++) { await avatar.click({ force: true }); if (i<7) await page.waitForTimeout(900) }
     await page.getByText("you've poked me 8 times. we're friends now.").waitFor({ timeout: 1000 })
     await page.screenshot({ path: join(output,`avatar-eight-pokes-${theme}.png`) })
     assert.equal(await page.locator('.pile-object').count(),13)

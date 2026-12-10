@@ -46,3 +46,17 @@ Tab sleep/wake is delivered through the same page-level presence listener. Hidde
 | Activate the footer illustration by click/tap, Enter, or Space | that tickles. | Original face overlay retains gaze/brows; rest mouth fades and the original smile path appears | Original blush paths fade to 0.72 opacity | Short tickle wiggle, 1.8s reaction lifetime; Playwright verified dialogue, expression, blush, and character-anchored bubble. |
 
 The interaction inventory above documents 12 toy-specific configured pickup/collision lines. They use the original SVG toy set and dialogue already stored in `src/data/toyReactions.ts`; the reference-specific examples are flute, phone, tumbler, and the shared glass warning for magnifier. The tripod has no verified line and is deliberately silent. Phase 7.1C browser QA verified the phone collision line; Phase 7.1D verified the direct tickle interaction. The remaining per-toy impact triggers and expression timings were not individually re-recorded against the live site, so they are not claimed as timing-parity measurements.
+
+## Phase 7.1E sleep and theme additions
+
+The single existing `CharacterPresence` listener dispatches sleep/wake events and owns the hidden-tab title. The profile portrait now animates a small Z marker while sleepy, holds eyelids closed, and responds to pointer enter with `hey, i can't see.` and click with `i wasn't sleeping. i was thinking.` The return line remains `you're back. i didn't go anywhere.` Dark theme switch uses the screenshot-observed `who turned off the lights?`; light theme copy is a local approximation. Trigger text comes from supplied screenshots; exact durations and native tab-return trigger timing are not asserted. The footer scene synthesizes a theme tone through the shared sound provider.
+
+## Phase 7.1F sleep and return correction (supersedes immediate-wake descriptions above)
+
+When the document becomes hidden, the root route title changes immediately to `i noticed you left.` and the visible profile avatar becomes sleepy. On visibility return, the normal title is restored but the portrait remains asleep with closed eyes/indicators. Return alone and programmatic scroll do not wake it. The first trusted pointer move, click, touch, wheel, or relevant keyboard interaction triggers the shared wake event; browser QA exercised trusted pointer movement and confirmed `you're back. i didn't go anywhere.` with curious expression. The updated regression assertions are in `scripts/phase7-1c-qa.mjs` and `scripts/phase7-1f-local-qa.mjs`.
+
+The About heading now uses the same `ProfileAvatar` expression engine instead of a static image; a browser click produced a happy expression. Theme response remains shared for visible portraits, while sleep suppresses theme speech until the character is active. Exact source timing and every About keyboard/theme/toy interaction have not all been separately filmed in this phase.
+
+## Phase 7.1G shared synthesized reaction audio
+
+Character speech lines now call `SoundProvider.speakCharacter`, which makes short formant-like oscillator syllables on the shared AudioContext. Expression changes use brief generated cues. The flute and musical-name controls also use the shared context; the name button stops the flute phrase before starting its two-wave letter motion. These are locally synthesized approximations, not copied reference recordings. They honor the site's mute/volume controls. Exact reference timbre and syllable timing are unavailable. Browser evidence is in `phase7-1g-qa/local/phase7-1g-results.json`.

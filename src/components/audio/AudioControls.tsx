@@ -1,20 +1,25 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { useSound } from './SoundProvider'
 
 export function ThemeControl() {
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light')
+  const themeRef = useRef(theme)
   function toggleTheme() {
-    const next = theme === 'dark' ? 'light' : 'dark'
+    const previous = themeRef.current
+    const next = previous === 'dark' ? 'light' : 'dark'
+    themeRef.current = next
     const root = document.documentElement
     const commit = () => { root.dataset.theme = next; root.style.colorScheme = next }
     const rect = document.querySelector('.theme-control')?.getBoundingClientRect()
     if (rect) { root.style.setProperty('--theme-x', `${rect.left + rect.width / 2}px`); root.style.setProperty('--theme-y', `${rect.top + rect.height / 2}px`) }
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
     if (!reduced && 'startViewTransition' in document) {
-      (document as Document & { startViewTransition: (callback: () => void) => { finished: Promise<void> } }).startViewTransition(commit)
+      try { (document as Document & { startViewTransition: (callback: () => void) => { finished: Promise<void> } }).startViewTransition(commit) }
+      catch { commit() }
     } else commit()
     try { localStorage.setItem('santhosha-theme', next) } catch { /* Theme still works for this visit. */ }
     setTheme(next)
+    window.dispatchEvent(new CustomEvent('portfolio:theme-change', { detail: { from: previous, to: next } }))
   }
   return <button className="site-control theme-control" type="button" onClick={toggleTheme} aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} appearance`} title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} appearance`}>
     <svg viewBox="0 0 20 20" aria-hidden="true">{theme === 'dark' ? <><circle cx="10" cy="10" r="3.3"/><path d="M10 1.5v2m0 13v2m8.5-8.5h-2m-13 0h-2m14.5-6-1.4 1.4m-9.2 9.2L4 16m12 0-1.4-1.4M4 4l1.4 1.4"/></> : <><path d="M16.8 12.6A7.1 7.1 0 0 1 7.4 3.2 7.1 7.1 0 1 0 16.8 12.6Z"/></>}</svg>

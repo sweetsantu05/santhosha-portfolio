@@ -9,6 +9,7 @@ export const profile = {
   formerPeriod: 'November 2025 – November 2026',
   github: 'https://github.com/sweetsantu05',
   linkedin: 'https://www.linkedin.com/in/santhosha-mohananda-1a1717241/',
+  instagram: 'https://www.instagram.com/santosh.m.suvarna/?hl=en',
   email: 'santoshseadam2323@gmail.com',
   resume: '',
   technologies: ['Java', 'JavaScript', 'TypeScript', 'Python', 'C#', '.NET', 'React', 'Spring Boot', 'FastAPI', 'SQL', 'PostgreSQL', 'Docker', 'Playwright', 'Selenium'],

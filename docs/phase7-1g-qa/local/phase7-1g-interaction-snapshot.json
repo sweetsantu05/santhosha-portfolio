@@ -1,0 +1,34 @@
+{
+  "initialCount": 13,
+  "cameraPhotoCount": 1,
+  "viewer": {
+    "image": "/artwork/human-gallery/full/08.jpg",
+    "save": "santhosha-artwork-08.jpg",
+    "escape": true
+  },
+  "download": "santhosha-artwork-08.jpg",
+  "magnifier": {
+    "visible": true,
+    "zoom": "2.6×"
+  },
+  "flute": {
+    "oscillatorCount": 46,
+    "message": "that’s a flute, not a stick."
+  },
+  "musicalName": {
+    "active": "true",
+    "animatedLetters": 15,
+    "oscillatorCount": 65
+  },
+  "cassettePlaybackStarted": true,
+  "cassetteGainTargetsWhileMoving": [
+    0.33599999999999997,
+    0.33599999999999997,
+    0.33599999999999997
+  ],
+  "cassette": {
+    "active": "true",
+    "tapePixels": 171,
+    "playing": 1
+  }
+}

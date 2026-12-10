@@ -8,7 +8,7 @@ const baseUrl = process.env.BASE_URL ?? 'http://127.0.0.1:5173'
 const screenshotDirectory = fileURLToPath(new URL('../docs/homepage-qa/', import.meta.url))
 const routePaths = [
   '/', '/about', '/work', '/case-studies',
-  '/case-studies/ai-developer-platform', '/case-studies/incident-management', '/human', '/postcard',
+  '/case-studies/ai-developer-platform', '/case-studies/incident-management', '/human', '/postcards',
 ]
 const viewports = [
   { name: 'desktop-1920x1080', width: 1920, height: 1080 },
@@ -120,9 +120,9 @@ try {
   assert.equal(await qaToggle.getAttribute('aria-expanded'), 'false', 'Q&A entry did not close')
 
   const postcard = page.locator('.postcard-trigger')
-  assert.equal(await postcard.getAttribute('href'), '/postcard', 'Homepage postcard link does not navigate to the postcard page')
+  assert.equal(await postcard.getAttribute('href'), '/postcards', 'Homepage postcard link does not navigate to the postcard page')
   await postcard.click()
-  assert.equal(new URL(page.url()).pathname, '/postcard', 'Postcard link did not navigate')
+  assert.equal(new URL(page.url()).pathname, '/postcards', 'Postcard link did not navigate')
   await page.getByRole('heading', { name: 'postcards' }).waitFor()
   await page.screenshot({ path: join(screenshotDirectory, 'postcard-mobile-390x844.png'), fullPage: true })
   const message = page.locator('#postcard-message')
@@ -144,7 +144,7 @@ try {
   assert.equal(await message.inputValue(), 'A quick hello from the QA run.', 'Unavailable backend cleared the visitor?s note')
   await page.goBack()
   await page.goForward()
-  assert.equal(new URL(page.url()).pathname, '/postcard', 'Browser forward did not restore the postcard route')
+  assert.equal(new URL(page.url()).pathname, '/postcards', 'Browser forward did not restore the postcard route')
   await page.goBack()
 
   await page.goto(baseUrl, { waitUntil: 'networkidle' })

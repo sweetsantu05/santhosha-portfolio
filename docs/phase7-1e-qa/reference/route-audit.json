@@ -1,0 +1,229 @@
+{
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "krishna gupta",
+      "h1": "krishna gupta",
+      "routeInfo": {
+        "headings": [
+          "krishna gupta",
+          "about",
+          "experience",
+          "what people say",
+          "say hi"
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "say-name",
+          "copy-mail",
+          "pill ask-pill",
+          "ask-chip",
+          "ask-chip",
+          "ask-chip",
+          "ask-chip",
+          "ask-chip",
+          "ask-chip",
+          "tldr-btn",
+          "text-btn",
+          "role-head",
+          "role-head",
+          "q-person on",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person"
+        ],
+        "instagramLinks": [
+          {
+            "label": "instagram",
+            "href": "https://instagram.com"
+          }
+        ],
+        "testimonialButtons": 0,
+        "audioSources": []
+      },
+      "testimonialState": {
+        "counter": "1 / 9",
+        "paginationButtons": 9
+      }
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "title": "krishna / about",
+      "h1": "about",
+      "routeInfo": {
+        "headings": [
+          "about",
+          "what people say",
+          "right now",
+          "education"
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "q-person on",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "q-person",
+          "pile-tidy",
+          "footer-switch"
+        ],
+        "instagramLinks": [],
+        "testimonialButtons": 0,
+        "audioSources": []
+      },
+      "testimonialState": {
+        "counter": "1 / 9",
+        "paginationButtons": 9
+      }
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "title": "krishna / work",
+      "h1": "work",
+      "routeInfo": {
+        "headings": [
+          "work",
+          "case studies",
+          "real-time messaging",
+          "voice calls",
+          "toolkit"
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "tldr-btn",
+          "text-btn",
+          "role-head",
+          "role-head",
+          "role-head",
+          "role-head",
+          "pile-tidy",
+          "footer-switch"
+        ],
+        "instagramLinks": [],
+        "testimonialButtons": 0,
+        "audioSources": []
+      }
+    },
+    {
+      "path": "/case-studies",
+      "status": 200,
+      "title": "krishna / case studies",
+      "h1": "case studies",
+      "routeInfo": {
+        "headings": [
+          "case studies",
+          "real-time messaging",
+          "voice calls"
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "pile-tidy",
+          "footer-switch"
+        ],
+        "instagramLinks": [],
+        "testimonialButtons": 0,
+        "audioSources": []
+      }
+    },
+    {
+      "path": "/human",
+      "status": 200,
+      "title": "krishna / human",
+      "h1": "curiosity didn'tkill the cat.it made me.",
+      "routeInfo": {
+        "headings": [
+          "curiosity didn'tkill the cat.it made me.",
+          "i paint too."
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "player-btn",
+          "kbw",
+          "print wall-piece",
+          "print wall-piece",
+          "print wall-piece",
+          "print wall-piece",
+          "print wall-piece",
+          "print wall-piece",
+          "text-btn wall-more",
+          "pile-tidy",
+          "footer-switch"
+        ],
+        "instagramLinks": [],
+        "testimonialButtons": 0,
+        "audioSources": [
+          {
+            "src": "https://krishnagupta.web.app/music.mp3",
+            "readyState": 0,
+            "duration": null
+          }
+        ]
+      }
+    },
+    {
+      "path": "/postcards",
+      "status": 200,
+      "title": "krishna / postcards",
+      "h1": "postcards",
+      "routeInfo": {
+        "headings": [
+          "postcards",
+          "the mailbox"
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "sheet-shuffle",
+          "pc-post",
+          "mb-arrow",
+          "mb-arrow",
+          "pile-tidy",
+          "footer-switch"
+        ],
+        "instagramLinks": [],
+        "testimonialButtons": 0,
+        "audioSources": []
+      }
+    },
+    {
+      "path": "/postcard",
+      "status": 404,
+      "title": "krishna / lost",
+      "h1": "404",
+      "routeInfo": {
+        "headings": [
+          "404",
+          "maybe you were looking for"
+        ],
+        "controls": [
+          "sound-toggle",
+          "icon-btn theme-btn",
+          "copy-mail",
+          "pile-tidy",
+          "footer-switch"
+        ],
+        "instagramLinks": [],
+        "testimonialButtons": 0,
+        "audioSources": []
+      }
+    }
+  ],
+  "errors": []
+}

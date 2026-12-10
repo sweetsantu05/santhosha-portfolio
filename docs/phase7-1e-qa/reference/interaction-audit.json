@@ -1,0 +1,464 @@
+{
+  "routes": [
+    {
+      "path": "/about",
+      "status": 200,
+      "title": "krishna / about",
+      "headingCount": 1
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "title": "krishna / work",
+      "headingCount": 1
+    },
+    {
+      "path": "/case-studies",
+      "status": 200,
+      "title": "krishna / case studies",
+      "headingCount": 1
+    },
+    {
+      "path": "/human",
+      "status": 200,
+      "title": "krishna / human",
+      "headingCount": 1
+    },
+    {
+      "path": "/postcards",
+      "status": 200,
+      "title": "krishna / postcards",
+      "headingCount": 1
+    }
+  ],
+  "themes": [
+    {
+      "direction": "light-to-dark",
+      "before": {
+        "title": "krishna gupta",
+        "expressionClasses": [
+          "avatar reveal visible settled",
+          "me",
+          "pile-me me"
+        ],
+        "visibleSleepIndicators": 0,
+        "observedDialogues": [
+          "copied"
+        ]
+      },
+      "during": {
+        "title": "krishna gupta",
+        "expressionClasses": [
+          "avatar reveal visible settled",
+          "me",
+          "pile-me me"
+        ],
+        "visibleSleepIndicators": 0,
+        "observedDialogues": [
+          "copied"
+        ]
+      },
+      "after": {
+        "title": "krishna gupta",
+        "expressionClasses": [
+          "avatar reveal visible settled",
+          "me",
+          "pile-me me"
+        ],
+        "visibleSleepIndicators": 0,
+        "observedDialogues": [
+          "copied"
+        ]
+      }
+    },
+    {
+      "direction": "dark-to-light",
+      "before": {
+        "title": "krishna gupta",
+        "expressionClasses": [
+          "avatar reveal visible settled",
+          "me",
+          "pile-me me"
+        ],
+        "visibleSleepIndicators": 0,
+        "observedDialogues": [
+          "copied"
+        ]
+      },
+      "during": {
+        "title": "krishna gupta",
+        "expressionClasses": [
+          "avatar reveal visible settled",
+          "me",
+          "pile-me me"
+        ],
+        "visibleSleepIndicators": 0,
+        "observedDialogues": [
+          "copied"
+        ]
+      },
+      "after": {
+        "title": "krishna gupta",
+        "expressionClasses": [
+          "avatar reveal visible settled",
+          "me",
+          "pile-me me"
+        ],
+        "visibleSleepIndicators": 0,
+        "observedDialogues": [
+          "copied"
+        ]
+      }
+    }
+  ],
+  "character": [
+    {
+      "stage": "visible",
+      "title": "krishna gupta",
+      "expressionClasses": [
+        "avatar reveal visible",
+        "me",
+        "pile-me me",
+        "me"
+      ],
+      "visibleSleepIndicators": 0,
+      "observedDialogues": [
+        "copied",
+        "hi :)",
+        "hi :)"
+      ]
+    },
+    {
+      "stage": "hidden after 2.6s",
+      "title": "i noticed you left.",
+      "expressionClasses": [
+        "avatar reveal visible settled",
+        "me",
+        "pile-me me"
+      ],
+      "visibleSleepIndicators": 0,
+      "observedDialogues": [
+        "copied"
+      ]
+    },
+    {
+      "stage": "return after 0.6s",
+      "title": "krishna gupta",
+      "expressionClasses": [
+        "avatar reveal visible settled",
+        "me",
+        "pile-me me"
+      ],
+      "visibleSleepIndicators": 0,
+      "observedDialogues": [
+        "copied"
+      ]
+    },
+    {
+      "stage": "return after 3.6s",
+      "title": "krishna gupta",
+      "expressionClasses": [
+        "avatar reveal visible settled",
+        "me",
+        "pile-me me"
+      ],
+      "visibleSleepIndicators": 0,
+      "observedDialogues": [
+        "copied"
+      ]
+    }
+  ],
+  "carousel": {
+    "before": {
+      "counter": "1 / 9",
+      "buttons": [
+        {
+          "pressed": "true",
+          "type": "q-person on"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        }
+      ],
+      "dots": [
+        {
+          "role": null,
+          "current": null,
+          "pressed": "true",
+          "cls": "q-person on"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        }
+      ]
+    },
+    "afterNineSeconds": {
+      "counter": "1 / 9",
+      "buttons": [
+        {
+          "pressed": "true",
+          "type": "q-person on"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        }
+      ],
+      "dots": [
+        {
+          "role": null,
+          "current": null,
+          "pressed": "true",
+          "cls": "q-person on"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        }
+      ]
+    },
+    "afterManual": {
+      "counter": "2 / 9",
+      "buttons": [
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "true",
+          "type": "q-person on"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        },
+        {
+          "pressed": "false",
+          "type": "q-person"
+        }
+      ],
+      "dots": [
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "true",
+          "cls": "q-person on"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        },
+        {
+          "role": null,
+          "current": null,
+          "pressed": "false",
+          "cls": "q-person"
+        }
+      ]
+    }
+  }
+}

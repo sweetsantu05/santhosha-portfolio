@@ -17,7 +17,7 @@ import { useCallback, useState } from 'react'
 export default function App() {
   const location = useLocation()
   const [showEntrance, setShowEntrance] = useState(() => document.documentElement.dataset.entrance === 'pending' && location.pathname === '/')
-  const finishEntrance = useCallback(() => { setShowEntrance(false); window.dispatchEvent(new Event('portfolio:entrance-end')) }, [])
+  const finishEntrance = useCallback(() => { setShowEntrance(false) }, [])
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' })
     if (location.pathname !== '/' && document.documentElement.dataset.entrance === 'pending') {
@@ -33,6 +33,7 @@ export default function App() {
     <Route path="/case-studies/ai-developer-platform" element={<AiDeveloperPlatform />} />
     <Route path="/case-studies/incident-management" element={<IncidentManagement />} />
     <Route path="/human" element={<HumanPage />} />
+    <Route path="/postcards" element={<PostcardPage />} />
     <Route path="/postcard" element={<PostcardPage />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
   </Routes></SiteLayout></div></div></SoundProvider>

@@ -2,10 +2,18 @@
 html { background: var(--paper); scroll-behavior: smooth; transition: background-color var(--duration) var(--ease); }
 body { min-width: 320px; margin: 0; background: var(--paper); color: var(--body); transition: background-color var(--duration) var(--ease), color var(--duration) var(--ease); }
 .site-shell { transition: background-color var(--duration) var(--ease), color var(--duration) var(--ease), border-color var(--duration) var(--ease); }
-::view-transition-old(root),::view-transition-new(root) { animation-duration: .42s; }
+@property --theme-radius { syntax: '<length>'; inherits: false; initial-value: 0px; }
 ::view-transition-old(root) { animation: none; }
-::view-transition-new(root) { animation: theme-reveal .42s cubic-bezier(.2,.75,.25,1) both; }
-@keyframes theme-reveal { from { clip-path: circle(0 at var(--theme-x, 50%) var(--theme-y, 50%)); } to { clip-path: circle(150vmax at var(--theme-x, 50%) var(--theme-y, 50%)); } }
+::view-transition-new(root) {
+  z-index: 2;
+  animation: theme-reveal .85s cubic-bezier(.65,0,.35,1) both;
+  mask-image: radial-gradient(circle at var(--theme-x, 50%) var(--theme-y, 50%), #000 0, #000 max(0px, calc(var(--theme-radius) - 120px)), transparent var(--theme-radius));
+  -webkit-mask-image: radial-gradient(circle at var(--theme-x, 50%) var(--theme-y, 50%), #000 0, #000 max(0px, calc(var(--theme-radius) - 120px)), transparent var(--theme-radius));
+}
+@keyframes theme-reveal {
+  from { --theme-radius: 0px; }
+  to { --theme-radius: 160vmax; }
+}
 a { color: inherit; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
 button, a { -webkit-tap-highlight-color: transparent; }

@@ -17,7 +17,7 @@ export default function WorkPage() {
   return <article className="editorial-page work-page">
     <EditorialPageHeading title="work" intro="Software engineering across backend services, frontend interfaces, testing, and personal projects." />
     <section className="experience-section dotted-section" data-reveal><div className="section-heading"><h2>experience</h2><span>01 / completed</span></div>
-      <div className="role-heading"><div><h3>Software Development Apprentice</h3><p className="role-company">Wise Work</p></div><span className="role-dates">nov 2025 — nov 2026</span></div>
+      <div className="work-company-row"><span className="wise-work-mark" aria-label="W monogram">W</span><div className="work-company-copy"><div className="work-company-name"><h3>Wise Work</h3><span className="experience-status">completed</span></div><p>Software Development Apprentice</p></div><div className="work-company-meta"><span>Bengaluru</span><span>nov 2025 — nov 2026</span></div></div>
       <p className="role-summary">{apprenticeshipSummary}</p>
       <button className="summary-trigger" aria-expanded={summaryOpen} onClick={() => setSummaryOpen((v) => !v)}>{summaryOpen ? 'close quick summary' : 'quick summary'} <span aria-hidden="true">{summaryOpen ? '−' : '+'}</span></button>
       {summaryOpen && <aside className="summary-popover"><span className="summary-byline">santhosha · quick summary</span><p>{apprenticeshipSummary}</p></aside>}

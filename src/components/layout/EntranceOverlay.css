@@ -13,11 +13,14 @@
 .entrance-face-overlay .me-mouth-o { fill: var(--ink); stroke: none; opacity: 0; }
 .entrance-face-overlay .me-mouth-smile { stroke-width: 12px; opacity: 0; }
 .entrance-face-overlay .me-eyelid { fill: none; stroke: var(--ink); stroke-width: 14px; stroke-linecap: round; opacity: 0; }
+.entrance-face-overlay .me-mouth-rest { opacity: 0; }
+.entrance-face-overlay .me-mouth-smile { opacity: 1; }
+.entrance-face-overlay .me-blush { opacity: .55; }
+.entrance-greeting { position: fixed; z-index: 1002; top: calc(50% - 94px); left: calc(50% + 77px); padding: 7px 15px 8px; border: 1px solid var(--ink); border-radius: 18px 18px 18px 5px; background: var(--paper); color: var(--ink); font: 400 17px/1.15 var(--handwriting); white-space: nowrap; opacity: 0; visibility: hidden; }
 :root[data-theme='dark'] .entrance-face-overlay .me-pupil { fill: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth { stroke: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth-o { fill: #ededed; }
 .app-content { opacity: 1; }
 :root[data-entrance='pending'] .app-content,:root[data-entrance='active'] .app-content { visibility: hidden; opacity: 0; }
 :root[data-entrance='active'] .app-content { visibility: visible; opacity: 0; filter: blur(7px); }
-:root[data-entrance='active'] [data-profile-avatar] { opacity: 0 !important; }
 @media (prefers-reduced-motion: reduce) { .entrance-overlay { display: none; } }

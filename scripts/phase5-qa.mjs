@@ -72,7 +72,8 @@ try {
     await page.goto(`${baseUrl}/human`, { waitUntil: 'networkidle' })
     assert.equal(await page.locator('.human-player-button').isDisabled(), true)
     assert.equal(await page.locator('.human-wave-bar').count(), 64)
-    assert.match(await page.locator('.human-player-attribution').innerText(), /license could not be verified/)
+    assert.equal(await page.locator('.human-player-attribution').count(), 0)
+    assert.match(await page.locator('.human-player-top').innerText(), /audio unavailable/)
     assert.equal(await page.locator('audio').count(), 0, 'Unlicensed reference track is not substituted')
     await context.close()
   }

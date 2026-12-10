@@ -72,3 +72,17 @@ The user explicitly authorized using the original goldfish artwork and profile i
 - The reference Human audio `/music.mp3` was inspected but is not in the project: redistribution rights were not established. The Human audio player now reports that asset unavailable instead of substituting the global licensed music.
 
 Earlier Phase 5/6 notes that limited the Human wall to two authorized images are superseded by the owner's later explicit 7.1D authorization above.
+
+## Phase 7.1E reaffirmation and sounds
+
+The owner again authorized the brother-owned original paintings, profile/expression layers, decorative art, and footer toy illustrations for this portfolio. The listed local files remain the originals; no replacement paintings, portrait, or toy art were generated, and no production asset hotlinks the reference. Local interaction sounds added in 7.1E are Web Audio synthesized tones, not original/reference recordings. The reference Human track remains excluded because its reuse license is unverified.
+
+## Phase 7.1F authorization confirmation
+
+The user explicitly reaffirmed permission to use the original goldfish artwork and original profile illustration for this project, and confirmed that the artwork belongs to the user's brother; no additional permission is required. The implementation continues to load these from the project-local authorized asset paths listed above. The company W monogram in compact experience rows is a local typographic decoration and is not presented as an official logo. No original/reference music or sound recording was added in this phase; the reference Human `/music.mp3` remains unavailable because its redistribution terms were not established. This authorization does not grant rights to third-party audio, fonts, or software.
+
+## Phase 7.1G interaction assets and audio
+
+The user explicitly authorized reuse of the brother-owned original paintings, original profile illustration and layers, footer toy SVGs, gallery art, and interaction concepts for this project. Camera photographs and develops images from `src/data/humanGallery.ts` and `public/artwork/human-gallery/{thumbs,full}/`; all are served from local project files. The magnifier, toy art, face reactions, and 54-image gallery likewise use existing authorized local assets. No reference artwork is hotlinked.
+
+The flute, character speech/expression cues, and musical name flourish use original Web Audio synthesis in `src/components/audio/SoundProvider.tsx`; they do not contain reference sound recordings. The cassette plays the existing `public/audio/local-forecast.mp3`, attributed to Kevin MacLeod under CC BY 4.0 in `public/audio/README.md`. The reference `music.mp3` and reference sound effects remain excluded because redistribution terms could not be verified. See `CHARACTER_AUDIO_PARITY.md`, `CASSETTE_TAPE_SIMULATION.md`, `CAMERA_PHOTOGRAPH_PHYSICS.md`, and `MAGNIFYING_GLASS_IMPLEMENTATION.md` for implementation details.

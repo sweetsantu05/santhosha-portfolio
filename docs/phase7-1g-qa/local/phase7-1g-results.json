@@ -1,0 +1,487 @@
+{
+  "referenceBasis": "public reference probe plus user supplied screenshots",
+  "entrance": [
+    {
+      "attempt": 1,
+      "theme": "light",
+      "viewport": "1440x900",
+      "cache": "warm",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0.6578",
+          "entranceOpacity": "0.3422",
+          "destinationGap": 0
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 2,
+      "theme": "dark",
+      "viewport": "1440x900",
+      "cache": "disabled",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 102.90290928786851
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 3,
+      "theme": "light",
+      "viewport": "1440x900",
+      "cache": "warm",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 136.9301701045934
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 4,
+      "theme": "dark",
+      "viewport": "1440x900",
+      "cache": "disabled",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 76.89391369290662
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 5,
+      "theme": "light",
+      "viewport": "1440x900",
+      "cache": "warm",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 75.75421715882545
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 6,
+      "theme": "dark",
+      "viewport": "1440x900",
+      "cache": "disabled",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 90.58053381033262
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 7,
+      "theme": "light",
+      "viewport": "1440x900",
+      "cache": "warm",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 102.90290928786851
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 8,
+      "theme": "dark",
+      "viewport": "1440x900",
+      "cache": "disabled",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 254.77833502870686
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 90.94886099615634
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 9,
+      "theme": "light",
+      "viewport": "390x844",
+      "cache": "warm",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 135.6244815658294
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 34.20933356753456
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    },
+    {
+      "attempt": 10,
+      "theme": "dark",
+      "viewport": "390x844",
+      "cache": "disabled",
+      "stages": [
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "0",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 135.6244815658294
+        },
+        {
+          "stage": "active",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "0",
+          "entranceOpacity": "1",
+          "destinationGap": 54.96925195902041
+        },
+        {
+          "stage": "done",
+          "contentVisibility": "visible",
+          "contentOpacity": "1",
+          "avatarOpacity": "1",
+          "entranceOpacity": null,
+          "destinationGap": null
+        }
+      ],
+      "stable": true
+    }
+  ],
+  "toys": {
+    "initialCount": 13,
+    "cameraPhotoCount": 1,
+    "viewer": {
+      "image": "/artwork/human-gallery/full/08.jpg",
+      "save": "santhosha-artwork-08.jpg",
+      "escape": true
+    },
+    "download": "santhosha-artwork-08.jpg",
+    "magnifier": {
+      "visible": true,
+      "zoom": "2.6×"
+    },
+    "flute": {
+      "oscillatorCount": 46,
+      "message": "that’s a flute, not a stick."
+    },
+    "musicalName": {
+      "active": "true",
+      "animatedLetters": 15,
+      "oscillatorCount": 65
+    },
+    "cassettePlaybackStarted": true,
+    "cassetteGainTargetsWhileMoving": [
+      0.33599999999999997,
+      0.33599999999999997,
+      0.33599999999999997
+    ],
+    "cassette": {
+      "active": "true",
+      "tapePixels": 171,
+      "playing": 1
+    }
+  },
+  "audio": {
+    "muteButton": "false",
+    "unmutedAfterCheck": "true",
+    "volumeForCassetteCheck": "0.7"
+  },
+  "routes": [
+    {
+      "route": "/about",
+      "title": "About — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 9
+    },
+    {
+      "route": "/work",
+      "title": "Work — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 7
+    },
+    {
+      "route": "/case-studies",
+      "title": "Case studies — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 1
+    },
+    {
+      "route": "/case-studies/ai-developer-platform",
+      "title": "Building toward a modular backend for developer collaboration — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 1
+    },
+    {
+      "route": "/case-studies/incident-management",
+      "title": "Turning monitoring signals into actionable incidents — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 1
+    },
+    {
+      "route": "/human",
+      "title": "Human — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 1
+    },
+    {
+      "route": "/postcards",
+      "title": "Postcards — Santhosha Mohananda",
+      "pictureCards": 13,
+      "dottedSectionBoundaries": 1
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "documentWidth": 1366,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "documentWidth": 1280,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "documentWidth": 1024,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "documentWidth": 430,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "documentWidth": 375,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "documentWidth": 360,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "documentWidth": 320,
+      "horizontalOverflow": false
+    }
+  ],
+  "errors": []
+}

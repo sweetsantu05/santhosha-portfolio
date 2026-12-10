@@ -1,0 +1,601 @@
+{
+  "inspectedAt": "2026-12-09T12:24:16.224Z",
+  "routes": {
+    "/": {
+      "resolvedPath": "/",
+      "title": "krishna gupta",
+      "url": "https://krishnagupta.web.app/",
+      "toys": [],
+      "name": [
+        {
+          "text": "krishna gupta",
+          "rect": {
+            "x": 514,
+            "y": 310.5,
+            "width": 280.8125,
+            "height": 40
+          }
+        }
+      ],
+      "noteButtons": [
+        {
+          "label": "play my name on a flute",
+          "title": "",
+          "text": "",
+          "cls": "say-name"
+        }
+      ],
+      "audio": []
+    },
+    "/about": {
+      "resolvedPath": "/about",
+      "title": "krishna / about",
+      "url": "https://krishnagupta.web.app/about",
+      "toys": [],
+      "name": [
+        {
+          "text": "about",
+          "rect": {
+            "x": 384,
+            "y": 142.10719299316406,
+            "width": 100.8125,
+            "height": 54.078125
+          }
+        }
+      ],
+      "noteButtons": [],
+      "audio": []
+    },
+    "/work": {
+      "resolvedPath": "/work",
+      "title": "krishna / work",
+      "url": "https://krishnagupta.web.app/work",
+      "toys": [],
+      "name": [
+        {
+          "text": "work",
+          "rect": {
+            "x": 384,
+            "y": 132.303466796875,
+            "width": 672,
+            "height": 54.078125
+          }
+        }
+      ],
+      "noteButtons": [],
+      "audio": []
+    },
+    "/case-studies": {
+      "resolvedPath": "/case-studies",
+      "title": "krishna / case studies",
+      "url": "https://krishnagupta.web.app/case-studies",
+      "toys": [
+        {
+          "id": "book",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 100 72\" width=\"100\" height=\"72\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4 L92 4 C94 4 95 5 95 7 L95 66 C95 68 94 69 92 69 L4 69 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.2\"></path><path d=\"M2 3 L13 3 L13 70"
+        },
+        {
+          "id": "cassette",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 112 70\" width=\"112\" height=\"70\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3 L109 3 C111 3 112 4 112 6 L112 66 C112 68 111 69 109 69 L3 69 C1 69 0 68 0 66 L0 6 C0 4 1 3 3 3 Z\" fill=\"var(--pile-fill)\" stroke-wid"
+        },
+        {
+          "id": "camera",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 108 80\" width=\"108\" height=\"80\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M62 14 L104 14 L104 76 L62 76 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.2\"></path><path d=\"M66 20 L100 20 L100 70 L66 70 Z\" stroke-width="
+        },
+        {
+          "id": "nokia",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 46 100\" width=\"46\" height=\"100\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 4 C16 1.5 30 1.5 38 4 C42 5.3 43 9 42.6 14 L41 44 C40.6 50 41.6 56 42.4 64 L43 88 C43 93 39 96 34 96 L12 96 C7 96 3 93 3 88 L3.6 64 C4."
+        },
+        {
+          "id": "watch",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 68 78\" width=\"68\" height=\"78\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"34\" cy=\"8\" r=\"5.4\" stroke-width=\"1.3\"></circle><circle cx=\"34\" cy=\"8\" r=\"3.2\" stroke-width=\"0.6\"></circle><path d=\"M30 12.5 h8 v4.2 h-8 Z"
+        },
+        {
+          "id": "duck",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 72 62\" width=\"72\" height=\"62\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 38 Q6 59 34 60 Q62 60 64 42 Q66 30 53 30 Q44 30 40 34 Q30 28 20 30 Q8 32 8 38 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.2\"></path><path "
+        },
+        {
+          "id": "chai",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 46 60\" width=\"46\" height=\"60\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 6 L42 6 L37.6 55 C37.4 57 36.4 58 34.4 58 L11.6 58 C9.6 58 8.6 57 8.4 55 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\"></path><ellipse cx"
+        },
+        {
+          "id": "hourglass",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 56 88\" width=\"56\" height=\"88\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4 L52 4 L52 11 L4 11 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1.1\"></path><path d=\"M4 77 L52 77 L52 84 L4 84 Z\" fill=\"var(--pile-fill)\" s"
+        },
+        {
+          "id": "feather",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 62 150\" width=\"62\" height=\"150\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M31 148 C30.4 110 30.2 60 30.6 22\" stroke-width=\"1.1\"></path><path d=\"M30.5 128 C26.27 126 22.04 123 19.92 120 M30.5 128 C34.73 126 38.96 "
+        },
+        {
+          "id": "flute",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 212 16\" width=\"212\" height=\"16\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3.2 L207 3.2 C209.6 3.2 209.6 12.8 207 12.8 L3 12.8 C.6 12.8 .6 3.2 3 3.2 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1\"></path><path d=\"M"
+        },
+        {
+          "id": "nautilus",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 63 49\" width=\"63\" height=\"49\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M34.71 30.38 L34.83 31.17 L34.9 31.98 L34.9 32.81 L34.85 33.64 L34.74 34.48 L34.57 35.32 L34.34 36.16 L34.04 36.99 L33.69 37.81 L33.27 38.61"
+        },
+        {
+          "id": "magnifier",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 116 54\" width=\"116\" height=\"54\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M50 24 L58 22 L58 32 L50 30 Z\" fill=\"var(--pile-fill)\" stroke-width=\"1\"></path><path d=\"M58 23 C80 23.4 100 22.6 110 22.2 C114.6 22 115 32"
+        },
+        {
+          "id": "tripod",
+          "label": null,
+          "html": "<svg viewBox=\"0 0 70 150\" width=\"70\" height=\"150\" fill=\"none\" stroke=\"var(--pile-ink)\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M34 55 L36 55 L36.6 145 L33.4 145 Z\" fill=\"var(--pile-fill)\" stroke-width=\"0.9\"></path><path d=\"M29 53 L32.5 55 L9.5 144 L5 143 Z\" fill=\"v"
+        }
+      ],
+      "name": [
+        {
+          "text": "case studies",
+          "rect": {
+            "x": 384,
+            "y": 132.21923828125,
+            "width": 672,
+            "height": 54.078125
+          }
+        }
+      ],
+      "noteButtons": [],
+      "audio": []
+    },
+    "/case-studies/real-time-messaging": {
+      "resolvedPath": "/case-studies/real-time-messaging",
+      "title": "krishna / lost",
+      "url": "https://krishnagupta.web.app/case-studies/real-time-messaging",
+      "toys": [],
+      "name": [
+        {
+          "text": "404",
+          "rect": {
+            "x": 514,
+            "y": 303.2793884277344,
+            "width": 351,
+            "height": 40
+          }
+        }
+      ],
+      "noteButtons": [],
+      "audio": []
+    },
+    "/human": {
+      "resolvedPath": "/human",
+      "title": "krishna / human",
+      "url": "https://krishnagupta.web.app/human",
+      "toys": [],
+      "name": [
+        {
+          "text": "curiosity didn't\nkill the cat.\nit made me.",
+          "rect": {
+            "x": 384,
+            "y": 132.25856018066406,
+            "width": 672,
+            "height": 162.23435974121094
+          }
+        }
+      ],
+      "noteButtons": [
+        {
+          "label": "play the music",
+          "title": "",
+          "text": "",
+          "cls": "player-btn"
+        }
+      ],
+      "audio": [
+        {
+          "src": "https://krishnagupta.web.app/music.mp3",
+          "paused": true,
+          "duration": null
+        }
+      ]
+    },
+    "/postcards": {
+      "resolvedPath": "/postcards",
+      "title": "krishna / postcards",
+      "url": "https://krishnagupta.web.app/postcards",
+      "toys": [],
+      "name": [
+        {
+          "text": "postcards",
+          "rect": {
+            "x": 384,
+            "y": 132.1854248046875,
+            "width": 672,
+            "height": 54.078125
+          }
+        }
+      ],
+      "noteButtons": [],
+      "audio": []
+    }
+  },
+  "interactions": [
+    {
+      "toys": [
+        "book",
+        "cassette",
+        "camera",
+        "nokia",
+        "watch",
+        "duck",
+        "chai",
+        "hourglass",
+        "feather",
+        "flute",
+        "nautilus",
+        "magnifier",
+        "tripod"
+      ],
+      "audio": []
+    },
+    {
+      "id": "magnifier",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "camera",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "flute",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "cassette",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "duck",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "watch",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "hourglass",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "nokia",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "book",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "feather",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "chai",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "tripod",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    },
+    {
+      "id": "nautilus",
+      "texts": [
+        "copied",
+        "he quickly took strong ownership of the mobile app and consistently shipped features fast with great attention to detail.\nharshit rathifounding engineer, ambitio"
+      ],
+      "added": [
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "DIV.pile-flash on",
+        "DIV.pile-item pile-polaroid in",
+        "IMG.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN.",
+        "SPAN."
+      ],
+      "audio": [],
+      "screenshotName": "/"
+    }
+  ],
+  "nameControls": []
+}

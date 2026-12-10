@@ -1,0 +1,171 @@
+{
+  "entranceReloads": [
+    {
+      "reload": 1,
+      "centered": true,
+      "greeting": true,
+      "landing": {
+        "x": 384,
+        "y": 254,
+        "width": 112,
+        "height": 112
+      },
+      "routeStable": true
+    },
+    {
+      "reload": 2,
+      "centered": true,
+      "greeting": true,
+      "landing": {
+        "x": 384,
+        "y": 254,
+        "width": 112,
+        "height": 112
+      },
+      "routeStable": true
+    },
+    {
+      "reload": 3,
+      "centered": true,
+      "greeting": true,
+      "landing": {
+        "x": 384,
+        "y": 254,
+        "width": 112,
+        "height": 112
+      },
+      "routeStable": true
+    },
+    {
+      "reload": 4,
+      "centered": true,
+      "greeting": true,
+      "landing": {
+        "x": 384,
+        "y": 254,
+        "width": 112,
+        "height": 112
+      },
+      "routeStable": true
+    },
+    {
+      "reload": 5,
+      "centered": true,
+      "greeting": true,
+      "landing": {
+        "x": 384,
+        "y": 254,
+        "width": 112,
+        "height": 112
+      },
+      "routeStable": true
+    }
+  ],
+  "presence": [
+    {
+      "stage": "hidden",
+      "title": "i noticed you left.",
+      "expression": "sleepy"
+    },
+    {
+      "stage": "returned-with-programmatic-scroll",
+      "title": "Santhosha Mohananda — Software Engineer",
+      "expression": "sleepy"
+    },
+    {
+      "stage": "trusted-pointer-move",
+      "expression": "curious",
+      "dialogue": "you're back. i didn't go anywhere.",
+      "events": [
+        {
+          "type": "portfolio:avatar-wake",
+          "message": "you're back. i didn't go anywhere."
+        },
+        {
+          "type": "pointermove",
+          "trusted": true,
+          "x": 550,
+          "y": 300
+        }
+      ]
+    }
+  ],
+  "aboutPortrait": {
+    "expression": "happy",
+    "speech": "hi :)",
+    "rect": {
+      "x": 971,
+      "y": 123,
+      "width": 84,
+      "height": 84
+    }
+  },
+  "routeScene": {
+    "home": "true",
+    "aboutBeforeVisible": null,
+    "aboutAfterVisible": "true"
+  },
+  "theme": {
+    "lightToDarkMid": {
+      "theme": "dark",
+      "supported": true,
+      "animation": "theme-reveal",
+      "radius": "71.7394px",
+      "mask": "radial-gradient(circle at 1048px 27.5px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgba(0, 0, 0, 0) 71.7394px)",
+      "webkitMask": "radial-gradient(circle at 1048px 27.5px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 0px, rgba(0, 0, 0, 0) 71.7394px)"
+    },
+    "darkToLightMid": {
+      "theme": "light",
+      "animation": "theme-reveal",
+      "radius": "2097.18px",
+      "mask": "radial-gradient(circle at 1048px 27.5px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 1977.18px, rgba(0, 0, 0, 0) 2097.18px)"
+    }
+  },
+  "dimensions": {
+    "audioPlayer": {
+      "width": 672,
+      "height": 114,
+      "button": 44,
+      "disabled": true,
+      "status": "audio unavailable"
+    },
+    "home": {
+      "shell": {
+        "x": 360,
+        "y": 0,
+        "width": 720,
+        "height": 3373,
+        "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+      },
+      "nav": {
+        "x": 360,
+        "y": 0,
+        "width": 720,
+        "height": 56,
+        "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+      },
+      "hero": {
+        "x": 360,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+      },
+      "avatar": {
+        "x": 384,
+        "y": 254,
+        "width": 112,
+        "height": 112,
+        "font": "13.3333px Arial"
+      },
+      "testimonials": {
+        "x": 360,
+        "y": 2005,
+        "width": 720,
+        "height": 289,
+        "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
+      }
+    }
+  },
+  "errors": []
+}

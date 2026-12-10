@@ -39,10 +39,10 @@ try {
       await page.screenshot({ path: join(output, `${route.slice(1)}-mobile-${theme}.png`), fullPage: true })
     }
     await page.setViewportSize({ width: 1440, height: 1000 })
-    await page.goto(`${baseUrl}/about`, { waitUntil: 'networkidle' })
-    await page.getByRole('button', { name: /santoshseadam2323@gmail.com/i }).click()
+    await page.goto(baseUrl, { waitUntil: 'networkidle' })
+    await page.getByRole('button', { name: /copy email address/i }).click()
     assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'santoshseadam2323@gmail.com')
-    assert.equal(await page.locator('#copy-status').textContent(), 'copied')
+    assert.equal(await page.getByText('Email address copied').count(), 1)
     await page.goto(`${baseUrl}/work`, { waitUntil: 'networkidle' })
     const summary = page.getByRole('button', { name: /quick summary/i })
     await summary.click()

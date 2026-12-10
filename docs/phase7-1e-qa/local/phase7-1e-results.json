@@ -1,0 +1,44 @@
+{
+  "result": "passed",
+  "routes": [
+    {
+      "path": "/about",
+      "status": 200
+    },
+    {
+      "path": "/work",
+      "status": 200
+    },
+    {
+      "path": "/case-studies",
+      "status": 200
+    },
+    {
+      "path": "/human",
+      "status": 200
+    },
+    {
+      "path": "/postcards",
+      "status": 200
+    }
+  ],
+  "responsive": [
+    1920,
+    1440,
+    1366,
+    1024,
+    768,
+    430,
+    390,
+    375,
+    360,
+    320
+  ],
+  "interactions": [
+    "Instagram destination and social label",
+    "development-only preview label and manual testimonial selection",
+    "theme transition finishes in dark mode without scroll movement",
+    "postcard setup message is visitor-safe while Firebase is unconfigured"
+  ],
+  "pageErrors": []
+}

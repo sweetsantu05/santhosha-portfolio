@@ -1,5 +1,9 @@
 ﻿.site-header { position: sticky; top: 0; z-index: 20; height: 56px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 16px 0 24px; border-bottom: 1px dotted var(--grid-line); background: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(10px); }
 .identity { flex: 0 0 auto; color: var(--ink); text-decoration: none; font: italic 400 24px/1 var(--display); letter-spacing: -.24px; }
+.header-brand{display:flex;align-items:center;gap:7px;flex:0 0 auto}
+.nav-back{display:grid;place-items:center;width:24px;height:30px;padding:0;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.nav-back:hover{color:var(--ink)}
+.nav-back svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .nav-right { display: flex; align-items: center; gap: 14px; }
 .primary-nav { display: flex; align-items: center; gap: 4px; }
 .nav-link { padding: 5px 9px; border-radius: 8px; color: var(--muted); text-decoration: none; font: 400 14px/23px var(--sans); transition: color var(--duration) var(--ease), background var(--duration) var(--ease); }

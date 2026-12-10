@@ -43,3 +43,11 @@ For local emulator mode, set `VITE_USE_FIREBASE_EMULATOR=true` and retain the ex
 ## Current no-billing note (checked 2026-12-08)
 
 Firebase currently describes Spark as no-cost without payment information, and lists Cloud Firestore with daily free quota. Firestore's current published free quota is one qualifying database per project, 1 GiB stored data, 50,000 document reads/day, 20,000 writes/day, 20,000 deletes/day, and 10 GiB/month egress. On Spark, exceeding the relevant no-cost quota can shut off that product for the rest of the billing cycle; linking billing upgrades the project to Blaze. App Check is listed as no-cost, with provider-specific limits; the existing integration uses reCAPTCHA v3. Review the current [Firebase pricing plans](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans), [Firestore usage and billing](https://firebase.google.com/docs/firestore/pricing), and [App Check reCAPTCHA v3 setup](https://firebase.google.com/docs/app-check/web/recaptcha-provider) in the console before enabling anything. No service was enabled in this project and no billing account was linked.
+
+## Phase 7.1E status — 2026-12-09
+
+No .env.local, Firebase project ID, live credentials, production rules deployment, or App Check enforcement state was found in this workspace. Live mail delivery cannot be verified or enabled from this checkout. The visitor-facing setup message is generic; configuration steps remain in this document. No reference-site backend is used and no live postcard was submitted. Check the current Firebase pricing, Firestore quotas, and App Check requirements before production setup; these terms can change. See docs/LIVE_POSTCARD_CONFIGURATION_STATUS.md.
+
+## Phase 7.1F status â€” 2026-12-09
+
+No Firebase configuration or live service was added by the precision pass. Postcard delivery and the approved mailbox remain unverified against a live Firebase project; the local UI preserves an unsubmitted draft when configuration is missing. Local Firestore rules and UI emulator tests are rerun as regressions only; they do not send a real postcard. No credentials were added, no reference-site backend is called, and no deployment was performed. The paper-textured postcard presentation remains local CSS/artwork; backend setup steps above are unchanged.

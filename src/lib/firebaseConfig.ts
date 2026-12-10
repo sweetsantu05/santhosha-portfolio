@@ -6,4 +6,4 @@ export const firebaseConfig = {
 }
 
 export const firebaseConfigured = Object.values(firebaseConfig).every(value => typeof value === 'string' && value.length > 0)
-export const FIRESTORE_SETUP_MESSAGE = 'Postcard storage is not connected yet. Add the Firebase settings from docs/POSTCARD_BACKEND_SETUP.md.'
+export const FIRESTORE_SETUP_MESSAGE = 'Postcard storage is not connected yet. Please try again later.'
