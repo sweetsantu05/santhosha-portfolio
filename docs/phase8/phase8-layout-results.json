@@ -1,0 +1,287 @@
+{
+  "reference": {
+    "geometry": {
+      "header": {
+        "x": 360,
+        "y": 0,
+        "width": 720,
+        "height": 56,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      "h1": {
+        "x": 384,
+        "y": 141.921875,
+        "width": 100.8125,
+        "height": 54.078125,
+        "fontSize": "52px",
+        "lineHeight": "54.08px",
+        "marginTop": "14px",
+        "paddingTop": "0px"
+      },
+      ".page-head": {
+        "x": 360,
+        "y": 56,
+        "width": 720,
+        "height": 170,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "44px"
+      },
+      ".about-head": {
+        "x": 360,
+        "y": 56,
+        "width": 720,
+        "height": 170,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "44px"
+      },
+      ".editorial-heading": null,
+      ".editorial-breadcrumb": null,
+      ".editorial-title-row": null,
+      ".editorial-kicker": null,
+      ".editorial-portrait": null,
+      ".about-story": null,
+      ".about-story p": null,
+      ".section-divider": null,
+      ".dotted-section": null,
+      "article > p": null
+    },
+    "headingAncestors": [
+      "",
+      "page-head about-head"
+    ],
+    "headerSiblings": [
+      {
+        "tag": "SECTION",
+        "className": "page-head about-head",
+        "y": 56,
+        "height": 170
+      },
+      {
+        "tag": "DIV",
+        "className": "band",
+        "y": 226,
+        "height": 32
+      },
+      {
+        "tag": "SECTION",
+        "className": "sec about-page",
+        "y": 258,
+        "height": 582.25
+      },
+      {
+        "tag": "DIV",
+        "className": "band",
+        "y": 840.25,
+        "height": 32
+      },
+      {
+        "tag": "SECTION",
+        "className": "sec",
+        "y": 872.25,
+        "height": 268
+      },
+      {
+        "tag": "DIV",
+        "className": "band",
+        "y": 1140.25,
+        "height": 32
+      }
+    ],
+    "paragraphTops": [
+      {
+        "text": "home  /  about",
+        "y": 109.921875,
+        "fontSize": "12px",
+        "lineHeight": "18px"
+      },
+      {
+        "text": "",
+        "y": 121.66031646728516,
+        "fontSize": "15px",
+        "lineHeight": "19.5px"
+      },
+      {
+        "text": "i'm a mobile engineer, mostly working with flutter. ",
+        "y": 280,
+        "fontSize": "15px",
+        "lineHeight": "26.25px"
+      },
+      {
+        "text": "i care more about why we're building something than ",
+        "y": 346.5,
+        "fontSize": "15px",
+        "lineHeight": "26.25px"
+      },
+      {
+        "text": "my first real team was at the mtrench in 2023, where",
+        "y": 386.75,
+        "fontSize": "15px",
+        "lineHeight": "26.25px"
+      },
+      {
+        "text": "at flutter your way i was a flutter dev and, unoffic",
+        "y": 479.5,
+        "fontSize": "15px",
+        "lineHeight": "26.25px"
+      }
+    ]
+  },
+  "local": {
+    "geometry": {
+      "header": {
+        "x": 360,
+        "y": 0,
+        "width": 720,
+        "height": 56,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      "h1": {
+        "x": 384,
+        "y": 142,
+        "width": 92.984375,
+        "height": 54.078125,
+        "fontSize": "52px",
+        "lineHeight": "54.08px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      ".page-head": null,
+      ".about-head": null,
+      ".editorial-heading": {
+        "x": 384,
+        "y": 56,
+        "width": 672,
+        "height": 172,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "54px"
+      },
+      ".editorial-breadcrumb": {
+        "x": 384,
+        "y": 110,
+        "width": 672,
+        "height": 18,
+        "fontSize": "12px",
+        "lineHeight": "18px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      ".editorial-title-row": {
+        "x": 384,
+        "y": 142,
+        "width": 672,
+        "height": 86,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "14px",
+        "paddingTop": "0px"
+      },
+      ".editorial-kicker": null,
+      ".editorial-portrait": {
+        "x": 970,
+        "y": 142,
+        "width": 86,
+        "height": 86,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      ".about-story": {
+        "x": 384,
+        "y": 260,
+        "width": 672,
+        "height": 643,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "22px"
+      },
+      ".about-story p": {
+        "x": 384,
+        "y": 282,
+        "width": 672,
+        "height": 84,
+        "fontSize": "16px",
+        "lineHeight": "28px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      ".section-divider": {
+        "x": 384,
+        "y": 228,
+        "width": 672,
+        "height": 32,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "0px"
+      },
+      ".dotted-section": {
+        "x": 384,
+        "y": 260,
+        "width": 672,
+        "height": 643,
+        "fontSize": "15px",
+        "lineHeight": "24.75px",
+        "marginTop": "0px",
+        "paddingTop": "22px"
+      },
+      "article > p": null
+    },
+    "headingAncestors": [
+      "editorial-title-row",
+      "editorial-heading has-portrait"
+    ],
+    "headerSiblings": [],
+    "paragraphTops": [
+      {
+        "text": "I'm a software engineer interested in how dependable",
+        "y": 282,
+        "fontSize": "16px",
+        "lineHeight": "28px"
+      },
+      {
+        "text": "I completed my Master of Computer Applications in De",
+        "y": 383,
+        "fontSize": "16px",
+        "lineHeight": "28px"
+      },
+      {
+        "text": "I worked on REST APIs with C# and ASP.NET Core, and ",
+        "y": 512,
+        "fontSize": "16px",
+        "lineHeight": "28px"
+      },
+      {
+        "text": "I also worked with Playwright tests, monitoring-rela",
+        "y": 613,
+        "fontSize": "16px",
+        "lineHeight": "28px"
+      },
+      {
+        "text": "I try to understand the problem before choosing an i",
+        "y": 714,
+        "fontSize": "16px",
+        "lineHeight": "28px"
+      },
+      {
+        "text": "I'm now looking for a full-time software engineering",
+        "y": 815,
+        "fontSize": "16px",
+        "lineHeight": "28px"
+      }
+    ]
+  }
+}

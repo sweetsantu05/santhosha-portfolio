@@ -1,0 +1,45 @@
+{
+  "short": {
+    "partial": "h",
+    "complete": "hi :)"
+  },
+  "milestone": true,
+  "interruption": true,
+  "voice": {
+    "count": 92,
+    "pitches": [
+      189.88219999999998,
+      221.19040000000004,
+      225.66299999999998,
+      185.4096,
+      231.656284,
+      242.569428,
+      180.937,
+      237.112856,
+      198.8274,
+      207.7726,
+      194.35479999999998,
+      216.71780000000004,
+      212.24520000000004,
+      248.02599999999998,
+      203.3
+    ]
+  },
+  "mute": true,
+  "careerAnswer": true,
+  "about": true,
+  "missingVerifiedCopy": 0,
+  "inventory": {
+    "entries": 208,
+    "uniqueFixed": 100,
+    "templates": 3,
+    "expressions": 10
+  },
+  "profileEntriesReachable": 107,
+  "footerRoutes": 7,
+  "camera": true,
+  "flute": true,
+  "footerEntriesReachable": 101,
+  "sleepWake": true,
+  "errors": []
+}

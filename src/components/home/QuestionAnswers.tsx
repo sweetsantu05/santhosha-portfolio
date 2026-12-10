@@ -23,7 +23,10 @@ export default function QuestionAnswers() {
               <button className="question-button" id={`home-question-${index + 1}`} type="button" aria-expanded={isOpen} aria-controls={answerId} onClick={() => {
                 const nextIndex = isOpen ? null : index
                 setOpenIndex(nextIndex)
-                if (nextIndex !== null) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: answer, expression: 'happy' } }))
+                if (nextIndex !== null) {
+                  document.querySelector('[data-profile-avatar]')?.scrollIntoView({ behavior: 'instant', block: 'center' })
+                  window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: answer, expression: 'happy', target: 'profile' } }))
+                }
               }}>
                 <span className="question-title">{question}</span>
               </button>

@@ -1,0 +1,575 @@
+{
+  "capturedAt": "2026-12-10T05:49:48.407Z",
+  "results": [
+    {
+      "id": "about-light-390",
+      "side": "reference",
+      "status": 200,
+      "title": "krishna / about",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 56
+      },
+      "heading": {
+        "x": 0,
+        "y": 56,
+        "w": 390,
+        "h": 170
+      },
+      "h1": {
+        "x": 20,
+        "y": 156.5,
+        "w": 100.8,
+        "h": 39.5
+      },
+      "divider": {
+        "x": 0,
+        "y": 226,
+        "w": 390,
+        "h": 32
+      },
+      "portrait": {
+        "x": 274,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 20,
+        "y": 280,
+        "w": 350,
+        "h": 105
+      },
+      "scrollWidth": 390
+    },
+    {
+      "id": "about-light-390",
+      "side": "local",
+      "status": 200,
+      "title": "About — Santhosha Mohananda",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 56
+      },
+      "heading": {
+        "x": 0,
+        "y": 56,
+        "w": 390,
+        "h": 170
+      },
+      "h1": {
+        "x": 20,
+        "y": 156.3,
+        "w": 75.1,
+        "h": 43.7
+      },
+      "divider": {
+        "x": 0,
+        "y": 226,
+        "w": 390,
+        "h": 32
+      },
+      "portrait": {
+        "x": 274,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 20,
+        "y": 280,
+        "w": 350,
+        "h": 122.5
+      },
+      "scrollWidth": 390
+    },
+    {
+      "id": "about-light-768",
+      "side": "reference",
+      "status": 200,
+      "title": "krishna / about",
+      "header": {
+        "x": 24,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 24,
+        "y": 56,
+        "w": 720,
+        "h": 170
+      },
+      "h1": {
+        "x": 48,
+        "y": 141.9,
+        "w": 100.8,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 24,
+        "y": 226,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 624,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 48,
+        "y": 280,
+        "w": 672,
+        "h": 52.5
+      },
+      "scrollWidth": 768
+    },
+    {
+      "id": "about-light-768",
+      "side": "local",
+      "status": 200,
+      "title": "About — Santhosha Mohananda",
+      "header": {
+        "x": 24,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 24,
+        "y": 56,
+        "w": 720,
+        "h": 172
+      },
+      "h1": {
+        "x": 48,
+        "y": 142,
+        "w": 93,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 24,
+        "y": 228,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 634,
+        "y": 142,
+        "w": 86,
+        "h": 86
+      },
+      "story": {
+        "x": 48,
+        "y": 282,
+        "w": 672,
+        "h": 84
+      },
+      "scrollWidth": 768
+    },
+    {
+      "id": "about-light-1440",
+      "side": "reference",
+      "status": 200,
+      "title": "krishna / about",
+      "header": {
+        "x": 360,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 360,
+        "y": 56,
+        "w": 720,
+        "h": 170
+      },
+      "h1": {
+        "x": 384,
+        "y": 141.9,
+        "w": 100.8,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 360,
+        "y": 226,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 960,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 384,
+        "y": 280,
+        "w": 672,
+        "h": 52.5
+      },
+      "scrollWidth": 1440
+    },
+    {
+      "id": "about-light-1440",
+      "side": "local",
+      "status": 200,
+      "title": "About — Santhosha Mohananda",
+      "header": {
+        "x": 360,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 360,
+        "y": 56,
+        "w": 720,
+        "h": 172
+      },
+      "h1": {
+        "x": 384,
+        "y": 142,
+        "w": 93,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 360,
+        "y": 228,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 970,
+        "y": 142,
+        "w": 86,
+        "h": 86
+      },
+      "story": {
+        "x": 384,
+        "y": 282,
+        "w": 672,
+        "h": 84
+      },
+      "scrollWidth": 1440
+    },
+    {
+      "id": "about-dark-390",
+      "side": "reference",
+      "status": 200,
+      "title": "krishna / about",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 56
+      },
+      "heading": {
+        "x": 0,
+        "y": 56,
+        "w": 390,
+        "h": 170
+      },
+      "h1": {
+        "x": 20,
+        "y": 156.5,
+        "w": 100.8,
+        "h": 39.5
+      },
+      "divider": {
+        "x": 0,
+        "y": 226,
+        "w": 390,
+        "h": 32
+      },
+      "portrait": {
+        "x": 274,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 20,
+        "y": 280,
+        "w": 350,
+        "h": 105
+      },
+      "scrollWidth": 390
+    },
+    {
+      "id": "about-dark-390",
+      "side": "local",
+      "status": 200,
+      "title": "About — Santhosha Mohananda",
+      "header": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 56
+      },
+      "heading": {
+        "x": 0,
+        "y": 56,
+        "w": 390,
+        "h": 170
+      },
+      "h1": {
+        "x": 20,
+        "y": 156.3,
+        "w": 75.1,
+        "h": 43.7
+      },
+      "divider": {
+        "x": 0,
+        "y": 226,
+        "w": 390,
+        "h": 32
+      },
+      "portrait": {
+        "x": 274,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 20,
+        "y": 280,
+        "w": 350,
+        "h": 122.5
+      },
+      "scrollWidth": 390
+    },
+    {
+      "id": "about-dark-768",
+      "side": "reference",
+      "status": 200,
+      "title": "krishna / about",
+      "header": {
+        "x": 24,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 24,
+        "y": 56,
+        "w": 720,
+        "h": 170
+      },
+      "h1": {
+        "x": 48,
+        "y": 141.9,
+        "w": 100.8,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 24,
+        "y": 226,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 624,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 48,
+        "y": 280,
+        "w": 672,
+        "h": 52.5
+      },
+      "scrollWidth": 768
+    },
+    {
+      "id": "about-dark-768",
+      "side": "local",
+      "status": 200,
+      "title": "About — Santhosha Mohananda",
+      "header": {
+        "x": 24,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 24,
+        "y": 56,
+        "w": 720,
+        "h": 172
+      },
+      "h1": {
+        "x": 48,
+        "y": 142,
+        "w": 93,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 24,
+        "y": 228,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 634,
+        "y": 142,
+        "w": 86,
+        "h": 86
+      },
+      "story": {
+        "x": 48,
+        "y": 282,
+        "w": 672,
+        "h": 84
+      },
+      "scrollWidth": 768
+    },
+    {
+      "id": "about-dark-1440",
+      "side": "reference",
+      "status": 200,
+      "title": "krishna / about",
+      "header": {
+        "x": 360,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 360,
+        "y": 56,
+        "w": 720,
+        "h": 170
+      },
+      "h1": {
+        "x": 384,
+        "y": 141.9,
+        "w": 100.8,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 360,
+        "y": 226,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 960,
+        "y": 100,
+        "w": 96,
+        "h": 96
+      },
+      "story": {
+        "x": 384,
+        "y": 280,
+        "w": 672,
+        "h": 52.5
+      },
+      "scrollWidth": 1440
+    },
+    {
+      "id": "about-dark-1440",
+      "side": "local",
+      "status": 200,
+      "title": "About — Santhosha Mohananda",
+      "header": {
+        "x": 360,
+        "y": 0,
+        "w": 720,
+        "h": 56
+      },
+      "heading": {
+        "x": 360,
+        "y": 56,
+        "w": 720,
+        "h": 172
+      },
+      "h1": {
+        "x": 384,
+        "y": 142,
+        "w": 93,
+        "h": 54.1
+      },
+      "divider": {
+        "x": 360,
+        "y": 228,
+        "w": 720,
+        "h": 32
+      },
+      "portrait": {
+        "x": 970,
+        "y": 142,
+        "w": 86,
+        "h": 86
+      },
+      "story": {
+        "x": 384,
+        "y": 282,
+        "w": 672,
+        "h": 84
+      },
+      "scrollWidth": 1440
+    },
+    {
+      "id": "about-light-390",
+      "side": "diff",
+      "width": 390,
+      "height": 844,
+      "changedPixelsOver24": 59125,
+      "changedPixelRatio": 0.17962389111678212,
+      "meanAbsoluteRgbError": 18.183777899299226
+    },
+    {
+      "id": "about-light-768",
+      "side": "diff",
+      "width": 768,
+      "height": 1024,
+      "changedPixelsOver24": 116555,
+      "changedPixelRatio": 0.14820734659830728,
+      "meanAbsoluteRgbError": 16.573496500651043
+    },
+    {
+      "id": "about-light-1440",
+      "side": "diff",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 105018,
+      "changedPixelRatio": 0.08103240740740741,
+      "meanAbsoluteRgbError": 8.898313271604938
+    },
+    {
+      "id": "about-dark-390",
+      "side": "diff",
+      "width": 390,
+      "height": 844,
+      "changedPixelsOver24": 67007,
+      "changedPixelRatio": 0.2035696925507352,
+      "meanAbsoluteRgbError": 20.71416838822052
+    },
+    {
+      "id": "about-dark-768",
+      "side": "diff",
+      "width": 768,
+      "height": 1024,
+      "changedPixelsOver24": 129077,
+      "changedPixelRatio": 0.16412989298502603,
+      "meanAbsoluteRgbError": 17.830159929063583
+    },
+    {
+      "id": "about-dark-1440",
+      "side": "diff",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 116386,
+      "changedPixelRatio": 0.08980401234567902,
+      "meanAbsoluteRgbError": 9.421682355967079
+    }
+  ]
+}

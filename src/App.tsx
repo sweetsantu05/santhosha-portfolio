@@ -1,18 +1,18 @@
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
-import { useEffect } from 'react'
 import SiteLayout from './components/layout/SiteLayout'
 import HomePage from './pages/HomePage'
 import PlaceholderPage from './pages/PlaceholderPage'
-import AboutPage from './pages/AboutPage'
-import WorkPage from './pages/WorkPage'
-import CaseStudiesPage from './pages/CaseStudiesPage'
-import AiDeveloperPlatform from './pages/case-studies/AiDeveloperPlatform'
-import IncidentManagement from './pages/case-studies/IncidentManagement'
-import HumanPage from './pages/HumanPage'
-import PostcardPage from './pages/PostcardPage'
 import { SoundProvider } from './components/audio/SoundProvider'
 import EntranceOverlay from './components/layout/EntranceOverlay'
-import { useCallback, useState } from 'react'
+
+const AboutPage = lazy(() => import('./pages/AboutPage'))
+const WorkPage = lazy(() => import('./pages/WorkPage'))
+const CaseStudiesPage = lazy(() => import('./pages/CaseStudiesPage'))
+const AiDeveloperPlatform = lazy(() => import('./pages/case-studies/AiDeveloperPlatform'))
+const IncidentManagement = lazy(() => import('./pages/case-studies/IncidentManagement'))
+const HumanPage = lazy(() => import('./pages/HumanPage'))
+const PostcardPage = lazy(() => import('./pages/PostcardPage'))
 
 export default function App() {
   const location = useLocation()
@@ -25,7 +25,7 @@ export default function App() {
       setShowEntrance(false)
     }
   }, [location.pathname])
-  return <SoundProvider><div className="app-root">{showEntrance && <EntranceOverlay onComplete={finishEntrance} />}<div className="app-content"><SiteLayout><Routes>
+  return <SoundProvider><div className="app-root">{showEntrance && <EntranceOverlay onComplete={finishEntrance} />}<div className="app-content"><SiteLayout><Suspense fallback={<main className="route-loading" aria-busy="true"><span>just a moment…</span></main>}><Routes>
     <Route path="/" element={<HomePage />} />
     <Route path="/about" element={<AboutPage />} />
     <Route path="/work" element={<WorkPage />} />
@@ -36,5 +36,5 @@ export default function App() {
     <Route path="/postcards" element={<PostcardPage />} />
     <Route path="/postcard" element={<PostcardPage />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
-  </Routes></SiteLayout></div></div></SoundProvider>
+  </Routes></Suspense></SiteLayout></div></div></SoundProvider>
 }

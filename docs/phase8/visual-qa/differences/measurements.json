@@ -1,0 +1,66 @@
+{
+  "capturedAt": "2026-12-09T16:06:39.253Z",
+  "method": "Unmasked RGB absolute difference; per-pixel maximum channel > 24 marks changed. Comparison is informational and includes intentional identity/content changes.",
+  "measurements": [
+    {
+      "name": "home",
+      "reference": "../reference/home-1440x900.png",
+      "local": "../local-after/home-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 225013,
+      "changedPixelRatio": 0.17362114197530865,
+      "meanAbsoluteRgbError": 18.264227366255145
+    },
+    {
+      "name": "about",
+      "reference": "../reference/about-1440x900.png",
+      "local": "../local-after/routes/about-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 104964,
+      "changedPixelRatio": 0.08099074074074074,
+      "meanAbsoluteRgbError": 8.881215534979424
+    },
+    {
+      "name": "work",
+      "reference": "../reference/work-1440x900.png",
+      "local": "../local-after/routes/work-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 82315,
+      "changedPixelRatio": 0.06351466049382716,
+      "meanAbsoluteRgbError": 7.007912037037037
+    },
+    {
+      "name": "case-studies",
+      "reference": "../reference/case-studies-1440x900.png",
+      "local": "../local-after/routes/case-studies-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 70372,
+      "changedPixelRatio": 0.05429938271604938,
+      "meanAbsoluteRgbError": 5.9450362654320985
+    },
+    {
+      "name": "human",
+      "reference": "../reference/human-1440x900.png",
+      "local": "../local-after/routes/human-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 76582,
+      "changedPixelRatio": 0.059091049382716046,
+      "meanAbsoluteRgbError": 6.221810699588477
+    },
+    {
+      "name": "postcards",
+      "reference": "../reference/postcards-1440x900.png",
+      "local": "../local-after/routes/postcards-1440x900.png",
+      "width": 1440,
+      "height": 900,
+      "changedPixelsOver24": 48830,
+      "changedPixelRatio": 0.03767746913580247,
+      "meanAbsoluteRgbError": 4.40270524691358
+    }
+  ]
+}

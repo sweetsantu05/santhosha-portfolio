@@ -43,7 +43,7 @@ export default function HeroIntroduction() {
     const notes = [523.25, 587.33, 659.25, 783.99, 659.25, 587.33, 523.25, 587.33, 659.25, 587.33, 523.25, 392]
     sound.pause()
     sound.playFluteSequence(notes)
-    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: 'a little tune for you.', expression: 'happy', priority: 4, durationMs: 2400, kind: 'pickup' } }))
+    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: 'a little tune for you.', expression: 'musical', priority: 4, durationMs: 2400, kind: 'pickup', target: 'profile', reactionId: 'profile.music.name' } }))
     setNamePlaying(true)
     nameTimeline.current = gsap.timeline({ onComplete: () => setNamePlaying(false) })
       .to(letters, { y: -7, rotation: (index: number) => index % 2 ? 3 : -3, duration: .12, stagger: .035, ease: 'power2.out' })

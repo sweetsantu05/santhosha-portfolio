@@ -1,0 +1,237 @@
+{
+  "startedAt": "2026-12-10T15:01:27.211Z",
+  "url": "http://127.0.0.1:5173/",
+  "headedChrome": true,
+  "scenarios": [
+    {
+      "theme": "light",
+      "device": "desktop",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "runs": [
+        {
+          "reload": 1,
+          "cache": "warm",
+          "state": "done",
+          "greeting": "good to see you.",
+          "expression": "",
+          "activeFrames": 21,
+          "landingFrames": 9,
+          "portraitFadeFrames": 3,
+          "minPortraitOpacity": 0.0225,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 68
+        },
+        {
+          "reload": 2,
+          "cache": "cold",
+          "state": "done",
+          "greeting": "back again?",
+          "expression": "",
+          "activeFrames": 51,
+          "landingFrames": 22,
+          "portraitFadeFrames": 10,
+          "minPortraitOpacity": 0.0037,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 109
+        }
+      ],
+      "video": "docs/phase8/entrance/evidence/light-desktop.webm"
+    },
+    {
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": {
+        "width": 1920,
+        "height": 900
+      },
+      "runs": [
+        {
+          "reload": 1,
+          "cache": "cold",
+          "state": "done",
+          "greeting": "back again?",
+          "expression": "",
+          "activeFrames": 53,
+          "landingFrames": 16,
+          "portraitFadeFrames": 6,
+          "minPortraitOpacity": 0.0003,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 98
+        },
+        {
+          "reload": 2,
+          "cache": "warm",
+          "state": "done",
+          "greeting": "oh, hello.",
+          "expression": "",
+          "activeFrames": 64,
+          "landingFrames": 21,
+          "portraitFadeFrames": 8,
+          "minPortraitOpacity": 0.0008,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 135
+        }
+      ],
+      "video": "docs/phase8/entrance/evidence/dark-desktop.webm"
+    },
+    {
+      "theme": "light",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "runs": [
+        {
+          "reload": 1,
+          "cache": "warm",
+          "state": "done",
+          "greeting": "oh, hello.",
+          "expression": "",
+          "activeFrames": 79,
+          "landingFrames": 24,
+          "portraitFadeFrames": 11,
+          "minPortraitOpacity": 0.0037,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 119
+        },
+        {
+          "reload": 2,
+          "cache": "cold",
+          "state": "done",
+          "greeting": "hey there.",
+          "expression": "",
+          "activeFrames": 79,
+          "landingFrames": 26,
+          "portraitFadeFrames": 11,
+          "minPortraitOpacity": 0.0001,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 151
+        }
+      ],
+      "video": "docs/phase8/entrance/evidence/light-mobile.webm"
+    },
+    {
+      "theme": "dark",
+      "device": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "runs": [
+        {
+          "reload": 1,
+          "cache": "cold",
+          "state": "done",
+          "greeting": "good to see you.",
+          "expression": "",
+          "activeFrames": 82,
+          "landingFrames": 25,
+          "portraitFadeFrames": 11,
+          "minPortraitOpacity": 0.0008,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 127
+        },
+        {
+          "reload": 2,
+          "cache": "warm",
+          "state": "done",
+          "greeting": "back again?",
+          "expression": "",
+          "activeFrames": 79,
+          "landingFrames": 25,
+          "portraitFadeFrames": 10,
+          "minPortraitOpacity": 0.0008,
+          "minBackdropAtLanding": 0,
+          "minAppAtLanding": 1,
+          "blankFrames": 0,
+          "lateRevealFrames": 0,
+          "portraitFadeFailures": 0,
+          "appOpacityDipsAfterReveal": 0,
+          "blurredHandoffFrames": 0,
+          "postHandoffVisible": true,
+          "imagesReady": true,
+          "sampleCount": 151
+        }
+      ],
+      "video": "docs/phase8/entrance/evidence/dark-mobile.webm"
+    }
+  ],
+  "reducedMotion": {
+    "entranceStage": "unset",
+    "overlayPresent": false,
+    "appOpacity": "1",
+    "targetOpacity": "1"
+  },
+  "uniqueGreetingCount": 4,
+  "greetings": [
+    "good to see you.",
+    "back again?",
+    "back again?",
+    "oh, hello.",
+    "oh, hello.",
+    "hey there.",
+    "good to see you.",
+    "back again?"
+  ],
+  "failures": []
+}

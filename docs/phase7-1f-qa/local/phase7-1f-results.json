@@ -90,12 +90,23 @@
       ]
     }
   ],
+  "routePresence": {
+    "hiddenTitle": "i noticed you left.",
+    "aboutExpression": "sleepy",
+    "footerExpression": "sleepy",
+    "sleepingFlag": "true",
+    "woken": {
+      "aboutExpression": "curious",
+      "footerExpression": "curious",
+      "sleepingFlag": null
+    }
+  },
   "aboutPortrait": {
     "expression": "happy",
     "speech": "hi :)",
     "rect": {
       "x": 971,
-      "y": 123,
+      "y": 143,
       "width": 84,
       "height": 84
     }
@@ -117,8 +128,8 @@
     "darkToLightMid": {
       "theme": "light",
       "animation": "theme-reveal",
-      "radius": "2097.18px",
-      "mask": "radial-gradient(circle at 1048px 27.5px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 1977.18px, rgba(0, 0, 0, 0) 2097.18px)"
+      "radius": "2212.06px",
+      "mask": "radial-gradient(circle at 1048px 27.5px, rgb(0, 0, 0) 0px, rgb(0, 0, 0) 2092.06px, rgba(0, 0, 0, 0) 2212.06px)"
     }
   },
   "dimensions": {
@@ -134,7 +145,7 @@
         "x": 360,
         "y": 0,
         "width": 720,
-        "height": 3373,
+        "height": 3244,
         "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"
       },
       "nav": {
@@ -160,7 +171,7 @@
       },
       "testimonials": {
         "x": 360,
-        "y": 2005,
+        "y": 1935,
         "width": 720,
         "height": 289,
         "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif"

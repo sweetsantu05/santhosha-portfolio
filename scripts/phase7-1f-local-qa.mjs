@@ -9,7 +9,7 @@ const browser = await chromium.launch({ headless: true, executablePath: process.
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, recordVideo: { dir: out, size: { width: 1440, height: 900 } } })
 const errors = []
 page.on('pageerror', error => errors.push(error.message))
-const result = { entranceReloads: [], presence: [], aboutPortrait: {}, routeScene: {}, theme: {}, dimensions: {}, errors }
+const result = { entranceReloads: [], presence: [], routePresence: {}, aboutPortrait: {}, routeScene: {}, theme: {}, dimensions: {}, errors }
 try {
   await page.addInitScript(() => localStorage.setItem('santhosha-theme', 'light'))
   for (let reload = 0; reload < 5; reload++) {
@@ -51,12 +51,35 @@ try {
 
   await page.goto(`${base}/about`, { waitUntil: 'domcontentloaded' })
   const aboutAvatar = page.locator('.editorial-portrait [data-profile-avatar]')
+  await aboutAvatar.waitFor({ state: 'visible' })
   assert.equal(await aboutAvatar.count(), 1)
   await aboutAvatar.click()
   await page.waitForTimeout(100)
   result.aboutPortrait = { expression: await aboutAvatar.getAttribute('data-expression'), speech: await page.locator('.editorial-portrait .avatar-speech').innerText().catch(() => ''), rect: await aboutAvatar.boundingBox() }
   assert(['happy', 'curious', 'surprised', 'sleepy'].includes(result.aboutPortrait.expression), 'About portrait click should trigger an expression')
   await page.screenshot({ path: `${out}/about-portrait-interaction.png` })
+  await page.evaluate(() => {
+    let visibility = 'hidden'
+    Object.defineProperty(document, 'visibilityState', { configurable: true, get: () => visibility })
+    Object.defineProperty(document, 'hidden', { configurable: true, get: () => visibility === 'hidden' })
+    window.__phase71fVisibility = next => { visibility = next; document.dispatchEvent(new Event('visibilitychange')) }
+    window.__phase71fVisibility('hidden')
+  })
+  await page.waitForTimeout(80)
+  const hiddenTitle = await page.title()
+  await page.evaluate(() => window.__phase71fVisibility('visible'))
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  await page.locator('.pile-character').waitFor({ state: 'visible' })
+  result.routePresence = { hiddenTitle, aboutExpression: await aboutAvatar.getAttribute('data-expression'), footerExpression: await page.locator('.pile-character').getAttribute('data-expression'), sleepingFlag: await page.locator('html').getAttribute('data-avatar-sleep') }
+  assert.equal(result.routePresence.hiddenTitle, 'i noticed you left.')
+  assert.equal(result.routePresence.aboutExpression, 'sleepy')
+  assert.equal(result.routePresence.footerExpression, 'sleepy', 'A lazy-mounted footer character should inherit the sleeping state')
+  await page.mouse.move(550, 300)
+  await page.waitForTimeout(650)
+  result.routePresence.woken = { aboutExpression: await aboutAvatar.getAttribute('data-expression'), footerExpression: await page.locator('.pile-character').getAttribute('data-expression'), sleepingFlag: await page.locator('html').getAttribute('data-avatar-sleep') }
+  assert.notEqual(result.routePresence.woken.aboutExpression, 'sleepy')
+  assert.notEqual(result.routePresence.woken.footerExpression, 'sleepy')
+  assert.equal(result.routePresence.woken.sleepingFlag, null)
 
   await page.goto(`${base}/human`, { waitUntil: 'domcontentloaded' })
   assert.doesNotMatch(await page.locator('.human-player-wrap').innerText(), /license|reference track|redistribution/i)
@@ -85,13 +108,17 @@ try {
 
   await page.goto(base, { waitUntil: 'domcontentloaded' })
   await page.locator('.entrance-overlay').waitFor({ state: 'detached', timeout: 8000 })
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  await page.locator('.pile-stage').waitFor({ state: 'attached' })
   await page.locator('.pile-stage').scrollIntoViewIfNeeded()
   await page.waitForTimeout(300)
   const homeDrop = await page.locator('.pile-stage').getAttribute('data-drop-started')
   assert.equal(homeDrop, 'true', 'Home toy scene should start when visible')
   await page.goto(`${base}/about`, { waitUntil: 'domcontentloaded' })
-  const beforeAboutDrop = await page.locator('.pile-stage').getAttribute('data-drop-started')
+  const beforeAboutDrop = await page.locator('.pile-stage').count() ? await page.locator('.pile-stage').getAttribute('data-drop-started') : null
   assert.equal(beforeAboutDrop, null, 'A new route should begin with an unstarted toy scene')
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight))
+  await page.locator('.pile-stage').waitFor({ state: 'attached' })
   await page.locator('.pile-stage').scrollIntoViewIfNeeded()
   await page.waitForTimeout(300)
   const aboutDrop = await page.locator('.pile-stage').getAttribute('data-drop-started')

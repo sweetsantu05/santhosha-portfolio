@@ -198,6 +198,7 @@ try {
   await page.getByRole('button', { name: 'Copy email address' }).click()
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'santoshseadam2323@gmail.com', 'Email copy button copied the wrong address')
 
+  await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }))
   const pileItem = page.locator('.pile-object').first()
   await pileItem.scrollIntoViewIfNeeded()
   const itemBefore = await pileItem.boundingBox()

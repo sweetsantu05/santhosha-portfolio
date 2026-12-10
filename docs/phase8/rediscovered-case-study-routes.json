@@ -1,0 +1,45 @@
+{
+  "capturedAt": "2026-12-10T05:40:11.376Z",
+  "routes": [
+    {
+      "path": "/case-ambitio-chat",
+      "status": 200,
+      "url": "https://krishnagupta.web.app/case-ambitio-chat",
+      "title": "krishna / case study - real-time messaging at ambitio",
+      "headings": [
+        "real-time messagingthat stays correct.",
+        "overview",
+        "constraints",
+        "loading old messages",
+        "sending",
+        "the same message, three times",
+        "reconnecting on ios",
+        "edits, deletes and reactions",
+        "outcome",
+        "what's next"
+      ],
+      "intro": "case studies  /  ambitio\n\nreal-time messaging\nthat stays correct.\n\nhow i built the chat in the ambitio app so it stays in sync across devices and on bad networks, for 2,000+ active users.\n\nrole\nmobile engineer\nwhere\nambitio\nstack\nflutter, socket.io, riverpod\nlive on\nplay ↗   app store ↗\noverview\n\ni built the chat in the ambitio app. students and counselors use it to talk for months, so some threads have thousands of messages, and most people are on indian mobile networks that drop all the time.\n\ngetting messages to send and show up was quick. most of my time went into keeping the chat correct when the network wasn't: the same message showing up three times, messages missing after the phone was locked for a minute, or old history loading into the wrong spot.\n\nthe chat in the app today: a thread with a call, photos and a task in it, replies and files, and what you get when you hold a message. tap one to look closer.\nconstraints\nlong threads\na few thousand messages in some threads, and growing. loading all of it was never an option.\nlive feed\nnew messages keep coming in while someone is scrolling back through old ones.\nduplicates\none message can come back from my local copy, from the socket, and from a refetch after reconnecting.\nios\nit pauses the socket whenever the app goes to the background or the network changes.\nloading old messages\n\nthe chat opens on the newest messages and loads older ones a page at a time as you scroll up. most people never scroll past yesterday, so most threads cost almost nothing to open.\n\neach request for older messages asks for what came before a s"
+    },
+    {
+      "path": "/case-ambitio-calls",
+      "status": 200,
+      "url": "https://krishnagupta.web.app/case-ambitio-calls",
+      "title": "krishna / case study - in-app voice calls at ambitio",
+      "headings": [
+        "voice calls thatconnect anyway.",
+        "overview",
+        "constraints",
+        "how it fits together",
+        "the 10-second grace window",
+        "saying when a call is rough",
+        "two phones, two ringers",
+        "the silence before audio",
+        "getting play to let it ring",
+        "answering when the app is asleep",
+        "no stuck calls",
+        "making it debuggable"
+      ],
+      "intro": "case studies  /  ambitio\n\nvoice calls that\nconnect anyway.\n\nhow i built voice calls in the ambitio app with agora, so they ring on locked phones and hold up on bad networks, for 2,000+ active users.\n\nrole\nmobile engineer\nwhere\nambitio\nstack\nflutter, agora, pushkit/callkit, fcm\nlive on\nplay ↗   app store ↗\noverview\n\ni built voice calls in the ambitio app, so students and counselors can call each other without leaving it. the audio runs on agora, the signaling goes over a socket, and the ringing on a locked phone is done natively on ios and android.\n\na call between two people with good signal was the easy part. almost all the work was calls in lifts and trains, locked phones, and ios and android wanting completely different things before a phone will ring. if a call drops on the first bad patch of network, people stop trusting it and go back to their normal dialer.\n\ncalls in the app today: the call history, one call’s details, and a call showing up in the chat thread. tap one to look closer.\nconstraints\ntransport\naudio and call quality come from agora, wrapped in our own calling service.\nnetwork\nconnections switch from wifi to data and drop mid-call, then often come back a few seconds later.\nringing\nthe phone has to ring when it's locked or the app is closed, and ios and android do that in completely different ways.\nlifecycle\na call has to survive the app going to the background, getting killed and coming back, without getting stuck.\nhow it fits together\n\none dart notifier holds the call as a state machine: idle · initiating · ringing · connecting · connected · reconnecting ·"
+    }
+  ]
+}

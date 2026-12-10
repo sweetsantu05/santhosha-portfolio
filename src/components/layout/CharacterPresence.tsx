@@ -19,6 +19,7 @@ export default function CharacterPresence() {
         hiddenAt = Date.now()
         if (document.title !== 'i noticed you left.') routeTitle.current = document.title
         document.title = 'i noticed you left.'
+        document.documentElement.dataset.avatarSleep = 'true'
         waitingForInteraction = true
         window.dispatchEvent(new Event('portfolio:avatar-sleep'))
         return
@@ -31,11 +32,12 @@ export default function CharacterPresence() {
       // a stationary pointer emits no pointermove at all, so trust the event rather than its delta.
       if (event.type === 'keydown' && !['Tab', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Home', 'End', 'PageUp', 'PageDown', 'Enter', ' '].includes((event as KeyboardEvent).key)) return
       waitingForInteraction = false
+      delete document.documentElement.dataset.avatarSleep
       const awayFor = hiddenAt ? Date.now() - hiddenAt : 0
       const message = event.type === 'click' || event.type === 'pointerdown' || event.type === 'keydown'
         ? "i wasn't sleeping. i was thinking."
         : "you're back. i didn't go anywhere."
-      window.dispatchEvent(new CustomEvent('portfolio:avatar-wake', { detail: { message, awayFor, source: event.type } }))
+      window.dispatchEvent(new CustomEvent('portfolio:avatar-wake', { detail: { message, awayFor, source: event.type, target: 'visible' } }))
       hiddenAt = 0
     }
     document.addEventListener('visibilitychange', onVisibility)

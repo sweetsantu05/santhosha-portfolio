@@ -15,12 +15,12 @@
       "phoneLineObserved": true,
       "impactEvents": [
         {
-          "message": "that phone is heavier than it looks.",
+          "message": "ow, that’s a whole book.",
           "expression": "surprised",
-          "priority": 3,
-          "durationMs": 2400,
+          "priority": 2,
+          "durationMs": 2200,
           "kind": "impact",
-          "impact": 12.526228838625652,
+          "impact": 2.0900917250431665,
           "direction": 1
         },
         {
@@ -29,16 +29,7 @@
           "priority": 3,
           "durationMs": 2400,
           "kind": "impact",
-          "impact": 2.4262930279662926,
-          "direction": 1
-        },
-        {
-          "message": "that phone is heavier than it looks.",
-          "expression": "surprised",
-          "priority": 3,
-          "durationMs": 2400,
-          "kind": "impact",
-          "impact": 2.8492592305809135,
+          "impact": 16.68848458596656,
           "direction": 1
         }
       ]
@@ -49,15 +40,15 @@
       "pair": [
         {
           "id": "book",
-          "x": 40.19,
-          "y": 362.07,
-          "angle": 0.0016
+          "x": 59.4,
+          "y": 353.59,
+          "angle": -0.0024
         },
         {
           "id": "flute",
-          "x": 77.26,
-          "y": 332.03,
-          "angle": 0.0233
+          "x": 86.23,
+          "y": 383.73,
+          "angle": -0.0001
         }
       ]
     },
@@ -65,100 +56,100 @@
       "case": "right boundary prevents stage escape",
       "passed": true,
       "physics": {
-        "x": 618.6,
-        "y": 195.53
+        "x": 707.98,
+        "y": 305.5
       }
     },
     {
       "case": "left boundary prevents stage escape",
       "passed": true,
       "physics": {
-        "x": 79.83,
-        "y": 256.44
+        "x": 8.27,
+        "y": 229.83
       }
     },
     {
       "case": "13-body fall, physics drag/release, tidy, bounded stage",
       "passed": true,
-      "startY": -57.92,
-      "thrownY": 295.71,
+      "startY": -19.7,
+      "thrownY": 100.49,
       "settled": [
         {
           "id": "book",
-          "x": 421.77,
-          "y": 360.16,
-          "sleeping": "true"
+          "x": 510.04,
+          "y": 335.03,
+          "sleeping": "false"
         },
         {
           "id": "cassette",
-          "x": 132.72,
-          "y": 312.96,
+          "x": 138.51,
+          "y": 299.02,
           "sleeping": "true"
         },
         {
           "id": "camera",
-          "x": 260.4,
-          "y": 359.39,
+          "x": 259.3,
+          "y": 359.4,
           "sleeping": "true"
         },
         {
           "id": "nokia",
-          "x": 368.32,
-          "y": 352.09,
-          "sleeping": "true"
+          "x": 411.88,
+          "y": 354.74,
+          "sleeping": "false"
         },
         {
           "id": "watch",
-          "x": 118.36,
-          "y": 363.53,
+          "x": 134.34,
+          "y": 363.6,
           "sleeping": "true"
         },
         {
           "id": "duck",
-          "x": 25.96,
-          "y": 373.63,
+          "x": 31.09,
+          "y": 373.28,
           "sleeping": "true"
         },
         {
           "id": "chai",
-          "x": 488.64,
-          "y": 371.62,
+          "x": 459.28,
+          "y": 366.57,
           "sleeping": "true"
         },
         {
           "id": "hourglass",
-          "x": 333.18,
-          "y": 357.03,
-          "sleeping": "true"
+          "x": 349.26,
+          "y": 355.73,
+          "sleeping": "false"
         },
         {
           "id": "feather",
-          "x": 176.84,
-          "y": 363.79,
+          "x": 186.7,
+          "y": 339.23,
           "sleeping": "true"
         },
         {
           "id": "flute",
-          "x": 237.52,
-          "y": 322.91,
+          "x": 256.19,
+          "y": 314.98,
           "sleeping": "true"
         },
         {
           "id": "nautilus",
-          "x": 36.6,
-          "y": 344.9,
+          "x": 42.67,
+          "y": 345.41,
           "sleeping": "true"
         },
         {
           "id": "magnifier",
-          "x": 348.05,
-          "y": 314.18,
-          "sleeping": "true"
+          "x": 380.64,
+          "y": 337.8,
+          "sleeping": "false"
         },
         {
           "id": "tripod",
-          "x": 73.29,
-          "y": 339.68,
+          "x": 79.33,
+          "y": 339.7,
           "sleeping": "true"
         }
       ]

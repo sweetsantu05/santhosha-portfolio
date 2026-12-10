@@ -1,0 +1,5 @@
+# Theme transition comparison
+
+Local theme tokens are in `src/styles/tokens.css`. `src/styles/global.css` registers the `--theme-radius` custom property and applies a feathered radial mask to the new View Transition snapshot. Prior verification and intermediate-frame captures are in `docs/THEME_RADIAL_TRANSITION_VERIFICATION.md` and `docs/phase7-1f-qa/local/`.
+
+The resumed Phase 8 Playwright probe replayed light→dark and dark→light once on `/human` at 1440×900, saving local intermediate screenshots at 180ms and 360ms in `docs/phase7-1f-qa/local/`. Both directions used the View Transition API and the `theme-reveal` animation; at 180ms the first reveal radius was about 91px, and the reverse reveal's expanded radius was about 1,832px from an origin near (1048, 28). This confirms the local transition runs in both directions. It is not a frame-matched reference comparison. Rapid switching and preservation of active toy positions, audio, form content, gallery state, route and scroll location remain unverified. Static light/dark route comparison remains separate; no competing theme provider was added.

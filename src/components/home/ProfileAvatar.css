@@ -18,7 +18,21 @@
 .profile-avatar[data-expression='happy'] .me-mouth-rest,.profile-avatar[data-expression='surprised'] .me-mouth-rest { opacity: 0; }
 .profile-avatar[data-expression='happy'] .me-mouth-smile,.profile-avatar[data-expression='surprised'] .me-mouth-o { opacity: 1; }
 .profile-avatar[data-expression='happy'] .me-blush { opacity: .65; }
+.profile-avatar[data-expression='closed-eye-smile'] .me-mouth-rest { opacity: 0; }
+.profile-avatar[data-expression='closed-eye-smile'] .me-mouth-smile { opacity: 1; }
+.profile-avatar[data-expression='closed-eye-smile'] .me-blush { opacity: .55; }
+.profile-avatar[data-expression='closed-eye-smile'] .me-eyelid { opacity: 1; }
+.profile-avatar[data-expression='closed-eye-smile'] .me-pupil { opacity: 0; }
+.profile-avatar[data-expression='surprised'] .avatar-brow { transform: translateY(-1px); }
 .profile-avatar[data-expression='curious'] .avatar-brow-right { transform: translateY(-1px); }
+.profile-avatar[data-expression='annoyed'] .avatar-brow { transform: translateY(1px); }
+.profile-avatar[data-expression='concerned'] .avatar-brow-left { transform: translateY(-1px) rotate(-3deg); }
+.profile-avatar[data-expression='confused'] .avatar-brow-left { transform: translateY(-1px); }
+.profile-avatar[data-expression='confused'] .avatar-brow-right { transform: translateY(1px); }
+.profile-avatar[data-expression='confused'] .me-eyelid { opacity: .35; }
+.profile-avatar[data-expression='musical'] .avatar-art { animation: avatar-music-bob 420ms ease-in-out 2 alternate; }
+.profile-avatar[data-expression='annoyed'] .me-mouth-rest { opacity: 0; }
+.profile-avatar[data-expression='annoyed'] .me-mouth-smile { opacity: 1; transform-box: fill-box; transform-origin: center; transform: scaleY(-1); }
 .profile-avatar[data-expression='sleepy'] .avatar-face-overlay { opacity: 1; }
 .profile-avatar[data-expression='sleepy'] .me-eyelid { opacity: 1; }
 .profile-avatar[data-expression='sleepy'] .me-pupil { opacity: 0; }
@@ -26,9 +40,17 @@
 .avatar-sleep-z span { position: absolute; top: -9px; right: -8px; font-size: 9px; }
 .profile-avatar[data-expression='sleepy'] .avatar-sleep-z { animation: sleep-z 1.3s ease-in-out infinite; }
 @keyframes sleep-z { 0%,100% { opacity: 0; transform: translateY(5px) scale(.8); } 30%,72% { opacity: .7; transform: translateY(0) scale(1); } }
+@keyframes avatar-music-bob { from { rotate: -1.5deg; translate: 0 0; } to { rotate: 1.5deg; translate: 0 -2px; } }
 .profile-avatar:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
 .avatar-speech { position: absolute; z-index: 4; top: -46px; left: 124px; width: max-content; max-width: min(210px,calc(100vw - 160px)); padding: 5px 12px 6px; border: 1px solid var(--ink); border-radius: 16px 16px 16px 4px; background: var(--paper); color: var(--ink); box-shadow: 0 1px 2px #0002; font: 400 15px/19.5px var(--handwriting); white-space: normal; pointer-events: none; animation: avatar-note-in 180ms ease-out both; }
 @keyframes avatar-note-in { from { opacity: 0; transform: translateY(3px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+.avatar-speech[data-speech-phase='exit'],.pile-speech[data-speech-phase='exit'] { opacity: 0; transition: opacity 180ms ease; }
+.avatar-speech,.pile-speech { min-width: 1ch; overflow-wrap: anywhere; }
+.avatar-speech { box-shadow: none; border-radius: 16px 16px 4px; transform: rotate(2deg); }
+[data-character-instance][data-blush='true'] .me-blush,.pile-character[data-blush='true'] .me-blush { opacity: .65; }
+.profile-avatar[data-mouth='smile'] .me-mouth-rest,.pile-character[data-mouth='smile'] .me-mouth-rest { opacity: 0; }
+.profile-avatar[data-mouth='smile'] .me-mouth-smile,.pile-character[data-mouth='smile'] .me-mouth-smile { opacity: 1; }
+.pile-speech { box-shadow: none; font-size: 15px; line-height: 19.5px; padding: 5px 12px 6px; border-radius: 18px 18px 5px; transform: rotate(-3deg); }
 :root[data-theme='dark'] .profile-avatar { background: #111; border-color: #292929; }
 :root[data-theme='dark'] .me-pupil { fill: #ededed; }
 :root[data-theme='dark'] .me-eyelid { stroke: #ededed; }

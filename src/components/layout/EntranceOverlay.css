@@ -1,5 +1,6 @@
-.entrance-overlay { position: fixed; z-index: 1000; inset: 0; overflow: hidden; background: var(--paper); }
-.entrance-portrait { position: fixed; z-index: 1001; top: 50%; left: 50%; width: 200px; height: 200px; overflow: hidden; border: 1px solid var(--line); border-radius: 36px; background: var(--paper); transform: translate(-50%,-50%); will-change: transform,width,height,border-radius,opacity; }
+.entrance-overlay { position: fixed; z-index: 1000; inset: 0; overflow: hidden; pointer-events: none; }
+.entrance-backdrop { position: fixed; z-index: 0; inset: 0; background: var(--paper); will-change: opacity; }
+.entrance-portrait { position: fixed; z-index: 1; top: 50%; left: 50%; width: 200px; height: 200px; overflow: hidden; border: 1px solid var(--line); border-radius: 36px; background: var(--paper); transform: translate(-50%,-50%); will-change: transform,width,height,border-radius,opacity; }
 .entrance-avatar-art,.entrance-avatar-base,.entrance-avatar-brow,.entrance-face-overlay { position: absolute; inset: 0; width: 100%; height: 100%; }
 .entrance-avatar-art { inset: auto; left: -36.5%; top: -8%; width: 173%; height: 173%; }
 .entrance-avatar-base,.entrance-avatar-brow { display: block; object-fit: contain; user-select: none; pointer-events: none; }
@@ -13,10 +14,17 @@
 .entrance-face-overlay .me-mouth-o { fill: var(--ink); stroke: none; opacity: 0; }
 .entrance-face-overlay .me-mouth-smile { stroke-width: 12px; opacity: 0; }
 .entrance-face-overlay .me-eyelid { fill: none; stroke: var(--ink); stroke-width: 14px; stroke-linecap: round; opacity: 0; }
-.entrance-face-overlay .me-mouth-rest { opacity: 0; }
-.entrance-face-overlay .me-mouth-smile { opacity: 1; }
-.entrance-face-overlay .me-blush { opacity: .55; }
-.entrance-greeting { position: fixed; z-index: 1002; top: calc(50% - 94px); left: calc(50% + 77px); padding: 7px 15px 8px; border: 1px solid var(--ink); border-radius: 18px 18px 18px 5px; background: var(--paper); color: var(--ink); font: 400 17px/1.15 var(--handwriting); white-space: nowrap; opacity: 0; visibility: hidden; }
+.entrance-face-overlay .me-mouth-rest { opacity: 1; }
+.entrance-face-overlay .me-mouth-smile { opacity: 0; }
+.entrance-face-overlay .me-blush { opacity: 0; }
+.entrance-portrait[data-expression='happy'] .me-mouth-rest,.entrance-portrait[data-expression='surprised'] .me-mouth-rest { opacity: 0; }
+.entrance-portrait[data-expression='happy'] .me-mouth-smile,.entrance-portrait[data-expression='closed-eye-smile'] .me-mouth-smile,.entrance-portrait[data-expression='surprised'] .me-mouth-o { opacity: 1; }
+.entrance-portrait[data-expression='happy'] .me-blush,.entrance-portrait[data-expression='closed-eye-smile'] .me-blush { opacity: .55; }
+.entrance-portrait[data-expression='curious'] .entrance-avatar-brow-right { transform: translateY(-1px); }
+.entrance-portrait[data-expression='surprised'] .entrance-avatar-brow { transform: translateY(-1px); }
+.entrance-portrait[data-expression='closed-eye-smile'] .me-eyelid { opacity: 1; }
+.entrance-portrait[data-expression='closed-eye-smile'] .me-pupil { opacity: 0; }
+.entrance-greeting { position: fixed; z-index: 2; top: calc(50% - 94px); left: calc(50% + 77px); max-width: min(240px,calc(100vw - 32px)); padding: 7px 15px 8px; border: 1px solid var(--ink); border-radius: 18px 18px 18px 5px; background: var(--paper); color: var(--ink); font: 400 17px/1.15 var(--handwriting); white-space: nowrap; opacity: 0; visibility: hidden; }
 :root[data-theme='dark'] .entrance-face-overlay .me-pupil { fill: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth { stroke: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth-o { fill: #ededed; }
@@ -24,3 +32,4 @@
 :root[data-entrance='pending'] .app-content,:root[data-entrance='active'] .app-content { visibility: hidden; opacity: 0; }
 :root[data-entrance='active'] .app-content { visibility: visible; opacity: 0; filter: blur(7px); }
 @media (prefers-reduced-motion: reduce) { .entrance-overlay { display: none; } }
+@media (max-width: 560px) { .entrance-greeting { top: calc(50% - 112px); left: max(16px,calc(50% - 128px)); } }

@@ -1,0 +1,648 @@
+{
+  "capturedAt": "2026-12-10T05:39:13.047Z",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "krishna gupta"
+    },
+    {
+      "path": "/about",
+      "status": 200,
+      "title": "krishna / about"
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "title": "krishna / work"
+    },
+    {
+      "path": "/case-studies",
+      "status": 200,
+      "title": "krishna / case studies"
+    },
+    {
+      "path": "/human",
+      "status": 200,
+      "title": "krishna / human"
+    },
+    {
+      "path": "/postcards",
+      "status": 200,
+      "title": "krishna / postcards"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/"
+    },
+    {
+      "path": "/about.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/about"
+    },
+    {
+      "path": "/work.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/work"
+    },
+    {
+      "path": "/case-studies.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/case-studies"
+    },
+    {
+      "path": "/human.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/human"
+    },
+    {
+      "path": "/postcards.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/postcards"
+    },
+    {
+      "path": "/resume.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/resume"
+    },
+    {
+      "path": "/case-ambitio-chat.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/case-ambitio-chat"
+    },
+    {
+      "path": "/case-ambitio-calls.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/case-ambitio-calls"
+    },
+    {
+      "path": "/postcards.html?stamp=06",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/postcards?stamp=06"
+    },
+    {
+      "path": "/postcards.html?stamp=24",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/postcards?stamp=24"
+    },
+    {
+      "path": "/postcards.html?stamp=22",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/postcards?stamp=22"
+    },
+    {
+      "path": "/postcards.html?stamp=27",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/postcards?stamp=27"
+    },
+    {
+      "path": "/v1/",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/v1/"
+    },
+    {
+      "path": "/index.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/"
+    },
+    {
+      "path": "/projects.html",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/projects"
+    },
+    {
+      "path": "/human",
+      "status": 200,
+      "discoveredBy": "internal-link",
+      "url": "https://krishnagupta.web.app/human"
+    }
+  ],
+  "links": [
+    {
+      "href": "https://krishnagupta.web.app/#top",
+      "text": "k.",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "about",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "case studies",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "human.",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/postcards.html",
+      "text": "send me a postcard",
+      "source": "/"
+    },
+    {
+      "href": "https://ambitio.club/",
+      "text": "ambitio",
+      "source": "/"
+    },
+    {
+      "href": "https://linkedin.com/in/ikrishnag",
+      "text": "linkedin",
+      "source": "/"
+    },
+    {
+      "href": "https://github.com/ikrishnag",
+      "text": "github",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/resume.html",
+      "text": "resume",
+      "source": "/"
+    },
+    {
+      "href": "https://instagram.com/heykrishnagupta",
+      "text": "instagram",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "more about me",
+      "source": "/"
+    },
+    {
+      "href": "https://ambitio.club/",
+      "text": "ambitio",
+      "source": "/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app",
+      "text": "play store",
+      "source": "/"
+    },
+    {
+      "href": "https://apps.apple.com/in/app/ambitio/id6744845723",
+      "text": "app store",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-chat.html",
+      "text": "case study real-time messaging how chat stays correct on flaky networks & an os that keeps",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-calls.html",
+      "text": "case study voice calls connecting calls on bad networks, and the play store fight",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "all case studies",
+      "source": "/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.nestafar.partner",
+      "text": "play store",
+      "source": "/"
+    },
+    {
+      "href": "https://apps.apple.com/in/app/nestafar-partner/id6502893676",
+      "text": "app store",
+      "source": "/"
+    },
+    {
+      "href": "https://www.flutteryourway.com/",
+      "text": "flutteryourway.com",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "all my work",
+      "source": "/"
+    },
+    {
+      "href": "https://linkedin.com/in/ikrishnag",
+      "text": "full words on linkedin",
+      "source": "/"
+    },
+    {
+      "href": "mailto:e.krishnagupta@gmail.com",
+      "text": "e.krishnagupta@gmail.com",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/postcards.html?stamp=06",
+      "text": "",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/postcards.html?stamp=24",
+      "text": "",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/postcards.html?stamp=22",
+      "text": "",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/postcards.html?stamp=27",
+      "text": "",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "read the human side",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/v1/",
+      "text": "the old site",
+      "source": "/"
+    },
+    {
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "text": "local forecast",
+      "source": "/"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "cc by 4.0",
+      "source": "/"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "k.",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "about",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "case studies",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "human.",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "home",
+      "source": "/about"
+    },
+    {
+      "href": "https://ambitio.club/",
+      "text": "ambitio",
+      "source": "/about"
+    },
+    {
+      "href": "https://linkedin.com/in/ikrishnag",
+      "text": "full words on linkedin",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "read the human side",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/v1/",
+      "text": "the old site",
+      "source": "/about"
+    },
+    {
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "text": "local forecast",
+      "source": "/about"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "cc by 4.0",
+      "source": "/about"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "k.",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "about",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "case studies",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "human.",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "home",
+      "source": "/work"
+    },
+    {
+      "href": "https://ambitio.club/",
+      "text": "ambitio",
+      "source": "/work"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.ambitio.student_app",
+      "text": "play store",
+      "source": "/work"
+    },
+    {
+      "href": "https://apps.apple.com/in/app/ambitio/id6744845723",
+      "text": "app store",
+      "source": "/work"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.nestafar.partner",
+      "text": "play store",
+      "source": "/work"
+    },
+    {
+      "href": "https://apps.apple.com/in/app/nestafar-partner/id6502893676",
+      "text": "app store",
+      "source": "/work"
+    },
+    {
+      "href": "https://www.flutteryourway.com/",
+      "text": "flutteryourway.com",
+      "source": "/work"
+    },
+    {
+      "href": "https://www.cehpoint.co.in/",
+      "text": "cehpoint.co.in",
+      "source": "/work"
+    },
+    {
+      "href": "https://www.mtrench.com/",
+      "text": "mtrench.com",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-chat.html",
+      "text": "01 · ambitio · flutter, sockets, riverpodreal-time messagingchat that stays in sync across",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-calls.html",
+      "text": "02 · ambitio · agora, calling servicevoice callsin-app calls that connect on bad networks ",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-chat.html",
+      "text": "case study",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-calls.html",
+      "text": "case study",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/projects.html",
+      "text": "see the projects",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/v1/",
+      "text": "the old site",
+      "source": "/work"
+    },
+    {
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "text": "local forecast",
+      "source": "/work"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "cc by 4.0",
+      "source": "/work"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "k.",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "about",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "case studies",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "human.",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-chat.html",
+      "text": "01 · ambitio · flutter, sockets, riverpodreal-time messagingchat that stays in sync across",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-ambitio-calls.html",
+      "text": "02 · ambitio · agora, calling servicevoice callsin-app calls that connect on bad networks ",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "back to work",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/v1/",
+      "text": "the old site",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "text": "local forecast",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "cc by 4.0",
+      "source": "/case-studies"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "k.",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "about",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "case studies",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "human.",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human#pile",
+      "text": "the \"maybe i'll use this someday\" pile is still growing. it's at the bottom ↓",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "see what i build",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/v1/",
+      "text": "the old site",
+      "source": "/human"
+    },
+    {
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "text": "local forecast",
+      "source": "/human"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "cc by 4.0",
+      "source": "/human"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "k.",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "about",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/work.html",
+      "text": "work",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/case-studies.html",
+      "text": "case studies",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/human.html",
+      "text": "human.",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/index.html",
+      "text": "home",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/about.html",
+      "text": "more about me",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://krishnagupta.web.app/v1/",
+      "text": "the old site",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://incompetech.com/music/royalty-free/music.html",
+      "text": "local forecast",
+      "source": "/postcards"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "text": "cc by 4.0",
+      "source": "/postcards"
+    }
+  ],
+  "uniqueInternalPaths": [
+    "/",
+    "/about.html",
+    "/work.html",
+    "/case-studies.html",
+    "/human.html",
+    "/postcards.html",
+    "/resume.html",
+    "/case-ambitio-chat.html",
+    "/case-ambitio-calls.html",
+    "/postcards.html?stamp=06",
+    "/postcards.html?stamp=24",
+    "/postcards.html?stamp=22",
+    "/postcards.html?stamp=27",
+    "/v1/",
+    "/index.html",
+    "/projects.html",
+    "/human"
+  ]
+}

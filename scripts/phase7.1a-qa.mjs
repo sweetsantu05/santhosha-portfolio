@@ -42,6 +42,8 @@ try {
     for (let i=0;i<8;i++) { await avatar.click({ force: true }); if (i<7) await page.waitForTimeout(900) }
     await page.getByText("you've poked me 8 times. we're friends now.").waitFor({ timeout: 1000 })
     await page.screenshot({ path: join(output,`avatar-eight-pokes-${theme}.png`) })
+    await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }))
+    await page.locator('.pile-stage .pile-object').first().waitFor()
     assert.equal(await page.locator('.pile-object').count(),13)
     assert.ok((await page.locator('.profile-facts').innerText()).includes('santoshseadam2323@gmail.com'))
     await page.locator('.pile-stage').scrollIntoViewIfNeeded()

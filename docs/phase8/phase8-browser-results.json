@@ -1,0 +1,453 @@
+{
+  "capturedAt": "2026-12-09T16:05:40.437Z",
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "reference": [
+    {
+      "name": "home",
+      "path": "/",
+      "httpStatus": 200,
+      "title": "krishna gupta",
+      "headings": [
+        "krishna gupta",
+        "about",
+        "experience",
+        "what people say",
+        "say hi"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/"
+    },
+    {
+      "name": "about",
+      "path": "/about",
+      "httpStatus": 200,
+      "title": "krishna / about",
+      "headings": [
+        "about",
+        "what people say",
+        "right now",
+        "education"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/about"
+    },
+    {
+      "name": "work",
+      "path": "/work",
+      "httpStatus": 200,
+      "title": "krishna / work",
+      "headings": [
+        "work",
+        "case studies",
+        "real-time messaging",
+        "voice calls",
+        "toolkit"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/work"
+    },
+    {
+      "name": "case-studies",
+      "path": "/case-studies",
+      "httpStatus": 200,
+      "title": "krishna / case studies",
+      "headings": [
+        "case studies",
+        "real-time messaging",
+        "voice calls"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/case-studies"
+    },
+    {
+      "name": "reference-messaging-study",
+      "path": "/case-studies/real-time-messaging",
+      "httpStatus": 404,
+      "title": "krishna / lost",
+      "headings": [
+        "404",
+        "maybe you were looking for"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/case-studies/real-time-messaging"
+    },
+    {
+      "name": "human",
+      "path": "/human",
+      "httpStatus": 200,
+      "title": "krishna / human",
+      "headings": [
+        "curiosity didn'tkill the cat.it made me.",
+        "i paint too."
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/human"
+    },
+    {
+      "name": "postcards",
+      "path": "/postcards",
+      "httpStatus": 200,
+      "title": "krishna / postcards",
+      "headings": [
+        "postcards",
+        "the mailbox"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "pathAfterNavigation": "/postcards"
+    }
+  ],
+  "local": [
+    {
+      "name": "home",
+      "path": "/",
+      "title": "Santhosha Mohananda — Software Engineer",
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "headings": [
+        "Santhosha MohanandaSanthosha Mohananda",
+        "about",
+        "experience",
+        "case studies",
+        "say hi"
+      ]
+    },
+    {
+      "name": "about",
+      "path": "/about",
+      "httpStatus": 200,
+      "title": "About — Santhosha Mohananda",
+      "headings": [
+        "about",
+        "right now",
+        "education",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "AboutPage-FYQUIgh4.js",
+          "transferBytes": 1151
+        },
+        {
+          "file": "AboutWork-CA2OjY0v.js",
+          "transferBytes": 2643
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 46624
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 1133
+        }
+      ]
+    },
+    {
+      "name": "work",
+      "path": "/work",
+      "httpStatus": 200,
+      "title": "Work — Santhosha Mohananda",
+      "headings": [
+        "work",
+        "experience",
+        "selected projects",
+        "toolkit",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "WorkPage-C6ID-cOd.js",
+          "transferBytes": 1753
+        },
+        {
+          "file": "AboutWork-CA2OjY0v.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 300
+        }
+      ]
+    },
+    {
+      "name": "case-studies",
+      "path": "/case-studies",
+      "httpStatus": 200,
+      "title": "Case studies — Santhosha Mohananda",
+      "headings": [
+        "case studies",
+        "AI Developer Collaboration Platform",
+        "Incident Management System",
+        "more soon.",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "CaseStudiesPage-OFPT9KXC.js",
+          "transferBytes": 1662
+        },
+        {
+          "file": "ProjectStatus-Dx-pHYwl.js",
+          "transferBytes": 985
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 300
+        }
+      ]
+    },
+    {
+      "name": "ai-case-study",
+      "path": "/case-studies/ai-developer-platform",
+      "httpStatus": 200,
+      "title": "Building toward a modular backend for developer collaboration — Santhosha Mohananda",
+      "headings": [
+        "Building toward a modular backend for developer collaboration",
+        "overview",
+        "system architecture",
+        "data model",
+        "authentication and access",
+        "persistence and configuration",
+        "engineering decisions",
+        "what this stage is teaching me",
+        "project outcome",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "AiDeveloperPlatform-BBthWFSC.js",
+          "transferBytes": 3034
+        },
+        {
+          "file": "DecisionSection-GxCSNk_A.js",
+          "transferBytes": 2369
+        },
+        {
+          "file": "ProjectStatus-Dx-pHYwl.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 300
+        }
+      ]
+    },
+    {
+      "name": "incident-case-study",
+      "path": "/case-studies/incident-management",
+      "httpStatus": 200,
+      "title": "Turning monitoring signals into actionable incidents — Santhosha Mohananda",
+      "headings": [
+        "Turning monitoring signals into actionable incidents",
+        "overview",
+        "the problem being explored",
+        "system architecture",
+        "signal ingestion",
+        "incident grouping",
+        "incident lifecycle",
+        "operational measurements",
+        "frontend experience",
+        "engineering decisions",
+        "outcome and next steps",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "IncidentManagement-CPW9YTTP.js",
+          "transferBytes": 3999
+        },
+        {
+          "file": "DecisionSection-GxCSNk_A.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "ProjectStatus-Dx-pHYwl.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 300
+        }
+      ]
+    },
+    {
+      "name": "human",
+      "path": "/human",
+      "httpStatus": 200,
+      "title": "Human — Santhosha Mohananda",
+      "headings": [
+        "still figuring things out.",
+        "i paint too.",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "HumanPage-CRBeX-SX.js",
+          "transferBytes": 4707
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 300
+        }
+      ]
+    },
+    {
+      "name": "postcards",
+      "path": "/postcards",
+      "httpStatus": 200,
+      "title": "Postcards — Santhosha Mohananda",
+      "headings": [
+        "postcards",
+        "the mailbox",
+        "done for the day? go do something fun :)"
+      ],
+      "documentWidth": 1440,
+      "viewportWidth": 1440,
+      "initialRouteJs": [
+        {
+          "file": "index-BuWusQjW.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "PostcardPage-BGhT8kLL.js",
+          "transferBytes": 2909
+        },
+        {
+          "file": "DraggableScene-CghBEetP.js",
+          "transferBytes": 300
+        },
+        {
+          "file": "humanGallery-MfLPeHKA.js",
+          "transferBytes": 300
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "localInitial": {
+    "title": "Santhosha Mohananda — Software Engineer",
+    "width": 1440,
+    "height": 900,
+    "documentWidth": 1440,
+    "jsResources": [
+      {
+        "url": "http://127.0.0.1:4173/assets/index-BuWusQjW.js",
+        "transferBytes": 148504,
+        "decodedBytes": 438334
+      }
+    ],
+    "fcpMs": 632,
+    "lcpMs": 1928,
+    "cls": 0,
+    "mainHeadings": [
+      "Santhosha MohanandaSanthosha Mohananda",
+      "about",
+      "experience",
+      "case studies",
+      "say hi"
+    ]
+  },
+  "localPlayground": {
+    "initialObjectsBeforeFooterApproach": 0,
+    "objectsAfterFooterApproach": 13,
+    "tidyButtonFound": true
+  },
+  "localResponsive": [
+    {
+      "width": 320,
+      "height": 568,
+      "documentWidth": 320,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "documentWidth": 390,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "documentWidth": 768,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "documentWidth": 1440,
+      "horizontalOverflow": false
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "documentWidth": 1920,
+      "horizontalOverflow": false
+    }
+  ]
+}

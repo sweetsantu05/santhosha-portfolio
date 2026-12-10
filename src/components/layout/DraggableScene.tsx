@@ -6,7 +6,7 @@ import { gsap } from '../../animations/gsap'
 import { footerToys, type FooterToy } from '../../data/footerToys'
 import { featuredPaintings, type HumanPainting } from '../../data/humanGallery'
 import { MagnifierLens, PhotoViewer } from './SceneOverlays'
-import { toyReactions } from '../../data/toyReactions'
+import { characterReactionRegistry, reactionForToy, reactionsFor, selectReaction, isPrimaryVisibleCharacter, type CharacterExpression } from '../../data/characterReactions'
 import { triggerHaptic } from '../../utils/haptics'
 import { useSound } from '../audio/SoundProvider'
 import faceOverlay from '../home/face-overlay.svg?raw'
@@ -23,6 +23,7 @@ import flute from '../../assets/toys/flute.svg?raw'
 import nautilus from '../../assets/toys/nautilus.svg?raw'
 import magnifier from '../../assets/toys/magnifier.svg?raw'
 import tripod from '../../assets/toys/tripod.svg?raw'
+import { useCharacterSpeech, CharacterSpeechBubble } from '../home/useCharacterSpeech'
 import './DraggablePile.css'
 
 const svgById: Record<string, string> = { book, cassette, camera, nokia, watch, duck, chai, hourglass, feather, flute, nautilus, magnifier, tripod }
@@ -33,7 +34,7 @@ const pointerSpeedLimit = .72
 const toSvg = (source: string) => source.replace(/width="\d+" height="\d+"/, 'width="100%" height="100%"')
 type LiveToy = { config: FooterToy; body: Matter.Body; node: HTMLButtonElement | null; scale: number; baseZ: number }
 type DragState = { id: string; pointerId: number; constraint: Matter.Constraint; x: number; y: number; lastX: number; lastY: number; lastTime: number; vx: number; vy: number; moved: number }
-type Reaction = { message?: string | null; expression?: 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy' | 'ticklish'; priority?: number; durationMs?: number; kind?: 'pickup' | 'impact' | 'sleep' | 'wake'; impact?: number; direction?: number }
+type Reaction = { message?: string | null; expression?: 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy' | 'ticklish' | 'annoyed' | 'concerned' | 'confused' | 'musical'; priority?: number; durationMs?: number; kind?: 'pickup' | 'impact' | 'sleep' | 'wake'; impact?: number; direction?: number; target?: string; reactionId?: string; expressionSound?: string }
 type CameraPhoto = { id: string; painting: HumanPainting }
 
 const dynamicOptions = (config: FooterToy) => ({ label: config.id, density: config.density, friction: config.friction, frictionStatic: Math.min(1, config.friction * 1.5), frictionAir: config.air, restitution: config.restitution, sleepThreshold: 45, slop: .015 })
@@ -93,6 +94,8 @@ export default function DraggableScene() {
   const dropTimersRef = useRef<number[]>([])
   const tidyTweensRef = useRef<gsap.core.Tween[]>([])
   const reactionRef = useRef({ priority: 0, time: 0, timer: 0 as number | ReturnType<typeof setTimeout> })
+  const recentLinesRef = useRef<string[]>([])
+  const overheadRef = useRef(false)
   const characterRef = useRef<HTMLDivElement>(null)
   const tapeCanvasRef = useRef<HTMLCanvasElement>(null)
   const tapePointsRef = useRef<Array<{ x: number; y: number; px: number; py: number }>>([])
@@ -100,8 +103,13 @@ export default function DraggableScene() {
   const sound = useSound()
   const soundRef = useRef(sound)
   soundRef.current = sound
-  const [speech, setSpeech] = useState('')
-  const [expression, setExpression] = useState<'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy' | 'ticklish'>('neutral')
+  const speech = useCharacterSpeech(characterRef)
+  const speechRef = useRef(speech); speechRef.current = speech
+  const setSpeech = (text: string, holdMs = 1900) => {
+    if (text) speechRef.current.start({ text, holdMs, onFinish: () => { setExpression('neutral'); reactionRef.current.priority = 0; if (characterRef.current) { delete characterRef.current.dataset.blush; delete characterRef.current.dataset.mouth } } })
+    else speechRef.current.cancel()
+  }
+  const [expression, setExpression] = useState<CharacterExpression>(() => document.documentElement.dataset.avatarSleep === 'true' ? 'sleepy' : 'neutral')
   const [status, setStatus] = useState('')
   const [tidyCount, setTidyCount] = useState(0)
   const [photos, setPhotos] = useState<CameraPhoto[]>([])
@@ -113,20 +121,27 @@ export default function DraggableScene() {
 
   useEffect(() => {
     const onThemeChange = (event: Event) => {
+      if (!isPrimaryVisibleCharacter(characterRef.current?.closest<HTMLElement>('[data-character-instance]') ?? null)) return
       const detail = (event as CustomEvent<{ to?: 'light' | 'dark'; message?: string }>).detail ?? {}
-      const themeExpression = detail.to === 'dark' ? 'surprised' : 'curious'
+      const reaction = selectReaction(detail.to === 'dark' ? 'reference-dark' : 'reference-light', 'footer', recentLinesRef.current)
+      if (reaction) recentLinesRef.current = [...recentLinesRef.current, reaction.id].slice(-12)
+      const line = detail.message ?? reaction?.text ?? (detail.to === 'dark' ? 'who turned off the lights?' : 'ah, daylight.')
+      const themeExpression = reaction?.expression ?? (detail.to === 'dark' ? 'surprised' : 'curious')
       window.clearTimeout(reactionRef.current.timer)
+      setSpeech(line)
       setExpression(themeExpression)
-      setSpeech(detail.message ?? (detail.to === 'dark' ? 'who turned off the lights?' : 'oh, that is better.'))
-      soundRef.current.speakCharacter(detail.message ?? (detail.to === 'dark' ? 'who turned off the lights?' : 'oh, that is better.'))
+      if (reaction?.expressionSound === 'happy' || reaction?.expressionSound === 'surprised' || reaction?.expressionSound === 'sleepy' || reaction?.expressionSound === 'ticklish' || reaction?.expressionSound === 'wake') soundRef.current.playExpressionCue(reaction.expressionSound)
       reactionRef.current.priority = 5
       reactionRef.current.time = performance.now()
       soundRef.current.playToyEffect('theme')
-      reactionRef.current.timer = window.setTimeout(() => { setSpeech(''); setExpression('neutral'); reactionRef.current.priority = 0 }, 2800)
     }
     const onReaction = (event: Event) => {
-      const detail = (event as CustomEvent<Reaction>).detail ?? {}
-      if (event.type === 'portfolio:avatar-sleep') { setExpression('sleepy'); setSpeech(''); return }
+      const incoming = (event as CustomEvent<Reaction>).detail ?? {}
+      const catalog = characterReactionRegistry.find(reaction => reaction.id === incoming.reactionId)
+      const detail: Reaction = { ...(catalog ? { message: catalog.text, expression: catalog.expression as Reaction['expression'], priority: catalog.priority, durationMs: catalog.durationMs } : {}), ...incoming }
+      if (detail.target === 'profile') return
+      if (detail.target === 'visible' && !isPrimaryVisibleCharacter(characterRef.current?.closest<HTMLElement>('[data-character-instance]') ?? null)) return
+      if (event.type === 'portfolio:avatar-sleep') { gsap.killTweensOf(characterRef.current?.querySelectorAll('.me-pupil,.me-eyelid') ?? []); setSpeech(''); setExpression('sleepy'); return }
       if (event.type === 'portfolio:avatar-wake') detail.kind = 'wake'
       if (detail.kind === 'sleep') { setExpression('sleepy'); soundRef.current.playExpressionCue('sleepy'); return }
       if (detail.kind === 'wake') {
@@ -138,7 +153,7 @@ export default function DraggableScene() {
         const lids = art.querySelectorAll('.me-eyelid')
         gsap.killTweensOf([art, ...(pupils ? [...pupils] : []), ...(lids ? [...lids] : [])])
         gsap.set(lids, { opacity: 1 }); gsap.set(pupils, { scaleY: .02 })
-        gsap.timeline({ onComplete: () => { const line = detail.message ?? "you're back. i didn't go anywhere."; setExpression('curious'); setSpeech(line); soundRef.current.speakCharacter(line); setTimeout(() => setSpeech(''), 2600) } })
+        gsap.timeline({ onComplete: () => { const line = detail.message ?? "you're back. i didn't go anywhere."; setSpeech(line); setExpression('curious') } })
           .to({}, { duration: .24 })
           .to(lids, { opacity: 0, duration: .16, ease: 'power2.out' })
           .to(pupils, { scaleY: 1, duration: .22, ease: 'back.out(2)' }, '<')
@@ -146,14 +161,16 @@ export default function DraggableScene() {
         return
       }
       const state = reactionRef.current
-      if ((detail.priority ?? 1) < state.priority && performance.now() - state.time < 900) return
+      if (event.type !== 'portfolio:character-preview' && (detail.priority ?? 1) < state.priority && performance.now() - state.time < 900) return
       window.clearTimeout(state.timer)
-      setSpeech(detail.message ?? '')
-      if (detail.message) soundRef.current.speakCharacter(detail.message)
+      setSpeech(detail.message ?? '', detail.durationMs)
       setExpression(detail.expression ?? 'neutral')
+      const registered = characterReactionRegistry.find(reaction => reaction.id === detail.reactionId)
+      if (characterRef.current && registered) { characterRef.current.dataset.blush = String(registered.blush); characterRef.current.dataset.mouth = registered.mouthShape }
+      if (registered?.expressionSound && registered.expressionSound !== 'none') soundRef.current.playExpressionCue(registered.expressionSound)
       state.priority = detail.priority ?? 1; state.time = performance.now()
       if (detail.kind === 'impact') shakeCharacter(detail.impact ?? 1, detail.direction ?? 1)
-      if (detail.message) state.timer = window.setTimeout(() => { setSpeech(''); setExpression('neutral'); state.priority = 0 }, detail.durationMs ?? 2600)
+
     }
     function shakeCharacter(impact: number, direction: number) {
       const art = characterRef.current?.querySelector<HTMLElement>('.pile-character-art')
@@ -166,11 +183,14 @@ export default function DraggableScene() {
         .to(art, { x: 0, rotation: 0, duration: .16, ease: 'power2.out' })
     }
     window.addEventListener('portfolio:avatar-speech', onReaction)
+    if (import.meta.env.DEV) window.addEventListener('portfolio:character-preview', onReaction)
     window.addEventListener('portfolio:avatar-sleep', onReaction)
     window.addEventListener('portfolio:avatar-wake', onReaction)
     window.addEventListener('portfolio:theme-change', onThemeChange)
+    if (document.documentElement.dataset.avatarSleep === 'true') onReaction(new Event('portfolio:avatar-sleep'))
     return () => {
       window.removeEventListener('portfolio:avatar-speech', onReaction)
+      window.removeEventListener('portfolio:character-preview', onReaction)
       window.removeEventListener('portfolio:avatar-sleep', onReaction)
       window.removeEventListener('portfolio:avatar-wake', onReaction)
       window.removeEventListener('portfolio:theme-change', onThemeChange)
@@ -335,13 +355,14 @@ export default function DraggableScene() {
     draw()
 
     function emitReaction(toy: FooterToy, kind: 'pickup' | 'impact', impact = 0, direction = 1) {
-      const reaction = toyReactions[toy.id]
+      const reaction = kind === 'impact' && impact > 6 ? selectReaction('reference-hard', 'footer', recentLinesRef.current) : reactionForToy(toy.id)
       if (!reaction) return
+      recentLinesRef.current = [...recentLinesRef.current, reaction.id].slice(-12)
       const state = reactionRef.current
       const now = performance.now()
       if (now - state.time < reaction.cooldownMs || state.priority > reaction.priority) return
       state.priority = reaction.priority; state.time = now
-      window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.dialogue, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind, impact, direction } }))
+      window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.text, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind, impact, direction, target: 'footer', reactionId: reaction.id } }))
     }
     function recoverOutOfBounds() {
       for (const toy of toysRef.current) {
@@ -370,7 +391,10 @@ export default function DraggableScene() {
         const velocityA = preStep.get(toyA?.body ?? toy.body) ?? toy.body.velocity
         const velocityB = toyB ? (preStep.get(toyB.body) ?? toyB.body.velocity) : { x: 0, y: 0 }
         const impact = Math.hypot(velocityA.x - velocityB.x, velocityA.y - velocityB.y)
-        if (impact < 1.5) continue
+        if (impact < 1.5) {
+          if (charBody?.label.includes('head') && !overheadRef.current) { overheadRef.current = true; reactToCollection('onHead') }
+          continue
+        }
         const other = toyA && toyB ? toyB : null
         const key = [toy.config.id, other?.config.id ?? (charBody ? 'character' : pair.bodyA.label === 'scene-floor' || pair.bodyB.label === 'scene-floor' ? 'floor' : 'scene')].sort().join(':')
         const now = performance.now()
@@ -503,6 +527,10 @@ export default function DraggableScene() {
     drag.moved += step; drag.x = nextX; drag.y = nextY; drag.lastX = p.x; drag.lastY = p.y; drag.lastTime = now
     drag.constraint.pointA = { x: nextX, y: nextY }
     const character = characterRef.current
+    const head = character?.getBoundingClientRect()
+    if (head && event.clientX >= head.left && event.clientX <= head.right && event.clientY < head.top + head.height * .2 && event.clientY > head.top - head.height) {
+      if (!overheadRef.current) { overheadRef.current = true; reactToCollection('above') }
+    } else if (overheadRef.current) { overheadRef.current = false; reactToCollection('offHead') }
     character?.style.setProperty('--look-x', `${clamp((nextX - stage.clientWidth * .72) / 160, -1, 1) * 1.1}px`)
     character?.style.setProperty('--look-y', `${clamp((nextY - stage.clientHeight * .45) / 160, -1, 1) * .6}px`)
     wakeRef.current()
@@ -534,8 +562,8 @@ export default function DraggableScene() {
   }
   function emitPickup(id: string) {
     const config = footerToys.find(item => item.id === id)
-    const reaction = config && toyReactions[config.id]
-    if (reaction) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.dialogue, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup' } }))
+    const reaction = config && reactionForToy(config.id)
+    if (reaction) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.text, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup', target: 'footer', reactionId: reaction.id } }))
   }
 
   function takePhoto(camera?: LiveToy) {
@@ -558,7 +586,8 @@ export default function DraggableScene() {
     const scale = [523.25, 587.33, 659.25, 698.46, 783.99, 880, 987.77, 1046.5]
     const first = Math.max(0, Math.min(scale.length - 1, Math.floor((x + .5) * scale.length)))
     soundRef.current.playFluteSequence([scale[first], scale[(first + 2) % scale.length], scale[(first + 4) % scale.length]])
-    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: 'that’s a flute, not a stick.', expression: 'curious', priority: 3, durationMs: 2400, kind: 'pickup' } }))
+    const reaction = reactionForToy('flute')
+    if (reaction) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.text, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup', target: 'footer', reactionId: reaction.id } }))
   }
 
   function openMagnifier(event: { clientX: number; clientY: number }) {
@@ -569,12 +598,20 @@ export default function DraggableScene() {
 
   function pokeCharacter() {
     soundRef.current.playToyEffect('character')
-    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: 'that tickles.', expression: 'ticklish', priority: 4, durationMs: 1800, kind: 'pickup' } }))
+    const reaction = reactionsFor('footer-touch', 'footer')[0]
+    if (reaction) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.text, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup', target: 'footer', reactionId: reaction.id } }))
+  }
+  function reactToCollection(collection: string) {
+    const reaction = selectReaction(`reference-${collection}`, 'footer', recentLinesRef.current)
+    if (!reaction) return
+    recentLinesRef.current = [...recentLinesRef.current, reaction.id].slice(-12)
+    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { target: 'footer', reactionId: reaction.id } }))
   }
   function onCharacterKeyDown(event: KeyboardEvent<HTMLDivElement>) {
     if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); pokeCharacter() }
   }
   function tidy() {
+    reactToCollection('tidy')
     const stage = stageRef.current
     if (!stage) return
     triggerHaptic('poof')
@@ -630,10 +667,10 @@ export default function DraggableScene() {
     <div className="pile-closing"><h2 data-reveal>done for the day? go do something fun :)</h2><Link to="/human">read the human side <span aria-hidden="true">→</span></Link></div>
     <div className="pile-heading" data-reveal><h3 id="pile-title">my “maybe I’ll use this someday” pile</h3><div className="pile-actions"><span>drag it, throw it, </span><button type="button" data-haptic="poof" onClick={tidy}>tidy up</button></div></div>
     <div className="pile-stage" ref={stageRef} data-reveal>
-      <div className="pile-character-wrap"><div className={`pile-character${expression !== 'neutral' ? ` is-${expression}` : ''}`} ref={characterRef} data-expression={expression} role="button" tabIndex={0} aria-label="Tap the illustrated character to get a reaction" onClick={pokeCharacter} onKeyDown={onCharacterKeyDown}>
+      <div className="pile-character-wrap" data-character-instance="footer"><div className={`pile-character${expression !== 'neutral' ? ` is-${expression}` : ''}`} ref={characterRef} data-expression={expression} role="button" tabIndex={0} aria-label="Tap the illustrated character to get a reaction" onClick={pokeCharacter} onKeyDown={onCharacterKeyDown}>
         <div className="pile-character-art"><img className="character-base character-light" src="/avatar/me.webp" alt="" /><img className="character-base character-dark" src="/avatar/me-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-l.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-l-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-r.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-r-dark.svg" alt="" /><div className="avatar-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay.replaceAll('me1-', 'footer-me-') }} /></div>
       </div>
-      {speech && <span className="pile-speech" role="status" aria-live="polite">{speech}</span>}</div>
+      <CharacterSpeechBubble state={speech.state} className="pile-speech" /></div>
       {footerToys.map((toy, index) => <button key={toy.id} ref={node => { const current = toysRef.current.find(value => value.config.id === toy.id); if (current) current.node = node }} type="button" className={`pile-object${toy.id === 'cassette' && sound.playing ? ' cassette-playing' : ''}`} data-pile-item={toy.id} aria-label={`${toy.label}. ${toy.id === 'magnifier' ? 'Double-click to magnify the page. ' : ''}${toy.id === 'camera' ? 'Tap to take a photograph. ' : ''}${toy.id === 'flute' ? 'Tap to play a short note sequence. ' : ''}${toy.id === 'cassette' ? 'Tap to play or pause the cassette. ' : ''}Drag to throw, use arrow keys to move, or Home to tidy the pile.`} style={{ '--toy-z': String(2 + index), width: `${toy.width * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${toy.height * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, toy.id)} onPointerMove={move} onPointerUp={event => end(event, toy.id)} onPointerCancel={event => end(event, toy.id, true)} onDoubleClick={toy.id === 'magnifier' ? openMagnifier : undefined} onClick={event => { if (event.detail !== 0) return; if (toy.id === 'camera') takePhoto(toysRef.current.find(item => item.config.id === 'camera')); if (toy.id === 'flute') playFlute(event.clientX || innerWidth / 2); if (toy.id === 'cassette') { if (sound.playing) sound.pause(); else void sound.play() }; if (toy.id === 'magnifier') openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }) }} onKeyDown={event => { if ((event.key === 'Enter' || event.key === ' ') && toy.id === 'magnifier') { event.preventDefault(); openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }); return }; onKey(event, toy.id) }}><span className="pile-object-art" dangerouslySetInnerHTML={{ __html: art[toy.id] }} /></button>)}
       {photos.map((photo, index) => <button key={photo.id} ref={node => { const current = toysRef.current.find(value => value.config.id === photo.id); if (current) current.node = node }} type="button" className="pile-object pile-photo" data-pile-item={photo.id} aria-label={`Photograph: ${photo.painting.title ?? 'original artwork'}. Drag to move or activate to view and save.`} style={{ '--toy-z': String(22 + index), width: `${66 * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${78 * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, photo.id)} onPointerMove={move} onPointerUp={event => end(event, photo.id)} onPointerCancel={event => end(event, photo.id, true)} onClick={event => { if (event.detail === 0 || !lastDragMovedRef.current) setOpenPhoto(photo) }}><span className="pol-frame"><img src={photo.painting.thumbnail} alt="" draggable="false"/><span>{photo.painting.title ?? 'photo'}</span></span></button>)}
       <canvas ref={tapeCanvasRef} className="cassette-tape-canvas" aria-hidden="true" />

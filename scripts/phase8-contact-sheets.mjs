@@ -1,0 +1,10 @@
+﻿import { chromium } from 'playwright'
+import { readFile, writeFile } from 'node:fs/promises'
+const root='docs/phase8/visual-qa/matrix/differences'
+const routes=['home','about','work','case-studies','human','postcards'], themes=['light','dark'], sizes=[390,768,1440]
+const heat=[]
+for(const route of routes) for(const theme of themes) for(const size of sizes){const name=`${route}-${theme}-${size}-heatmap.png`; heat.push({label:`${route} / ${theme} / ${size}`,src:`data:image/png;base64,${(await readFile(`${root}/${name}`)).toString('base64')}`})}
+const pairs=[]
+for(const route of routes) for(const theme of themes){const name=`${route}-${theme}-1440-side-by-side.png`; pairs.push({label:`${route} / ${theme} / 1440`,src:`data:image/png;base64,${(await readFile(`${root}/${name}`)).toString('base64')}`})}
+const browser=await chromium.launch({headless:true,executablePath:'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'})
+try{const page=await browser.newPage(); await page.setContent('<html><body style="margin:0;background:#ddd"></body></html>'); for(const [items,cols,w,h,path] of [[heat,6,250,170,`${root}/heatmaps-contact.png`],[pairs,3,480,285,`${root}/side-by-side-contact.png`]]){await page.evaluate(async({items,cols,w,h})=>{const c=document.createElement('canvas');c.width=cols*w;c.height=Math.ceil(items.length/cols)*h;const x=c.getContext('2d');x.fillStyle='#eee';x.fillRect(0,0,c.width,c.height);for(let i=0;i<items.length;i++){const im=new Image();im.src=items[i].src;await new Promise((ok,fail)=>{im.onload=ok;im.onerror=fail});const tx=(i%cols)*w,ty=Math.floor(i/cols)*h;x.fillStyle='#fff';x.fillRect(tx,ty,w,h);x.fillStyle='#111';x.font='12px sans-serif';x.fillText(items[i].label,tx+5,ty+15);const scale=Math.min((w-10)/im.width,(h-24)/im.height);const dw=im.width*scale,dh=im.height*scale;x.drawImage(im,tx+(w-dw)/2,ty+20,dw,dh)}document.body.innerHTML='';document.body.append(c);document.body.style.margin='0'}, {items,cols,w,h});await page.screenshot({path,fullPage:true});console.log(path)} }finally{await browser.close()}

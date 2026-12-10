@@ -71,7 +71,8 @@ try {
   await page.screenshot({ path: join(out, 'profile-avatar-wake.png') })
   results.push({ case: 'tab title, remains asleep on return, wakes on trusted pointer movement', passed: true })
 
-  await page.locator('.pile-stage').scrollIntoViewIfNeeded()
+  await page.evaluate(() => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'instant' }))
+  await page.locator('.pile-stage').waitFor()
   await page.evaluate(() => { window.__impactEvents = []; window.addEventListener('portfolio:avatar-speech', event => { if (event.detail?.kind === 'impact') window.__impactEvents.push(event.detail) }) })
   const toys = page.locator('.pile-object')
   await toys.first().waitFor()
@@ -94,9 +95,12 @@ try {
   const phone = page.locator('[data-pile-item="nokia"]')
   const characterBox = await page.locator('.pile-character').boundingBox()
   assert.ok(characterBox)
-  for (let attempt = 0; attempt < 4 && !(await page.evaluate(() => window.__impactEvents.some(event => event.message === 'that phone is heavier than it looks.'))); attempt++) {
+  await page.getByRole('button', { name: 'tidy up' }).click()
+  await page.waitForTimeout(1000)
+  for (let attempt = 0; attempt < 6 && !(await page.evaluate(() => window.__impactEvents.some(event => event.message === 'that phone is heavier than it looks.'))); attempt++) {
     const phoneBox = await phone.boundingBox(); assert.ok(phoneBox)
-    const fromX = phoneBox.x + phoneBox.width / 2, fromY = phoneBox.y + phoneBox.height / 2
+    const startPoint = await visiblePoint(page, 'nokia', phoneBox)
+    const fromX = startPoint.x, fromY = startPoint.y
     const targetX = characterBox.x + characterBox.width * [.4,.5,.6,.45][attempt], targetY = characterBox.y + characterBox.height * [.32,.42,.55,.25][attempt]
     await page.mouse.move(fromX, fromY); await page.mouse.down()
     for (let i = 1; i <= 18; i++) { await page.mouse.move(fromX + (targetX - fromX) * i / 18, fromY + (targetY - fromY) * i / 18); await page.waitForTimeout(24) }

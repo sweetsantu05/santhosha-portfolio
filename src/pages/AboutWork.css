@@ -16,7 +16,51 @@
 .about-page .education-row{margin-top:20px}
 .about-closing{border-top:1px dotted var(--grid-line);border-bottom:0;margin-top:4px;padding-top:29px}
 .about-closing p{margin:0 0 13px;font:italic 400 26px/1.2 var(--display)}
+
+/* Match the reference editorial header: breadcrumb first, then an unadorned title. */
+@media(min-width:601px){
+  .editorial-heading{min-height:170px;padding-top:54px;padding-bottom:0}
+  .editorial-heading:not(:has(.editorial-intro)){min-height:170px}
+  .editorial-title-row{align-items:flex-start;margin-top:14px}
+  .about-page>.section-divider:first-of-type{height:32px}
+  .about-story{padding-top:22px}
+}
 .about-closing a{color:var(--muted);font:13px/1.5 var(--sans);text-decoration:none}
 .about-closing a:hover{color:var(--ink)}
 .about-closing a span{color:var(--accent);margin-left:6px}
+.editorial-heading.has-portrait .editorial-portrait{overflow:visible}
 @media(max-width:600px){.editorial-heading.has-portrait .editorial-portrait{width:76px;height:76px;flex-basis:76px;border-radius:12px}.editorial-heading:not(:has(.editorial-intro)){min-height:156px}.about-story{padding-top:25px;padding-bottom:28px}.about-story p{font-size:14px;line-height:1.75}.about-page .testimonial-carousel{margin-inline:-20px}.about-page .education-description{font-size:13px}.about-closing{padding-top:23px}}
+
+/* Phase 8: align the editorial heading frame to the full reference frame. */
+.editorial-page > .editorial-heading { margin-inline: -24px; padding-inline: 24px; }
+.editorial-page > .section-divider:first-of-type { margin-inline: -24px; height: 32px; }
+@media (max-width: 600px) {
+  .editorial-page > .editorial-heading { margin-inline: -20px; padding-inline: 20px; }
+  .editorial-page > .section-divider:first-of-type { margin-inline: -20px; }
+  .about-page > .editorial-heading.has-portrait {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 96px;
+    grid-template-rows: 42px 54px;
+    min-height: 170px;
+    padding: 44px 20px 30px;
+  }
+  .about-page > .editorial-heading.has-portrait .editorial-breadcrumb { grid-column: 1; grid-row: 1; align-self: end; }
+  .about-page > .editorial-heading.has-portrait .editorial-title-row { display: contents; }
+  .about-page > .editorial-heading.has-portrait .editorial-title-row h1 {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: end;
+    transform: translateY(4px);
+  }
+  .about-page > .editorial-heading.has-portrait .editorial-portrait {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    width: 96px;
+    height: 96px;
+    flex-basis: 96px;
+    align-self: end;
+    border-radius: 14px;
+  }
+  .about-page > .about-story { padding-top: 22px; }
+}
+.about-page > .editorial-heading.has-portrait .editorial-title-row h1 { justify-self: start; width: max-content; }

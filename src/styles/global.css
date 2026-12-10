@@ -23,6 +23,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .site-shell::after { right: 0; }
 .site-shell > .site-header { min-height: 56px; }
 #main-content { min-height: 62vh; }
+.route-loading { min-height: 62vh; display: grid; place-items: center; color: var(--muted); font: .875rem var(--meta); }
+.deferred-playground { min-height: 340px; margin-top: clamp(4rem, 10vw, 7rem); padding: 1.5rem 24px 1rem; border-top: 3px dotted var(--line); }
+@media (max-width: 560px) { .deferred-playground { min-height: 300px; padding-inline: 0; } }
 ::selection { color: var(--paper); background: #737373; }
 @media (max-width: 560px) { .site-shell { width: 100%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; } }

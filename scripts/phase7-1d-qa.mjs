@@ -118,7 +118,13 @@ try {
   await page.evaluate(() => { document.documentElement.dataset.theme='light' })
   await page.screenshot({ path: join(out, 'toys-idle-light.png') })
   await page.evaluate(() => { document.documentElement.dataset.theme='dark' })
-  const firstToy = page.locator('.pile-object').first()
+  const characterBounds = await page.locator('.pile-character-wrap').boundingBox()
+  const unobstructedToyId = await page.locator('.pile-object').evaluateAll((toys, character) => {
+    const intersects = (a, b) => a && b && a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y
+    return toys.find(toy => !intersects(toy.getBoundingClientRect().toJSON(), character))?.getAttribute('data-pile-item') ?? toys[0]?.getAttribute('data-pile-item')
+  }, characterBounds)
+  assert.ok(unobstructedToyId, 'No toy was available for the hover rendering check')
+  const firstToy = page.locator(`[data-pile-item="${unobstructedToyId}"]`)
   await firstToy.hover()
   await page.mouse.down()
   await page.waitForTimeout(100)

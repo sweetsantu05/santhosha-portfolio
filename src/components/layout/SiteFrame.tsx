@@ -4,7 +4,7 @@ import { useGSAP } from '@gsap/react'
 import { gsap, motionAllowed } from '../../animations/gsap'
 import Navigation from './Navigation'
 import Footer from './Footer'
-import DraggableScene from './DraggableScene'
+import DeferredPlayground from './DeferredPlayground'
 import CharacterPresence from './CharacterPresence'
 import SectionDivider from './SectionDivider'
 
@@ -39,7 +39,7 @@ export default function SiteFrame({ children }: { children: ReactNode }) {
     <Navigation />
     <main id="main-content"><div className="route-content" ref={pageRef}>{children}</div></main>
     {pathname !== '/' && <SectionDivider />}
-    <DraggableScene key={pathname} />
+    <DeferredPlayground routeKey={pathname} />
     <Footer />
   </div>
 }

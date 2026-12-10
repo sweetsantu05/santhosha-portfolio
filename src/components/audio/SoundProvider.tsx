@@ -17,7 +17,8 @@ type SoundContextValue = {
   setMovementGain: (value: number) => void
   playFluteSequence: (frequencies: number[]) => void
   stopFluteSequence: () => void
-  speakCharacter: (text: string) => void
+  playSpeechUnit: (unit: string, question?: boolean) => void
+  stopCharacterSpeech: () => void
   playExpressionCue: (expression: 'happy' | 'surprised' | 'sleepy' | 'ticklish' | 'wake') => void
   playAvatarCue: () => Promise<boolean>
   playToyEffect: (event: 'pickup' | 'drag' | 'release' | 'impact' | 'character' | 'tidy' | 'theme', toyId?: string, intensity?: number) => void
@@ -32,7 +33,8 @@ function readStoredMuted() {
 }
 function readStoredVolume() {
   try {
-    const value = Number(localStorage.getItem('santhosha-sound-volume'))
+    const stored = localStorage.getItem('santhosha-sound-volume')
+    const value = stored === null ? .55 : Number(stored)
     return Number.isFinite(value) && value >= 0 && value <= 1 ? value : .55
   } catch { return .55 }
 }
@@ -161,6 +163,7 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   }
   function toggleMute() {
     const next = !muted
+    if (next) stopCharacterSpeech()
     setMuted(next)
     try { localStorage.setItem('santhosha-sound-muted', String(next)) } catch { /* The preference remains active for this visit. */ }
     if (audioRef.current) audioRef.current.muted = next
@@ -211,26 +214,37 @@ export function SoundProvider({ children }: { children: ReactNode }) {
     })
   }
 
-  function speakCharacter(text: string) {
-    const context = getContext()
-    if (!context) return
+  function stopCharacterSpeech() {
     for (const node of speechNodesRef.current) { try { node.stop() } catch { /* already ended */ } }
     speechNodesRef.current = []
-    const syllables = Math.max(1, Math.min(14, (text.toLowerCase().match(/[aeiouy]+/g) ?? ['a']).length))
-    const start = context.currentTime + .01
-    for (let index = 0; index < syllables; index++) {
-      const at = start + index * .105
-      const oscillator = context.createOscillator(), envelope = context.createGain(), filter = context.createBiquadFilter()
-      oscillator.type = 'triangle'
-      oscillator.frequency.setValueAtTime(175 + ((index * 47 + text.length * 13) % 125), at)
-      oscillator.frequency.exponentialRampToValueAtTime(115 + ((index * 29) % 85), at + .075)
-      filter.type = 'bandpass'; filter.frequency.value = 730; filter.Q.value = 1.2
-      envelope.gain.setValueAtTime(.0001, at); envelope.gain.exponentialRampToValueAtTime(Math.max(.0002, .042 * volume), at + .012)
-      envelope.gain.exponentialRampToValueAtTime(.0001, at + .085)
-      oscillator.connect(filter).connect(envelope).connect(context.destination)
-      oscillator.start(at); oscillator.stop(at + .09)
-      speechNodesRef.current.push(oscillator)
-    }
+  }
+
+  function playSpeechUnit(unit: string, question = false) {
+    if (/[\s.,!?'’]/u.test(unit) || document.hidden) return
+    const context = getContext()
+    if (!context) return
+    // Public sound.js voice profile: sawtooth, deterministic pitch and paired formants.
+    const code = unit.toLowerCase().codePointAt(0) ?? 97
+    const formants = [[800, 1200], [400, 2000], [300, 2300], [450, 800], [330, 700]][code % 5]
+    const pitch = 190 * (1 + .022 * ((7 * code) % 11 - 5)) * (question ? 1.22 : 1)
+    const at = context.currentTime + .005
+    const oscillator = context.createOscillator(), envelope = context.createGain()
+    oscillator.type = 'sawtooth'
+    oscillator.frequency.setValueAtTime(pitch * 1.07, at)
+    oscillator.frequency.exponentialRampToValueAtTime(pitch, at + .04)
+    envelope.gain.setValueAtTime(.0001, at)
+    envelope.gain.exponentialRampToValueAtTime(Math.max(.0002, .09 * volume * Math.pow(10, -.4 / 20)), at + .006)
+    envelope.gain.exponentialRampToValueAtTime(.0001, at + .051)
+    const filters = formants.map((frequency, index) => {
+      const filter = context.createBiquadFilter()
+      filter.type = 'bandpass'; filter.frequency.value = frequency; filter.Q.value = index ? 9 : 6
+      oscillator.connect(filter).connect(envelope)
+      return filter
+    })
+    envelope.connect(context.destination)
+    speechNodesRef.current.push(oscillator)
+    oscillator.onended = () => { oscillator.disconnect(); filters.forEach(filter => filter.disconnect()); envelope.disconnect(); speechNodesRef.current = speechNodesRef.current.filter(node => node !== oscillator) }
+    oscillator.start(at); oscillator.stop(at + .08)
   }
 
   function playExpressionCue(expression: 'happy' | 'surprised' | 'sleepy' | 'ticklish' | 'wake') {
@@ -248,7 +262,7 @@ export function SoundProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => () => { audioRef.current?.pause(); stopFluteSequence(); for (const node of speechNodesRef.current) { try { node.stop() } catch { /* already ended */ } }; if (soundContextRef.current) void soundContextRef.current.close(); audioCleanupRef.current() }, [])
 
-  return <SoundContext.Provider value={{ available, playing, muted, volume, currentTime, duration, loading, error, play, pause, seek, toggleMute, setVolume, setMovementGain, playFluteSequence, stopFluteSequence, speakCharacter, playExpressionCue, playAvatarCue, playToyEffect }}>{children}</SoundContext.Provider>
+  return <SoundContext.Provider value={{ available, playing, muted, volume, currentTime, duration, loading, error, play, pause, seek, toggleMute, setVolume, setMovementGain, playFluteSequence, stopFluteSequence, playSpeechUnit, stopCharacterSpeech, playExpressionCue, playAvatarCue, playToyEffect }}>{children}</SoundContext.Provider>
 }
 
 export function useSound() {
