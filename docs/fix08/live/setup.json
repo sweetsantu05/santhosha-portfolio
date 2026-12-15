@@ -1,0 +1,72 @@
+{
+  "project": "santhosha-portfolio-postcards",
+  "webAppMatched": true,
+  "providers": [
+    "recaptcha-enterprise"
+  ],
+  "enterprise": {
+    "registered": true,
+    "siteKeyMatches": true,
+    "fields": [
+      "name",
+      "tokenTtl",
+      "siteKey",
+      "riskAnalysis",
+      "provider",
+      "configured"
+    ]
+  },
+  "debugRegistered": true,
+  "debugPrivateFile": ".env.development.local",
+  "services": [
+    {
+      "alias": "ailogic",
+      "serviceId": "firebaseml.googleapis.com",
+      "enforcementMode": null,
+      "replayProtection": null,
+      "updateTime": null
+    },
+    {
+      "alias": "auth",
+      "serviceId": "identitytoolkit.googleapis.com",
+      "enforcementMode": "UNENFORCED",
+      "replayProtection": null,
+      "updateTime": "2026-12-15T15:42:50.499807Z"
+    },
+    {
+      "alias": "database",
+      "serviceId": "firebasedatabase.googleapis.com",
+      "enforcementMode": null,
+      "replayProtection": null,
+      "updateTime": null
+    },
+    {
+      "alias": "dataconnect",
+      "serviceId": "firebasedataconnect.googleapis.com",
+      "enforcementMode": null,
+      "replayProtection": null,
+      "updateTime": null
+    },
+    {
+      "alias": "firestore",
+      "serviceId": "firestore.googleapis.com",
+      "enforcementMode": "UNENFORCED",
+      "replayProtection": null,
+      "updateTime": "2026-12-15T15:42:53.113919Z"
+    },
+    {
+      "alias": "storage",
+      "serviceId": "firebasestorage.googleapis.com",
+      "enforcementMode": null,
+      "replayProtection": null,
+      "updateTime": null
+    }
+  ],
+  "environment": {
+    "requiredValuesPresent": true,
+    "apiKeyShape": true,
+    "appIdShape": true,
+    "authDomainMatches": true,
+    "emulatorOff": true
+  }
+}

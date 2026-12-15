@@ -1,0 +1,35 @@
+{
+  "project": "santhosha-portfolio-postcards",
+  "verification": "Actual live Firestore; localhost development App Check debug provider",
+  "checks": {
+    "debugEnabled": true,
+    "appCheck": {
+      "valid": true,
+      "tokenNeverReturned": true
+    },
+    "acknowledgedWrite": true,
+    "serverTimestamp": true,
+    "pendingPrivate": true,
+    "ownerApproval": true,
+    "liveMailbox": true,
+    "refreshPersistence": true,
+    "newBrowserRetrieval": true,
+    "rejectedPrivate": true
+  },
+  "errors": [],
+  "database": {
+    "location": "asia-south1",
+    "type": "FIRESTORE_NATIVE"
+  },
+  "indexes": [
+    {
+      "state": "READY",
+      "fields": [
+        "moderationStatus",
+        "createdAt",
+        "__name__"
+      ]
+    }
+  ],
+  "testRecordsCleaned": 1
+}

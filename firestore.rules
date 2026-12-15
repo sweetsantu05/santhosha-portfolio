@@ -10,7 +10,7 @@ service cloud.firestore {
         && request.resource.data.message is string
         && request.resource.data.message.size() > 0
         && request.resource.data.message.size() <= 240
-        && request.resource.data.message.matches('.*\\S.*')
+        && request.resource.data.message.matches('(?s).*\\S.*')
         && request.resource.data.signature is string
         && request.resource.data.signature.size() <= 30
         && validStamp(request.resource.data.stampId)

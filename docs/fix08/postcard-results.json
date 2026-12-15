@@ -1,0 +1,21 @@
+{
+  "submissions": [
+    {
+      "desktop": true,
+      "multiline": true,
+      "serverTimestamp": true,
+      "duplicatePrevention": true,
+      "pendingPrivacy": true,
+      "safeText": true,
+      "approvalUpdatesWithoutReload": true
+    }
+  ],
+  "errors": [],
+  "refreshPersistence": true,
+  "newBrowserPersistence": true,
+  "mobileUnsigned": true,
+  "offlineAndLateAckRetry": true,
+  "permissionFailure": true,
+  "devServerRestartPersistence": true,
+  "verification": "Firestore emulator only; no live Firebase project"
+}

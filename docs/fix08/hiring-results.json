@@ -1,0 +1,214 @@
+[
+  {
+    "width": 390,
+    "theme": "light",
+    "checks": [
+      {
+        "question": "How soon can you start?",
+        "expression": "happy",
+        "partial": "imme",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What kind of engineer are you?",
+        "expression": "curious",
+        "partial": "mostl",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you best at?",
+        "expression": "happy",
+        "partial": "build",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "Where are you based?",
+        "expression": "closed-eye-smile",
+        "partial": "benga",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What’s your background?",
+        "expression": "curious",
+        "partial": "an M",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you learning now?",
+        "expression": "concerned",
+        "partial": "bett",
+        "scrollBefore": 8,
+        "scrollAfter": 8
+      }
+    ],
+    "stableLayout": true,
+    "rapidSwitch": true,
+    "upwardRecovery": true,
+    "speechContained": true,
+    "closeAndReopen": true
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "checks": [
+      {
+        "question": "How soon can you start?",
+        "expression": "happy",
+        "partial": "imme",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What kind of engineer are you?",
+        "expression": "curious",
+        "partial": "most",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you best at?",
+        "expression": "happy",
+        "partial": "build",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "Where are you based?",
+        "expression": "closed-eye-smile",
+        "partial": "benga",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What’s your background?",
+        "expression": "curious",
+        "partial": "an M",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you learning now?",
+        "expression": "concerned",
+        "partial": "bett",
+        "scrollBefore": 8,
+        "scrollAfter": 8
+      }
+    ],
+    "stableLayout": true,
+    "rapidSwitch": true,
+    "upwardRecovery": true,
+    "speechContained": true,
+    "closeAndReopen": true
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "checks": [
+      {
+        "question": "How soon can you start?",
+        "expression": "happy",
+        "partial": "imme",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What kind of engineer are you?",
+        "expression": "curious",
+        "partial": "most",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you best at?",
+        "expression": "happy",
+        "partial": "buil",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "Where are you based?",
+        "expression": "closed-eye-smile",
+        "partial": "beng",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What’s your background?",
+        "expression": "curious",
+        "partial": "an M",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you learning now?",
+        "expression": "concerned",
+        "partial": "bett",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      }
+    ],
+    "stableLayout": true,
+    "rapidSwitch": true,
+    "upwardRecovery": true,
+    "speechContained": true,
+    "closeAndReopen": true
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "checks": [
+      {
+        "question": "How soon can you start?",
+        "expression": "happy",
+        "partial": "immed",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What kind of engineer are you?",
+        "expression": "curious",
+        "partial": "mostl",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you best at?",
+        "expression": "happy",
+        "partial": "build",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "Where are you based?",
+        "expression": "closed-eye-smile",
+        "partial": "beng",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What’s your background?",
+        "expression": "curious",
+        "partial": "an M",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      },
+      {
+        "question": "What are you learning now?",
+        "expression": "concerned",
+        "partial": "bett",
+        "scrollBefore": 0,
+        "scrollAfter": 0
+      }
+    ],
+    "stableLayout": true,
+    "rapidSwitch": true,
+    "upwardRecovery": true,
+    "speechContained": true,
+    "closeAndReopen": true
+  }
+]

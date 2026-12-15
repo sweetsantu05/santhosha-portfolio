@@ -1,0 +1,5 @@
+{
+  "productionDebugDisabled": true,
+  "productionAssetsContainNoDebugToken": true,
+  "developmentInstancesReused": true
+}

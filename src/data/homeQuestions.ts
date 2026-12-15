@@ -1,10 +1,11 @@
-export type HomeQuestion = { question: string; answer: string }
+import type { CharacterExpression } from './characterReactions'
+export type HomeQuestion = { question: string; answer: string; reactionId: string; expression: CharacterExpression }
 
 export const homeQuestions: HomeQuestion[] = [
-  { question: 'How soon can you start?', answer: 'I’m available for full-time software engineering opportunities.' },
-  { question: 'What kind of engineer are you?', answer: 'I’m an early-career software engineer interested in backend systems, useful interfaces, and automation.' },
-  { question: 'What are you best at?', answer: 'My work brings implementation and quality together: building application features, testing behavior, and paying attention to the systems behind them.' },
-  { question: 'Where are you based?', answer: 'I’m based in Bengaluru, India.' },
-  { question: 'What’s your background?', answer: 'I graduated with an MCA in December 2024. I was a Software Development Apprentice at Wise Work from November 2025 to November 2026.' },
-  { question: 'What are you learning now?', answer: 'I continue to build with Java, TypeScript, Python, C# and .NET, React, Spring Boot, FastAPI, PostgreSQL, Docker, Playwright, and Selenium.' },
+  { question: 'How soon can you start?', answer: 'immediately. my calendar is suspiciously available right now :)', reactionId: 'profile.hiring.availability', expression: 'happy' },
+  { question: 'What kind of engineer are you?', answer: 'mostly backend, a little frontend, and quite curious about everything in between.', reactionId: 'profile.hiring.engineer', expression: 'curious' },
+  { question: 'What are you best at?', answer: 'building APIs, debugging things and figuring out why something worked yesterday but not today.', reactionId: 'profile.hiring.strengths', expression: 'happy' },
+  { question: 'Where are you based?', answer: 'bengaluru. currently accepting good engineering problems and good filter coffee.', reactionId: 'profile.hiring.location', expression: 'closed-eye-smile' },
+  { question: 'What’s your background?', answer: 'an MCA, a software development apprenticeship, and plenty of hours spent figuring out why things break.', reactionId: 'profile.hiring.background', expression: 'curious' },
+  { question: 'What are you learning now?', answer: "better system design, problem solving and how to write code future me won't complain about.", reactionId: 'profile.hiring.learning', expression: 'concerned' },
 ]

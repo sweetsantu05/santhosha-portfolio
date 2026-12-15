@@ -1,7 +1,8 @@
 import { referenceCharacterCopy } from './referenceCharacterCopy'
+import { homeQuestions } from './homeQuestions'
 export type CharacterTarget = 'profile' | 'footer' | 'visible'
 export type CharacterExpression = 'neutral' | 'happy' | 'curious' | 'surprised' | 'sleepy' | 'ticklish' | 'annoyed' | 'concerned' | 'confused' | 'musical' | 'closed-eye-smile'
-export type CharacterTrigger = 'profile-poke' | 'profile-poke-milestone' | 'profile-rapid-poke' | 'profile-wake-interaction' | 'profile-hover' | 'profile-sleep-hover' | 'profile-focus' | 'profile-idle' | 'profile-wake-return' | 'theme-dark' | 'theme-light' | 'music-play' | 'footer-touch' | 'toy-contact'
+export type CharacterTrigger = 'profile-poke' | 'profile-poke-milestone' | 'profile-rapid-poke' | 'profile-wake-interaction' | 'profile-hover' | 'profile-sleep-hover' | 'profile-focus' | 'profile-idle' | 'profile-wake-return' | 'theme-dark' | 'theme-light' | 'music-play' | 'footer-touch' | 'toy-contact' | 'profile-hiring'
 export type ReactionVerification = 'reference-observed' | 'user-reported' | 'user-screenshot' | 'existing-local' | 'public-source'
 
 export type CharacterReaction = {
@@ -46,6 +47,11 @@ const make = (
 
 /** Known copy and trigger mappings. Status distinguishes reference/user evidence from local copy. */
 export const characterReactionRegistry: CharacterReaction[] = [
+  ...homeQuestions.map(question => make(question.reactionId, question.answer, 'profile-hiring', 'profile', question.expression, 'existing-local', {
+    context: question.question, mouthShape: question.expression === 'happy' || question.expression === 'closed-eye-smile' ? 'smile' : 'neutral',
+    eyebrowState: question.expression === 'concerned' ? 'tilted' : question.expression === 'curious' ? 'raised' : 'rest',
+    blush: question.expression === 'closed-eye-smile', durationMs: 3200, priority: 6, interrupt: 'replace', cooldownMs: 0,
+  })),
   make('profile.poke.hi', 'hi :)', 'profile-poke', 'profile', 'happy', 'reference-observed', { mouthShape: 'smile', blush: true, expressionSound: 'happy', priority: 3 }),
   make('profile.poke.here', "i'm right here.", 'profile-poke', 'profile', 'curious', 'existing-local', { eyebrowState: 'raised', mouthShape: 'neutral' }),
   make('profile.poke.enough', "that's enough.", 'profile-poke', 'profile', 'annoyed', 'existing-local', { eyebrowState: 'furrowed', mouthShape: 'frown' }),

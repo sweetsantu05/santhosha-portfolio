@@ -23,14 +23,25 @@ test('accepts a bounded anonymous pending postcard and keeps it private', async 
 
 test('rejects invalid fields, lengths, status and stamps', async () => {
   const cases = [
+    { ...valid(), message: '' },
     { ...valid(), message: '   ' },
+    { ...valid(), message: '\n\t  \n' },
     { ...valid(), message: 'x'.repeat(241) },
     { ...valid(), signature: 'x'.repeat(31) },
     { ...valid(), stampId: 'remote-url' },
     { ...valid(), moderationStatus: 'approved' },
     { ...valid(), extra: 'field' },
+    { ...valid(), message: 42 },
+    { ...valid(), signature: null },
+    { ...valid(), createdAt: new Date(2000, 0, 1) },
+    { ...valid(), moderationStatus: 'rejected' },
   ]
   for (const [index, data] of cases.entries()) await assertFails(setDoc(doc(anonymous, `postcards/invalid-${index}`), data))
+})
+
+test('accepts multiline messages, optional signature and exact length boundaries', async () => {
+  await assertSucceeds(setDoc(doc(anonymous, 'postcards/multiline'), { ...valid(), message: 'first line\nsecond line', signature: '' }))
+  await assertSucceeds(setDoc(doc(anonymous, 'postcards/boundaries'), { ...valid(), message: 'x'.repeat(240), signature: 's'.repeat(30) }))
 })
 
 test('only approved postcards can be listed; updates and deletes are denied', async () => {
@@ -38,11 +49,16 @@ test('only approved postcards can be listed; updates and deletes are denied', as
     const db = context.firestore()
     await setDoc(doc(db, 'postcards', 'approved-1'), { ...valid(), moderationStatus: 'approved' })
     await setDoc(doc(db, 'postcards', 'pending-2'), valid())
+    await setDoc(doc(db, 'postcards', 'rejected-1'), { ...valid(), moderationStatus: 'rejected' })
   })
   const mailbox = query(collection(anonymous, 'postcards'), where('moderationStatus', '==', 'approved'), limit(24))
   const snapshot = await assertSucceeds(getDocs(mailbox))
   assert.deepEqual(snapshot.docs.map(item => item.id), ['approved-1'])
   await assertFails(getDocs(query(collection(anonymous, 'postcards'), limit(24))))
+  await assertFails(getDoc(doc(anonymous, 'postcards/rejected-1')))
+  await assertFails(getDocs(query(collection(anonymous, 'postcards'), where('moderationStatus', '==', 'approved'))))
+  await assertFails(getDocs(query(collection(anonymous, 'postcards'), where('moderationStatus', '==', 'approved'), limit(31))))
+  await assertFails(updateDoc(doc(anonymous, 'postcards/pending-1'), { moderationStatus: 'approved' }))
   await assertFails(updateDoc(doc(anonymous, 'postcards/approved-1'), { message: 'changed' }))
   await assertFails(deleteDoc(doc(anonymous, 'postcards/approved-1')))
 })

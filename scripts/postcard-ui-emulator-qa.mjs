@@ -6,7 +6,7 @@ import { initializeTestEnvironment } from '@firebase/rules-unit-testing'
 import { collection, doc, getDocs, query, updateDoc, where } from 'firebase/firestore'
 import { readFile } from 'node:fs/promises'
 
-const projectId = 'demo-santhosha-postcards'
+const projectId = 'demo-santhosha-postcards-ui'
 const baseUrl = 'http://127.0.0.1:5174'
 const message = `QA postcard & <script>window.__postcardXss=1</script> ${Date.now()}`
 const env = { ...process.env, VITE_FIREBASE_API_KEY: 'demo-api-key', VITE_FIREBASE_AUTH_DOMAIN: `${projectId}.firebaseapp.com`, VITE_FIREBASE_PROJECT_ID: projectId, VITE_FIREBASE_APP_ID: '1:123456789:web:demo', VITE_USE_FIREBASE_EMULATOR: 'true' }
@@ -21,6 +21,7 @@ try {
   }
   assert.ok(online, 'Vite server starts')
   rules = await initializeTestEnvironment({ projectId, firestore: { host: '127.0.0.1', port: 8080, rules: await readFile(new URL('../firestore.rules', import.meta.url), 'utf8') } })
+  await rules.clearFirestore()
   browser = await chromium.launch({ headless: true, ...(process.platform === 'win32' ? { executablePath: process.env.CHROME_PATH ?? 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe' } : {}) })
   const page = await browser.newPage({ reducedMotion: 'reduce' })
   const errors = []
@@ -46,6 +47,7 @@ try {
   console.log(JSON.stringify({ result: 'passed', browserCreate: true, pendingHidden: true, ownerApproval: true, approvedMailbox: true, escapedText: true }, null, 2))
 } finally {
   await browser?.close()
+  await rules?.clearFirestore()
   await rules?.cleanup()
   server.kill('SIGTERM')
 }

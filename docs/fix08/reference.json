@@ -1,0 +1,84 @@
+{
+  "questions": [
+    {
+      "question": "how soon can you start?",
+      "before": 0,
+      "after": 0,
+      "html": "<button type=\"button\" class=\"ask-chip on asked\" data-q=\"0\" data-haptic=\"none\">how soon can you start?</button>",
+      "bubbles": [
+        "<p class=\"me-say long on\" aria-hidden=\"true\">once we'v</p>",
+        "<p class=\"me-say\" aria-hidden=\"true\"></p>"
+      ]
+    },
+    {
+      "question": "who shouldn’t hire you?",
+      "before": 0,
+      "after": 0,
+      "html": "<button type=\"button\" class=\"ask-chip on asked\" data-q=\"1\" data-haptic=\"none\">who shouldn’t hire you?</button>",
+      "bubbles": [
+        "<p class=\"me-say long on\" aria-hidden=\"true\">anyone wh</p>",
+        "<p class=\"me-say\" aria-hidden=\"true\"></p>"
+      ]
+    },
+    {
+      "question": "what are you best at?",
+      "before": 0,
+      "after": 0,
+      "html": "<button type=\"button\" class=\"ask-chip on asked\" data-q=\"2\" data-haptic=\"none\">what are you best at?</button>",
+      "bubbles": [
+        "<p class=\"me-say long on\" aria-hidden=\"true\">owning th</p>",
+        "<p class=\"me-say\" aria-hidden=\"true\"></p>"
+      ]
+    },
+    {
+      "question": "what makes you dangerous?",
+      "before": 0,
+      "after": 0,
+      "html": "<button type=\"button\" class=\"ask-chip on asked\" data-q=\"3\" data-haptic=\"none\">what makes you dangerous?</button>",
+      "bubbles": [
+        "<p class=\"me-say long on\" aria-hidden=\"true\">agency and</p>",
+        "<p class=\"me-say\" aria-hidden=\"true\"></p>"
+      ]
+    },
+    {
+      "question": "what do you still suck at?",
+      "before": 0,
+      "after": 0,
+      "html": "<button type=\"button\" class=\"ask-chip on asked\" data-q=\"4\" data-haptic=\"none\">what do you still suck at?</button>",
+      "bubbles": [
+        "<p class=\"me-say long on\" aria-hidden=\"true\">shipping </p>",
+        "<p class=\"me-say\" aria-hidden=\"true\"></p>"
+      ]
+    },
+    {
+      "question": "why is there a duck?",
+      "before": 0,
+      "after": 0,
+      "html": "<button type=\"button\" class=\"ask-chip on asked\" data-q=\"5\" data-haptic=\"none\">why is there a duck?</button>",
+      "bubbles": [
+        "<p class=\"me-say long on\" aria-hidden=\"true\">scroll do</p>",
+        "<p class=\"me-say\" aria-hidden=\"true\"></p>"
+      ]
+    }
+  ],
+  "postcards": {
+    "url": "https://krishnagupta.web.app/postcards",
+    "text": "home  /  postcards\n\npostcards\n\nsend me one, no strings attached. sign it if you want me to know it’s you, or leave the name off. it goes up on this page, stamped with one of my paintings.\n\npick a stamp\nfrom above,\nor drag one\nhere\nfrom\n\npost it\nthe mailbox\n58 so far\n\n1dfdf\n\n12 dec\n\n非常有意思的自我介绍网站，能在里面逗留好久哈哈哈哈。祝福你天天开心～\n\n10 dec\n\ngreetings from seattle , very cool portfolio\n\n10 dec\n\npage 1 of 20",
+    "form": [
+      "<form class=\"pc pc-blank\" id=\"pc-form\" autocomplete=\"off\"><div class=\"pc-msg\"><textarea id=\"pc-text\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" spellcheck=\"false\" maxlength=\"240\" rows=\"5\" placeholder=\"whatever's on your mind.\" aria-label=\"your postcard\"></textarea> <span class=\"pc-count\" id=\"pc-count\" aria-hidden=\"true\"></span><span class=\"type-cursor\" style=\"left: 2px; top: 9px;\"></span></div><div class=\"pc-side\"><div class=\"pc-stamp-slot\" id=\"pc-slot\"><svg class=\"slot-edge\" viewBox=\"-1 -1 98 122\" aria-hidden=\"true\"><path d=\"M2.15 0L3.85 0A2.15 2.15 0 0 0 8.15 0L9.85 0A2.15 2.15 0 0 0 14.15 0L15.85 0A2.15 2.15 0 0 0 20.15 0L21.85 0A2.15 2.15 0 0 0 26.15 0L27.85 0A2.15 2.15 0 0 0 32.15 0L33.85 0A2.15 2.15 0 0 0 38.15 0L39.85 0A2.15 2.15 0 0 0 44.15 0L45.85 0A2.15 2.15 0 0 0 50.15 0L51.85 0A2.15 2.15 0 0 0 56.15 0L57.85 0A2.15 2.15 0 0 0 62.15 0L63.85 0A2.15 2.15 0 0 0 68.15 0L69.85 0A2.15 2.15 0 0 0 74.15 0L75.85 0A2.15 2.15 0 0 0 80.15 0L81.85 0A2.15 2.15 0 0 0 86.15 0L87.85 0A2.15 2.15 0 0 0 92.15 0L93.85 0A2.15 2.15 0 0 0 96 2.15L96 3.85A2.15 2.15 0 0 0 96 8.15L96 9.85A2.15 2.15 0 0 0 96 14.15L96 15.85A2.15 2.15 0 0 0 96 20.15L96 21.85A2.15 2.15 0 0 0 96 26.15L96 27.85A2.15 2.15 0 0 0 96 32.15L96 33.85A2.15 2.15 0 0 0 96 38.15L96 39.85A2.15 2.15 0 0 0 96 44.15L96 45.85A2.15 2.15 0 0 0 96 50.15L96 51.85A2.15 2.15 0 0 0 96 56.15L96 57.85A2.15 2.15 0 0 0 96 62.15L96 63.85A2.15 2.15 0 0 0 96 68.15L96 69.85A2.15 2.15 0 0 0 96 74.15L96 75.85A2.15 2.15 0 0 0 96 80.15L96 81.85A2.15 2.15 0 0 0 96 86.15L96 87.85A2.15 2.15 0 0 0 96 92.15L96 93.85A2.15 2.15 0 0 0 96 98.15L96 99.85A2.15 2.15 0 0 0 96 104.15L96 105.85A2.15 2.15 0 0 0 96 110.15L96 111.85A2.15 2.15 0 0 0 96 116.15L96 117.85A2.15 2.15 0 0 0 93.85 120L92.15 120A2.15 2.15 0 0 0 87.85 120L86.15 120A2.15 2.15 0 0 0 81.85 120L80.15 120A2.15 2.15 0 0 0 75.85 120L74.15 120A2.15 2.15 0 0 0 69.85 120L68.15 120A2.15 2.15 0 0 0 63.85 120L62.15 120A2.15 2.15 0 0 0 57.85 120L56.15 120A2.15 2.15 0 0 0 51.85 120L50.15 120A2.15 2.15 0 0 0 45.85 120L44.15 120A2.15 2.15 0 0 0 39.85 120L38.15 120A2.15 2.15 0 0 0 33.85 120L32.15 120A2.15 2.15 0 0 0 27.85 120L26.15 120A2.15 2.15 0 0 0 21.85 120L20.15 120A2.15 2.15 0 0 0 15.85 120L14.15 120A2.15 2.15 0 0 0 9.85 120L8.15 120A2.15 2.15 0 0 0 3.85 120L2.15 120A2.15 2.15 0 0 0 0 117.85L0 116.15A2.15 2.15 0 0 0 0 111.85L0 110.15A2.15 2.15 0 0 0 0 105.85L0 104.15A2.15 2.15 0 0 0 0 99.85L0 98.15A2.15 2.15 0 0 0 0 93.85L0 92.15A2.15 2.15 0 0 0 0 87.85L0 86.15A2.15 2.15 0 0 0 0 81.85L0 80.15A2.15 2.15 0 0 0 0 75.85L0 74.15A2.15 2.15 0 0 0 0 69.85L0 68.15A2.15 2.15 0 0 0 0 63.85L0 62.15A2.15 2.15 0 0 0 0 57.85L0 56.15A2.15 2.15 0 0 0 0 51.85L0 50.15A2.15 2.15 0 0 0 0 45.85L0 44.15A2.15 2.15 0 0 0 0 39.85L0 38.15A2.15 2.15 0 0 0 0 33.85L0 32.15A2.15 2.15 0 0 0 0 27.85L0 26.15A2.15 2.15 0 0 0 0 21.85L0 20.15A2.15 2.15 0 0 0 0 15.85L0 14.15A2.15 2.15 0 0 0 0 9.85L0 8.15A2.15 2.15 0 0 0 0 3.85L0 2.15A2.15 2.15 0 0 0 2.15 0Z\"></path></svg><span>pick a stamp<br>from above,<br>or drag one<br>here</span></div><label class=\"pc-lines pc-from\"><span class=\"cap\" aria-hidden=\"true\">from</span><i></i><i></i><i></i><textarea id=\"pc-from\" rows=\"3\" maxlength=\"30\" placeholder=\"a stranger\" spellcheck=\"false\" data-gramm=\"false\" data-gramm_editor=\"false\" data-enable-grammarly=\"false\" aria-label=\"sign it, if you want (optional)\"></textarea></label></div></form>"
+    ]
+  },
+  "mobile": {
+    "scroll": 0,
+    "portrait": {
+      "x": -11.390625,
+      "y": 201.203125,
+      "width": 158.390625,
+      "height": 158.390625,
+      "top": 201.203125,
+      "right": 147,
+      "bottom": 359.59375,
+      "left": -11.390625
+    }
+  }
+}
