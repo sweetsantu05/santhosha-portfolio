@@ -21,7 +21,7 @@ export const apprenticeshipSummary = 'During a one-year software development app
 export const engineeringContributions = [
   {
     title: 'Backend development',
-    text: 'Contributed to REST APIs using C# and ASP.NET Core Web API. Worked with controllers, services, repository-based architecture, dependency injection, validation, authentication and authorization, database integration, and frontend-backend debugging. I also worked on role-based access and session-management features.',
+    text: 'Contributed to REST APIs using C# and ASP.NET Core Web API: controllers, services, repositories, dependency injection and validation. Worked with PostgreSQL and MongoDB integration, token validation, role-based access and session management.',
   },
   {
     title: 'Frontend development',
@@ -33,7 +33,7 @@ export const engineeringContributions = [
   },
   {
     title: 'Testing and quality',
-    text: 'Used Playwright for end-to-end, smoke, and regression testing. Tested features and API integrations, investigated failures, and used traces, screenshots, and reports where available to validate behavior, including licensing-related flows.',
+    text: 'Used Playwright and Selenium for browser automation, alongside API, smoke, regression and end-to-end checks. Investigated failures and used traces, screenshots and reports to validate behavior, including licensing-related flows.',
   },
   {
     title: 'Real-time features',
@@ -41,13 +41,13 @@ export const engineeringContributions = [
   },
   {
     title: 'Engineering collaboration',
-    text: 'Used Git and feature branches in version-controlled workflows, and worked with teammates to debug and integrate changes across application components.',
+    text: 'Used Git, feature branches and Azure DevOps workflows. Worked with teammates to debug and integrate changes across application components.',
   },
 ]
 
 export const toolkit = [
   { name: 'Python & FastAPI', description: 'API and backend work in the incident management project and personal practice.', context: 'personal project' },
-  { name: 'Java & Spring Boot', description: 'Backend application setup and persistence in a collaboration platform under development.', context: 'personal project' },
+  { name: 'Java & Spring Boot', description: 'Backend fundamentals and earlier application scaffolds.', context: 'learning and practice' },
   { name: 'C# & ASP.NET Core', description: 'REST APIs and application development during my Wise Work apprenticeship.', context: 'apprenticeship' },
   { name: 'React & TypeScript', description: 'Reusable interfaces and frontend-to-API integration.', context: 'apprenticeship and personal projects' },
   { name: 'PostgreSQL & SQL', description: 'Relational persistence and database integration.', context: 'apprenticeship and personal projects' },

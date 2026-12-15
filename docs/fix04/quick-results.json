@@ -1,0 +1,112 @@
+{
+  "entrance": [
+    {
+      "theme": "light",
+      "width": 390,
+      "ratio": 1,
+      "before": 2977,
+      "y": 2977,
+      "max": 3015,
+      "overlays": 0,
+      "opacity": "1",
+      "phase": "done"
+    }
+  ],
+  "audio": {
+    "navigationPeak": 0.00009405731543665752,
+    "themePeak": 0.010476114228367805
+  },
+  "player": {
+    "src": "http://127.0.0.1:5173/audio/human-reading.mp3",
+    "paused": false,
+    "time": 2.050301,
+    "duration": 135.549375,
+    "ready": 4,
+    "renderedPeak": 0.253298282623291,
+    "seek": 66.973974,
+    "contexts": 1,
+    "mute": true
+  },
+  "physics": {
+    "geometry": {
+      "width": 720,
+      "height": 330,
+      "charWidth": 230,
+      "charRight": 8,
+      "charBottom": 1,
+      "headX": 597,
+      "headY": 170.3,
+      "expectedX": 597,
+      "expectedY": 170.3
+    },
+    "tidy": true,
+    "throwBodies": [
+      {
+        "id": "book",
+        "x": 46.09,
+        "y": 302.1
+      },
+      {
+        "id": "cassette",
+        "x": 130.18,
+        "y": 302.93
+      },
+      {
+        "id": "camera",
+        "x": 217.89,
+        "y": 299.41
+      },
+      {
+        "id": "nokia",
+        "x": 276.23,
+        "y": 292.07
+      },
+      {
+        "id": "watch",
+        "x": 506.83,
+        "y": 269.01
+      },
+      {
+        "id": "duck",
+        "x": 313.28,
+        "y": 313.61
+      },
+      {
+        "id": "chai",
+        "x": 324.84,
+        "y": 279.73
+      },
+      {
+        "id": "hourglass",
+        "x": 29.8,
+        "y": 245.6
+      },
+      {
+        "id": "feather",
+        "x": 72.54,
+        "y": 223.35
+      },
+      {
+        "id": "flute",
+        "x": 180.97,
+        "y": 266.57
+      },
+      {
+        "id": "nautilus",
+        "x": 278.47,
+        "y": 238.55
+      },
+      {
+        "id": "magnifier",
+        "x": 195.27,
+        "y": 252.26
+      },
+      {
+        "id": "tripod",
+        "x": 440.76,
+        "y": 309.26
+      }
+    ]
+  },
+  "errors": []
+}

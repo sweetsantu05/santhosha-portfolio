@@ -1,0 +1,1676 @@
+[
+  {
+    "width": 1440,
+    "route": "/",
+    "placement": "home",
+    "text": "curious?",
+    "rect": {
+      "x": 480,
+      "y": 249.51979064941406,
+      "width": 85.91070556640625,
+      "height": 35.44065856933594,
+      "top": 249.51979064941406,
+      "right": 565.9107055664062,
+      "bottom": 284.96044921875,
+      "left": 480
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 16px 4px",
+    "origin": "0px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 480,
+          "y": 249.51979064941406,
+          "width": 85.91070556640625,
+          "height": 35.44065856933594,
+          "top": 249.51979064941406,
+          "right": 565.9107055664062,
+          "bottom": 284.96044921875,
+          "left": 480
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">curious?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 480,
+          "y": 249.5,
+          "width": 84.828125,
+          "height": 32.5,
+          "top": 249.5,
+          "right": 564.828125,
+          "bottom": 282,
+          "left": 480
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">curious?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 384,
+          "y": 262,
+          "width": 112,
+          "height": 112,
+          "top": 262,
+          "right": 496,
+          "bottom": 374,
+          "left": 384
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\""
+      },
+      {
+        "tag": "SECTION",
+        "cls": "profile",
+        "rect": {
+          "x": 360,
+          "y": 262,
+          "width": 720,
+          "height": 130,
+          "top": 262,
+          "right": 1080,
+          "bottom": 392,
+          "left": 360
+        },
+        "position": "relative",
+        "html": "<section class=\"profile\"><div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "placement": "home",
+    "text": "who turned off the lights?",
+    "rect": {
+      "x": 480,
+      "y": 249.51979064941406,
+      "width": 213.1143798828125,
+      "height": 39.88273620605469,
+      "top": 249.51979064941406,
+      "right": 693.1143798828125,
+      "bottom": 289.40252685546875,
+      "left": 480
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 16px 4px",
+    "origin": "0px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 480,
+          "y": 249.51979064941406,
+          "width": 213.1143798828125,
+          "height": 39.88273620605469,
+          "top": 249.51979064941406,
+          "right": 693.1143798828125,
+          "bottom": 289.40252685546875,
+          "left": 480
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 480,
+          "y": 249.5,
+          "width": 212.109375,
+          "height": 32.5,
+          "top": 249.5,
+          "right": 692.109375,
+          "bottom": 282,
+          "left": 480
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 384,
+          "y": 262,
+          "width": 112,
+          "height": 112,
+          "top": 262,
+          "right": 496,
+          "bottom": 374,
+          "left": 384
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\""
+      },
+      {
+        "tag": "SECTION",
+        "cls": "profile",
+        "rect": {
+          "x": 360,
+          "y": 262,
+          "width": 720,
+          "height": 130,
+          "top": 262,
+          "right": 1080,
+          "bottom": 392,
+          "left": 360
+        },
+        "position": "relative",
+        "html": "<section class=\"profile\"><div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "placement": "home",
+    "text": "i was out walking when i took that.",
+    "rect": {
+      "x": 480,
+      "y": 249.51979064941406,
+      "width": 268.4244384765625,
+      "height": 41.81419372558594,
+      "top": 249.51979064941406,
+      "right": 748.4244384765625,
+      "bottom": 291.333984375,
+      "left": 480
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 16px 4px",
+    "origin": "0px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 480,
+          "y": 249.51979064941406,
+          "width": 268.4244384765625,
+          "height": 41.81419372558594,
+          "top": 249.51979064941406,
+          "right": 748.4244384765625,
+          "bottom": 291.333984375,
+          "left": 480
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 480,
+          "y": 249.5,
+          "width": 267.453125,
+          "height": 32.5,
+          "top": 249.5,
+          "right": 747.453125,
+          "bottom": 282,
+          "left": 480
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 384,
+          "y": 262,
+          "width": 112,
+          "height": 112,
+          "top": 262,
+          "right": 496,
+          "bottom": 374,
+          "left": 384
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\""
+      },
+      {
+        "tag": "SECTION",
+        "cls": "profile",
+        "rect": {
+          "x": 360,
+          "y": 262,
+          "width": 720,
+          "height": 130,
+          "top": 262,
+          "right": 1080,
+          "bottom": 392,
+          "left": 360
+        },
+        "position": "relative",
+        "html": "<section class=\"profile\"><div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "placement": "footer",
+    "text": "curious?",
+    "rect": {
+      "x": 824.5872192382812,
+      "y": 671.9195556640625,
+      "width": 86.41278076171875,
+      "height": 36.89501953125,
+      "top": 671.9195556640625,
+      "right": 911,
+      "bottom": 708.8145751953125,
+      "left": 824.5872192382812
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "18px 18px 5px",
+    "origin": "84.8281px 32.5px",
+    "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 824.5872192382812,
+          "y": 671.9195556640625,
+          "width": 86.41278076171875,
+          "height": 36.89501953125,
+          "top": 671.9195556640625,
+          "right": 911,
+          "bottom": 708.8145751953125,
+          "left": 824.5872192382812
+        },
+        "position": "absolute",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">curious?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile-me me",
+        "rect": {
+          "x": 842,
+          "y": 658.078125,
+          "width": 230,
+          "height": 230,
+          "top": 658.078125,
+          "right": 1072,
+          "bottom": 888.078125,
+          "left": 842
+        },
+        "position": "absolute",
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -0.577deg;\">\n                <img class=\"me-base\" s"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile pile-ready",
+        "rect": {
+          "x": 360,
+          "y": 558.078125,
+          "width": 720,
+          "height": 330,
+          "top": 558.078125,
+          "right": 1080,
+          "bottom": 888.078125,
+          "left": 360
+        },
+        "position": "relative",
+        "html": "<div class=\"pile pile-ready\" data-pile=\"\"><div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -0.577deg"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "site-footer",
+        "rect": {
+          "x": 360,
+          "y": 413.984375,
+          "width": 720,
+          "height": 585.59375,
+          "top": 413.984375,
+          "right": 1080,
+          "bottom": 999.578125,
+          "left": 360
+        },
+        "position": "static",
+        "html": "<footer class=\"site-footer\"><div class=\"band\" aria-hidden=\"true\"></div><div class=\"end\"><p class=\"end-hi\" id=\"footer-greeting\">done for the day? go do something fun :)</p><a href=\"human.html\">read the human side<svg clas"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "placement": "footer",
+    "text": "who turned off the lights?",
+    "rect": {
+      "x": 697.4804077148438,
+      "y": 671.9195556640625,
+      "width": 213.51959228515625,
+      "height": 43.556396484375,
+      "top": 671.9195556640625,
+      "right": 911,
+      "bottom": 715.4759521484375,
+      "left": 697.4804077148438
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "18px 18px 5px",
+    "origin": "212.109px 32.5px",
+    "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 697.4804077148438,
+          "y": 671.9195556640625,
+          "width": 213.51959228515625,
+          "height": 43.556396484375,
+          "top": 671.9195556640625,
+          "right": 911,
+          "bottom": 715.4759521484375,
+          "left": 697.4804077148438
+        },
+        "position": "absolute",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile-me me",
+        "rect": {
+          "x": 842,
+          "y": 658.078125,
+          "width": 230,
+          "height": 230,
+          "top": 658.078125,
+          "right": 1072,
+          "bottom": 888.078125,
+          "left": 842
+        },
+        "position": "absolute",
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -0.577deg;\">\n                <img class=\"me-base\" s"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile pile-ready",
+        "rect": {
+          "x": 360,
+          "y": 558.078125,
+          "width": 720,
+          "height": 330,
+          "top": 558.078125,
+          "right": 1080,
+          "bottom": 888.078125,
+          "left": 360
+        },
+        "position": "relative",
+        "html": "<div class=\"pile pile-ready\" data-pile=\"\"><div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -0.577deg"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "site-footer",
+        "rect": {
+          "x": 360,
+          "y": 413.984375,
+          "width": 720,
+          "height": 585.59375,
+          "top": 413.984375,
+          "right": 1080,
+          "bottom": 999.578125,
+          "left": 360
+        },
+        "position": "static",
+        "html": "<footer class=\"site-footer\"><div class=\"band\" aria-hidden=\"true\"></div><div class=\"end\"><p class=\"end-hi\" id=\"footer-greeting\">done for the day? go do something fun :)</p><a href=\"human.html\">read the human side<svg clas"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "placement": "footer",
+    "text": "i was out walking when i took that.",
+    "rect": {
+      "x": 642.2125244140625,
+      "y": 671.9195556640625,
+      "width": 268.7874755859375,
+      "height": 46.452880859375,
+      "top": 671.9195556640625,
+      "right": 911,
+      "bottom": 718.3724365234375,
+      "left": 642.2125244140625
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "18px 18px 5px",
+    "origin": "267.453px 32.5px",
+    "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 642.2125244140625,
+          "y": 671.9195556640625,
+          "width": 268.7874755859375,
+          "height": 46.452880859375,
+          "top": 671.9195556640625,
+          "right": 911,
+          "bottom": 718.3724365234375,
+          "left": 642.2125244140625
+        },
+        "position": "absolute",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile-me me",
+        "rect": {
+          "x": 842,
+          "y": 658.078125,
+          "width": 230,
+          "height": 230,
+          "top": 658.078125,
+          "right": 1072,
+          "bottom": 888.078125,
+          "left": 842
+        },
+        "position": "absolute",
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -0.577deg;\">\n                <img class=\"me-base\" s"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile pile-ready",
+        "rect": {
+          "x": 360,
+          "y": 558.078125,
+          "width": 720,
+          "height": 330,
+          "top": 558.078125,
+          "right": 1080,
+          "bottom": 888.078125,
+          "left": 360
+        },
+        "position": "relative",
+        "html": "<div class=\"pile pile-ready\" data-pile=\"\"><div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: -0.577deg"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "site-footer",
+        "rect": {
+          "x": 360,
+          "y": 413.984375,
+          "width": 720,
+          "height": 585.59375,
+          "top": 413.984375,
+          "right": 1080,
+          "bottom": 999.578125,
+          "left": 360
+        },
+        "position": "static",
+        "html": "<footer class=\"site-footer\"><div class=\"band\" aria-hidden=\"true\"></div><div class=\"end\"><p class=\"end-hi\" id=\"footer-greeting\">done for the day? go do something fun :)</p><a href=\"human.html\">read the human side<svg clas"
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "placement": "about",
+    "text": "curious?",
+    "rect": {
+      "x": 889.2235717773438,
+      "y": 84.55934143066406,
+      "width": 85.91064453125,
+      "height": 35.44065856933594,
+      "top": 84.55934143066406,
+      "right": 975.1342163085938,
+      "bottom": 120,
+      "left": 889.2235717773438
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 4px",
+    "origin": "84.8281px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 889.2235717773438,
+          "y": 84.55934143066406,
+          "width": 85.91064453125,
+          "height": 35.44065856933594,
+          "top": 84.55934143066406,
+          "right": 975.1342163085938,
+          "bottom": 120,
+          "left": 889.2235717773438
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">curious?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 889.171875,
+          "y": 87.5,
+          "width": 84.828125,
+          "height": 32.5,
+          "top": 87.5,
+          "right": 974,
+          "bottom": 120,
+          "left": 889.171875
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">curious?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 960,
+          "y": 100,
+          "width": 96,
+          "height": 96,
+          "top": 100,
+          "right": 1056,
+          "bottom": 196,
+          "left": 960
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d:160ms\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\" r"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "page-head about-head",
+        "rect": {
+          "x": 360,
+          "y": 56,
+          "width": 720,
+          "height": 170,
+          "top": 56,
+          "right": 1080,
+          "bottom": 226,
+          "left": 360
+        },
+        "position": "static",
+        "html": "<section class=\"page-head about-head\"><div><p class=\"crumb reveal visible settled\"><a href=\"index.html\">home</a> &nbsp;/&nbsp; about</p><h1 class=\"page-title reveal visible settled\" style=\"--d:80ms\">about</h1></div><div "
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "placement": "about",
+    "text": "who turned off the lights?",
+    "rect": {
+      "x": 762.0198364257812,
+      "y": 80.1172866821289,
+      "width": 213.1143798828125,
+      "height": 39.882713317871094,
+      "top": 80.1172866821289,
+      "right": 975.1342163085938,
+      "bottom": 120,
+      "left": 762.0198364257812
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 4px",
+    "origin": "212.109px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 762.0198364257812,
+          "y": 80.1172866821289,
+          "width": 213.1143798828125,
+          "height": 39.882713317871094,
+          "top": 80.1172866821289,
+          "right": 975.1342163085938,
+          "bottom": 120,
+          "left": 762.0198364257812
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 761.890625,
+          "y": 87.5,
+          "width": 212.109375,
+          "height": 32.5,
+          "top": 87.5,
+          "right": 974,
+          "bottom": 120,
+          "left": 761.890625
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 960,
+          "y": 100,
+          "width": 96,
+          "height": 96,
+          "top": 100,
+          "right": 1056,
+          "bottom": 196,
+          "left": 960
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d:160ms\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\" r"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "page-head about-head",
+        "rect": {
+          "x": 360,
+          "y": 56,
+          "width": 720,
+          "height": 170,
+          "top": 56,
+          "right": 1080,
+          "bottom": 226,
+          "left": 360
+        },
+        "position": "static",
+        "html": "<section class=\"page-head about-head\"><div><p class=\"crumb reveal visible settled\"><a href=\"index.html\">home</a> &nbsp;/&nbsp; about</p><h1 class=\"page-title reveal visible settled\" style=\"--d:80ms\">about</h1></div><div "
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "placement": "about",
+    "text": "i was out walking when i took that.",
+    "rect": {
+      "x": 706.7097778320312,
+      "y": 78.18582153320312,
+      "width": 268.42449951171875,
+      "height": 41.814178466796875,
+      "top": 78.18582153320312,
+      "right": 975.13427734375,
+      "bottom": 120,
+      "left": 706.7097778320312
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 4px",
+    "origin": "267.453px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "none",
+    "whiteSpace": "nowrap",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 706.7097778320312,
+          "y": 78.18582153320312,
+          "width": 268.42449951171875,
+          "height": 41.814178466796875,
+          "top": 78.18582153320312,
+          "right": 975.13427734375,
+          "bottom": 120,
+          "left": 706.7097778320312
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 706.546875,
+          "y": 87.5,
+          "width": 267.453125,
+          "height": 32.5,
+          "top": 87.5,
+          "right": 974,
+          "bottom": 120,
+          "left": 706.546875
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 960,
+          "y": 100,
+          "width": 96,
+          "height": 96,
+          "top": 100,
+          "right": 1056,
+          "bottom": 196,
+          "left": 960
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d:160ms\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\" r"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "page-head about-head",
+        "rect": {
+          "x": 360,
+          "y": 56,
+          "width": 720,
+          "height": 170,
+          "top": 56,
+          "right": 1080,
+          "bottom": 226,
+          "left": 360
+        },
+        "position": "static",
+        "html": "<section class=\"page-head about-head\"><div><p class=\"crumb reveal visible settled\"><a href=\"index.html\">home</a> &nbsp;/&nbsp; about</p><h1 class=\"page-title reveal visible settled\" style=\"--d:80ms\">about</h1></div><div "
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "placement": "home",
+    "text": "curious?",
+    "rect": {
+      "x": 100,
+      "y": 200.51979064941406,
+      "width": 85.91067504882812,
+      "height": 35.440673828125,
+      "top": 200.51979064941406,
+      "right": 185.91067504882812,
+      "bottom": 235.96046447753906,
+      "left": 100
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 16px 4px",
+    "origin": "0px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 100,
+          "y": 200.51979064941406,
+          "width": 85.91067504882812,
+          "height": 35.440673828125,
+          "top": 200.51979064941406,
+          "right": 185.91067504882812,
+          "bottom": 235.96046447753906,
+          "left": 100
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">curious?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 100,
+          "y": 200.5,
+          "width": 84.828125,
+          "height": 32.5,
+          "top": 200.5,
+          "right": 184.828125,
+          "bottom": 233,
+          "left": 100
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">curious?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 20,
+          "y": 211,
+          "width": 92,
+          "height": 92,
+          "top": 211,
+          "right": 112,
+          "bottom": 303,
+          "left": 20
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\""
+      },
+      {
+        "tag": "SECTION",
+        "cls": "profile",
+        "rect": {
+          "x": 0,
+          "y": 211,
+          "width": 390,
+          "height": 186.75,
+          "top": 211,
+          "right": 390,
+          "bottom": 397.75,
+          "left": 0
+        },
+        "position": "relative",
+        "html": "<section class=\"profile\"><div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "placement": "home",
+    "text": "who turned off the lights?",
+    "rect": {
+      "x": 100,
+      "y": 181.03167724609375,
+      "width": 211.68682861328125,
+      "height": 59.297210693359375,
+      "top": 181.03167724609375,
+      "right": 311.68682861328125,
+      "bottom": 240.32888793945312,
+      "left": 100
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 16px 4px",
+    "origin": "0px 52px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 100,
+          "y": 181.03167724609375,
+          "width": 211.68682861328125,
+          "height": 59.297210693359375,
+          "top": 181.03167724609375,
+          "right": 311.68682861328125,
+          "bottom": 240.32888793945312,
+          "left": 100
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 100,
+          "y": 181,
+          "width": 210,
+          "height": 52,
+          "top": 181,
+          "right": 310,
+          "bottom": 233,
+          "left": 100
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 20,
+          "y": 211,
+          "width": 92,
+          "height": 92,
+          "top": 211,
+          "right": 112,
+          "bottom": 303,
+          "left": 20
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\""
+      },
+      {
+        "tag": "SECTION",
+        "cls": "profile",
+        "rect": {
+          "x": 0,
+          "y": 211,
+          "width": 390,
+          "height": 186.75,
+          "top": 211,
+          "right": 390,
+          "bottom": 397.75,
+          "left": 0
+        },
+        "position": "relative",
+        "html": "<section class=\"profile\"><div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "placement": "home",
+    "text": "i was out walking when i took that.",
+    "rect": {
+      "x": 100,
+      "y": 181.03167724609375,
+      "width": 211.68682861328125,
+      "height": 59.297210693359375,
+      "top": 181.03167724609375,
+      "right": 311.68682861328125,
+      "bottom": 240.32888793945312,
+      "left": 100
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 16px 4px",
+    "origin": "0px 52px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 100,
+          "y": 181.03167724609375,
+          "width": 211.68682861328125,
+          "height": 59.297210693359375,
+          "top": 181.03167724609375,
+          "right": 311.68682861328125,
+          "bottom": 240.32888793945312,
+          "left": 100
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 100,
+          "y": 181,
+          "width": 210,
+          "height": 52,
+          "top": 181,
+          "right": 310,
+          "bottom": 233,
+          "left": 100
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 20,
+          "y": 211,
+          "width": 92,
+          "height": 92,
+          "top": 211,
+          "right": 112,
+          "bottom": 303,
+          "left": 20
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\""
+      },
+      {
+        "tag": "SECTION",
+        "cls": "profile",
+        "rect": {
+          "x": 0,
+          "y": 211,
+          "width": 390,
+          "height": 186.75,
+          "top": 211,
+          "right": 390,
+          "bottom": 397.75,
+          "left": 0
+        },
+        "position": "relative",
+        "html": "<section class=\"profile\"><div class=\"avatar reveal visible settled\" style=\"--d: 120ms;\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "placement": "footer",
+    "text": "curious?",
+    "rect": {
+      "x": 190.49891662597656,
+      "y": 724.5615234375,
+      "width": 86.48127746582031,
+      "height": 36.92425537109375,
+      "top": 724.5615234375,
+      "right": 276.9801940917969,
+      "bottom": 761.4857788085938,
+      "left": 190.49891662597656
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "18px 18px 5px",
+    "origin": "84.8281px 32.5px",
+    "transform": "matrix(0.999421, -0.0523774, 0.0523774, 0.999421, -0.0198112, -0.0198112)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 190.49891662597656,
+          "y": 724.5615234375,
+          "width": 86.48127746582031,
+          "height": 36.92425537109375,
+          "top": 724.5615234375,
+          "right": 276.9801940917969,
+          "bottom": 761.4857788085938,
+          "left": 190.49891662597656
+        },
+        "position": "absolute",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">curious?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile-me me",
+        "rect": {
+          "x": 232,
+          "y": 715.5625,
+          "width": 150,
+          "height": 150,
+          "top": 715.5625,
+          "right": 382,
+          "bottom": 865.5625,
+          "left": 232
+        },
+        "position": "absolute",
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;\">\n                <img class=\"me-base\" sr"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile pile-ready",
+        "rect": {
+          "x": 0,
+          "y": 615.5625,
+          "width": 390,
+          "height": 250,
+          "top": 615.5625,
+          "right": 390,
+          "bottom": 865.5625,
+          "left": 0
+        },
+        "position": "relative",
+        "html": "<div class=\"pile pile-ready\" data-pile=\"\"><div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "site-footer",
+        "rect": {
+          "x": 0,
+          "y": 438.671875,
+          "width": 390,
+          "height": 560.890625,
+          "top": 438.671875,
+          "right": 390,
+          "bottom": 999.5625,
+          "left": 0
+        },
+        "position": "static",
+        "html": "<footer class=\"site-footer\"><div class=\"band\" aria-hidden=\"true\"></div><div class=\"end\"><p class=\"end-hi\" id=\"footer-greeting\">done for the day? go do something fun :)</p><a href=\"human.html\">read the human side<svg clas"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "placement": "footer",
+    "text": "who turned off the lights?",
+    "rect": {
+      "x": 64.56632995605469,
+      "y": 724.6337890625,
+      "width": 212.4336700439453,
+      "height": 62.91925048828125,
+      "top": 724.6337890625,
+      "right": 277,
+      "bottom": 787.5530395507812,
+      "left": 64.56632995605469
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "18px 18px 5px",
+    "origin": "210px 52px",
+    "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 64.56632995605469,
+          "y": 724.6337890625,
+          "width": 212.4336700439453,
+          "height": 62.91925048828125,
+          "top": 724.6337890625,
+          "right": 277,
+          "bottom": 787.5530395507812,
+          "left": 64.56632995605469
+        },
+        "position": "absolute",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile-me me",
+        "rect": {
+          "x": 232,
+          "y": 715.5625,
+          "width": 150,
+          "height": 150,
+          "top": 715.5625,
+          "right": 382,
+          "bottom": 865.5625,
+          "left": 232
+        },
+        "position": "absolute",
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;\">\n                <img class=\"me-base\" sr"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile pile-ready",
+        "rect": {
+          "x": 0,
+          "y": 615.5625,
+          "width": 390,
+          "height": 250,
+          "top": 615.5625,
+          "right": 390,
+          "bottom": 865.5625,
+          "left": 0
+        },
+        "position": "relative",
+        "html": "<div class=\"pile pile-ready\" data-pile=\"\"><div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "site-footer",
+        "rect": {
+          "x": 0,
+          "y": 438.671875,
+          "width": 390,
+          "height": 560.890625,
+          "top": 438.671875,
+          "right": 390,
+          "bottom": 999.5625,
+          "left": 0
+        },
+        "position": "static",
+        "html": "<footer class=\"site-footer\"><div class=\"band\" aria-hidden=\"true\"></div><div class=\"end\"><p class=\"end-hi\" id=\"footer-greeting\">done for the day? go do something fun :)</p><a href=\"human.html\">read the human side<svg clas"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "placement": "footer",
+    "text": "i was out walking when i took that.",
+    "rect": {
+      "x": 64.56632995605469,
+      "y": 724.6337890625,
+      "width": 212.4336700439453,
+      "height": 62.91925048828125,
+      "top": 724.6337890625,
+      "right": 277,
+      "bottom": 787.5530395507812,
+      "left": 64.56632995605469
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "18px 18px 5px",
+    "origin": "210px 52px",
+    "transform": "matrix(0.99863, -0.052336, 0.052336, 0.99863, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 64.56632995605469,
+          "y": 724.6337890625,
+          "width": 212.4336700439453,
+          "height": 62.91925048828125,
+          "top": 724.6337890625,
+          "right": 277,
+          "bottom": 787.5530395507812,
+          "left": 64.56632995605469
+        },
+        "position": "absolute",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile-me me",
+        "rect": {
+          "x": 232,
+          "y": 715.5625,
+          "width": 150,
+          "height": 150,
+          "top": 715.5625,
+          "right": 382,
+          "bottom": 865.5625,
+          "left": 232
+        },
+        "position": "absolute",
+        "html": "<div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;\">\n                <img class=\"me-base\" sr"
+      },
+      {
+        "tag": "DIV",
+        "cls": "pile pile-ready",
+        "rect": {
+          "x": 0,
+          "y": 615.5625,
+          "width": 390,
+          "height": 250,
+          "top": 615.5625,
+          "right": 390,
+          "bottom": 865.5625,
+          "left": 0
+        },
+        "position": "relative",
+        "html": "<div class=\"pile pile-ready\" data-pile=\"\"><div class=\"pile-me me\" data-me=\"\" aria-label=\"a drawing of me, sitting behind the pile, looking unimpressed\" role=\"img\">\n            <div class=\"me-art\" style=\"--lean: 0.000deg;"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "site-footer",
+        "rect": {
+          "x": 0,
+          "y": 438.671875,
+          "width": 390,
+          "height": 560.890625,
+          "top": 438.671875,
+          "right": 390,
+          "bottom": 999.5625,
+          "left": 0
+        },
+        "position": "static",
+        "html": "<footer class=\"site-footer\"><div class=\"band\" aria-hidden=\"true\"></div><div class=\"end\"><p class=\"end-hi\" id=\"footer-greeting\">done for the day? go do something fun :)</p><a href=\"human.html\">read the human side<svg clas"
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "placement": "about",
+    "text": "curious?",
+    "rect": {
+      "x": 203.2235565185547,
+      "y": 84.55934143066406,
+      "width": 85.91065979003906,
+      "height": 35.44065856933594,
+      "top": 84.55934143066406,
+      "right": 289.13421630859375,
+      "bottom": 120,
+      "left": 203.2235565185547
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 4px",
+    "origin": "84.8281px 32.5px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 203.2235565185547,
+          "y": 84.55934143066406,
+          "width": 85.91065979003906,
+          "height": 35.44065856933594,
+          "top": 84.55934143066406,
+          "right": 289.13421630859375,
+          "bottom": 120,
+          "left": 203.2235565185547
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">curious?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 203.171875,
+          "y": 87.5,
+          "width": 84.828125,
+          "height": 32.5,
+          "top": 87.5,
+          "right": 288,
+          "bottom": 120,
+          "left": 203.171875
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">curious?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 274,
+          "y": 100,
+          "width": 96,
+          "height": 96,
+          "top": 100,
+          "right": 370,
+          "bottom": 196,
+          "left": 274
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d:160ms\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me br"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "page-head about-head",
+        "rect": {
+          "x": 0,
+          "y": 56,
+          "width": 390,
+          "height": 170,
+          "top": 56,
+          "right": 390,
+          "bottom": 226,
+          "left": 0
+        },
+        "position": "static",
+        "html": "<section class=\"page-head about-head\"><div><p class=\"crumb reveal visible settled\"><a href=\"index.html\">home</a> &nbsp;/&nbsp; about</p><h1 class=\"page-title reveal visible settled\" style=\"--d:80ms\">about</h1></div><div "
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "placement": "about",
+    "text": "who turned off the lights?",
+    "rect": {
+      "x": 78.1279296875,
+      "y": 60.702781677246094,
+      "width": 211.68682861328125,
+      "height": 59.297218322753906,
+      "top": 60.702781677246094,
+      "right": 289.81475830078125,
+      "bottom": 120,
+      "left": 78.1279296875
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 4px",
+    "origin": "210px 52px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 78.1279296875,
+          "y": 60.702781677246094,
+          "width": 211.68682861328125,
+          "height": 59.297218322753906,
+          "top": 60.702781677246094,
+          "right": 289.81475830078125,
+          "bottom": 120,
+          "left": 78.1279296875
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 78,
+          "y": 68,
+          "width": 210,
+          "height": 52,
+          "top": 68,
+          "right": 288,
+          "bottom": 120,
+          "left": 78
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">who turned off the lights?</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 274,
+          "y": 100,
+          "width": 96,
+          "height": 96,
+          "top": 100,
+          "right": 370,
+          "bottom": 196,
+          "left": 274
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d:160ms\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\" r"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "page-head about-head",
+        "rect": {
+          "x": 0,
+          "y": 56,
+          "width": 390,
+          "height": 170,
+          "top": 56,
+          "right": 390,
+          "bottom": 226,
+          "left": 0
+        },
+        "position": "static",
+        "html": "<section class=\"page-head about-head\"><div><p class=\"crumb reveal visible settled\"><a href=\"index.html\">home</a> &nbsp;/&nbsp; about</p><h1 class=\"page-title reveal visible settled\" style=\"--d:80ms\">about</h1></div><div "
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "placement": "about",
+    "text": "i was out walking when i took that.",
+    "rect": {
+      "x": 78.1279296875,
+      "y": 60.702781677246094,
+      "width": 211.68682861328125,
+      "height": 59.297218322753906,
+      "top": 60.702781677246094,
+      "right": 289.81475830078125,
+      "bottom": 120,
+      "left": 78.1279296875
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "border": "1px solid rgb(237, 237, 237)",
+    "radii": "16px 16px 4px",
+    "origin": "210px 52px",
+    "transform": "matrix(0.999391, 0.0348995, -0.0348995, 0.999391, 0, 0)",
+    "maxWidth": "210px",
+    "whiteSpace": "normal",
+    "background": "rgb(17, 17, 17)",
+    "color": "rgb(237, 237, 237)",
+    "transition": "opacity 0.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s linear(0 0%, 0.0471 2.5641%, 0.1646 5.12821%, 0.3209 7.69231%, 0.4904 10.2564%, 0.6539 12.8205%, 0.7989 15.3846%, 0.9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, 0.9947 51.2821%, 0.9884 53.8462%, 0.9851 56.4103%, 0.984 58.9744%, 0.9848 61.5385%, 0.9866 64.1026%, 0.9891 66.6667%, 0.9918 69.2308%, 0.9944 71.7949%, 0.9967 74.359%, 0.9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%)",
+    "parents": [
+      {
+        "tag": "P",
+        "cls": "me-say on",
+        "rect": {
+          "x": 78.1279296875,
+          "y": 60.702781677246094,
+          "width": 211.68682861328125,
+          "height": 59.297218322753906,
+          "top": 60.702781677246094,
+          "right": 289.81475830078125,
+          "bottom": 120,
+          "left": 78.1279296875
+        },
+        "position": "relative",
+        "html": "<p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar-say",
+        "rect": {
+          "x": 78,
+          "y": 68,
+          "width": 210,
+          "height": 52,
+          "top": 68,
+          "right": 288,
+          "bottom": 120,
+          "left": 78
+        },
+        "position": "absolute",
+        "html": "<div class=\"avatar-say\" id=\"avatar-say\"><p class=\"me-say on\" aria-hidden=\"true\">i was out walking when i took that.</p></div>"
+      },
+      {
+        "tag": "DIV",
+        "cls": "avatar reveal visible settled",
+        "rect": {
+          "x": 274,
+          "y": 100,
+          "width": 96,
+          "height": 96,
+          "top": 100,
+          "right": 370,
+          "bottom": 196,
+          "left": 274
+        },
+        "position": "relative",
+        "html": "<div class=\"avatar reveal visible settled\" style=\"--d:160ms\"><div class=\"avatar-frame\"><div data-me=\"\" data-bubble=\"#avatar-say\" aria-label=\"a drawing of me. my eyes follow your cursor; poke me if you like.\" class=\"me\" r"
+      },
+      {
+        "tag": "SECTION",
+        "cls": "page-head about-head",
+        "rect": {
+          "x": 0,
+          "y": 56,
+          "width": 390,
+          "height": 170,
+          "top": 56,
+          "right": 390,
+          "bottom": 226,
+          "left": 0
+        },
+        "position": "static",
+        "html": "<section class=\"page-head about-head\"><div><p class=\"crumb reveal visible settled\"><a href=\"index.html\">home</a> &nbsp;/&nbsp; about</p><h1 class=\"page-title reveal visible settled\" style=\"--d:80ms\">about</h1></div><div "
+      }
+    ]
+  }
+]

@@ -10,7 +10,7 @@ import './HeroIntroduction.css'
 
 function Icon({ kind }: { kind: 'work' | 'clock' | 'pin' | 'education' | 'email' | 'github' | 'linkedin' | 'resume' | 'instagram' }) {
   const paths: Record<typeof kind, ReactNode> = {
-    work: <><path d="M3 6.5h14v10H3z"/><path d="M7 6.5v-2h6v2m-10 4h14m-8-1v2h2v-2"/></>,
+    work: <path d="m7 5-5 5 5 5m6-10 5 5-5 5"/>,
     clock: <><circle cx="10" cy="10" r="7"/><path d="M10 5.7v4.5l3 1.8"/></>,
     pin: <><path d="M16 8.3c0 4.5-6 9-6 9s-6-4.5-6-9a6 6 0 1 1 12 0Z"/><circle cx="10" cy="8" r="1.7"/></>,
     education: <><path d="m2.5 7 7.5-4 7.5 4-7.5 4-7.5-4Z"/><path d="M5.5 9v4.5c2.9 2.2 6.1 2.2 9 0V9m3-2v5"/></>,
@@ -93,16 +93,15 @@ export default function HeroIntroduction() {
     <div className="profile-intro-row">
       <ProfileAvatar />
       <div className="profile-title-block" data-reveal data-reveal-delay="0.08">
-        <div className="name-title-row"><h1 id="home-title" ref={nameRef} aria-label="Santhosha Mohananda"><span className="visually-hidden">Santhosha Mohananda</span><span className="name-letters" aria-hidden="true">{'Santhosha Mohananda'.split('').map((letter, index) => letter === ' ' ? <span className="name-space" key={index}> </span> : <span className="name-letter" key={index}>{letter}</span>)}</span></h1><button className={`say-name${namePlaying ? ' is-playing' : ''}`} type="button" aria-label={namePlaying ? 'stop the musical name animation' : 'play my name on a flute'} aria-pressed={namePlaying} onClick={playName}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button></div>
-        <p className="hero-lede"><span>{profile.title}</span><span aria-hidden="true"> · </span>{profile.introduction}</p>
+        <div className="name-title-row"><h1 id="home-title" ref={nameRef} aria-label="santhosha mohananda"><span className="visually-hidden">santhosha mohananda</span><span className="name-letters" aria-hidden="true">{['santhosha', 'mohananda'].map((word, wordIndex) => <span className="name-word" key={word}>{wordIndex > 0 && ' '}{word.split('').map((letter, index) => <span className="name-letter" key={index}>{letter}</span>)}</span>)}</span></h1><button className={`say-name${namePlaying ? ' is-playing' : ''}`} type="button" aria-label={namePlaying ? 'stop the musical name animation' : 'play my name on a flute'} aria-pressed={namePlaying} onClick={playName}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button></div>
+        <p className="hero-lede">software engineer with a curious mind</p>
       </div>
     </div>
     <div className="profile-facts" aria-label="Profile details" data-reveal data-reveal-delay="0.16">
-      <p className="profile-fact" aria-label={profile.availability}><Icon kind="work"/><span>available for full-time roles</span></p>
+      <p className="profile-fact"><Icon kind="work"/><span>software engineer</span></p>
       <p className="profile-fact"><Icon kind="clock"/><span className="visually-hidden">Bengaluru time</span><BengaluruClock/></p>
-      <p className="profile-fact"><Icon kind="pin"/><span>{profile.location}</span></p>
+      <p className="profile-fact"><Icon kind="pin"/><span>bengaluru, india</span></p>
       <p className="profile-fact profile-email-fact"><Icon kind="email"/><a className="profile-email" href={`mailto:${profile.email}`}>{profile.email}</a><button className="copy-email-button" type="button" aria-label="Copy email address" title={emailCopied ? 'Copied' : 'Copy email address'} onClick={copyEmail}><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="6" width="10" height="11" rx="1.5"/><path d="M13 6V4.5A1.5 1.5 0 0 0 11.5 3h-7A1.5 1.5 0 0 0 3 4.5v8A1.5 1.5 0 0 0 4.5 14H7"/></svg></button><span className="visually-hidden" aria-live="polite">{emailCopied ? 'Email address copied' : ''}</span></p>
-      <p className="profile-fact"><Icon kind="education"/><span>{profile.education}</span></p>
     </div>
     <div className="profile-action-row" data-reveal data-reveal-delay="0.24">
       <nav className="profile-socials" aria-label="Profile links">
@@ -110,8 +109,8 @@ export default function HeroIntroduction() {
         <a className="profile-pill" href={profile.github} target="_blank" rel="noreferrer"><Icon kind="github"/>github</a>
         <span className="profile-pill is-unavailable" aria-disabled="true" title="A resume file has not been provided"><Icon kind="resume"/>resume</span>
         <a className="profile-pill" href={profile.instagram} target="_blank" rel="noreferrer"><Icon kind="instagram"/>instagram</a>
+        <QuestionAnswers />
       </nav>
-      <QuestionAnswers />
     </div>
   </section>
 }

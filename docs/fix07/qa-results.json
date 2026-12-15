@@ -1,0 +1,229 @@
+{
+  "responsive": [
+    {
+      "width": 360,
+      "theme": "light",
+      "route": "/",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "route": "/work",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "route": "/",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "route": "/work",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "/",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "/work",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "/",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "route": "/work",
+      "overflow": false,
+      "columns": 1,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "route": "/",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "route": "/work",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "route": "/",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "route": "/work",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "route": "/",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "route": "/work",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "route": "/",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "route": "/work",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "route": "/work",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "route": "/work",
+      "overflow": false,
+      "columns": 2,
+      "questions": 12,
+      "answers": 15,
+      "ratioPreserved": true,
+      "viewerContained": true
+    }
+  ],
+  "interaction": [
+    "typing, accelerate, restart, close cancellation, drag suppression, spring viewer, cursor preview, route/back cleanup",
+    "touch case navigation without hover overlay"
+  ],
+  "errors": []
+}

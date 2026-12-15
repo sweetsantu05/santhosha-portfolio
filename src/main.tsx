@@ -14,6 +14,10 @@ try {
   }
 } catch { /* The default light theme remains available when storage is disabled. */ }
 
+// Record the full-load position before teardown; the native restore may run late.
+window.addEventListener('pagehide', () => {
+  try { sessionStorage.setItem(`portfolio:scroll:${location.pathname}`, String(scrollY)) } catch { /* native restoration remains available */ }
+})
 if (window.location.pathname === '/' && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.dataset.entrance = 'pending'
 }

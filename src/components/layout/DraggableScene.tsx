@@ -6,7 +6,8 @@ import { gsap } from '../../animations/gsap'
 import { footerToys, type FooterToy } from '../../data/footerToys'
 import { featuredPaintings, type HumanPainting } from '../../data/humanGallery'
 import { MagnifierLens, PhotoViewer } from './SceneOverlays'
-import { characterReactionRegistry, reactionForToy, reactionsFor, selectReaction, isPrimaryVisibleCharacter, type CharacterExpression } from '../../data/characterReactions'
+import { safeDragFraction } from './dragCollision'
+import { characterReactionRegistry, reactionForToy, selectReaction, isPrimaryVisibleCharacter, type CharacterExpression } from '../../data/characterReactions'
 import { triggerHaptic } from '../../utils/haptics'
 import { useSound } from '../audio/SoundProvider'
 import faceOverlay from '../home/face-overlay.svg?raw'
@@ -28,7 +29,7 @@ import './DraggablePile.css'
 
 const svgById: Record<string, string> = { book, cassette, camera, nokia, watch, duck, chai, hourglass, feather, flute, nautilus, magnifier, tripod }
 const fixedDelta = 1000 / 120
-const maxSubsteps = 10
+const maxSubsteps = 40
 const maxVelocity = 28
 const pointerSpeedLimit = .72
 const toSvg = (source: string) => source.replace(/width="\d+" height="\d+"/, 'width="100%" height="100%"')
@@ -95,8 +96,10 @@ export default function DraggableScene() {
   const tidyTweensRef = useRef<gsap.core.Tween[]>([])
   const reactionRef = useRef({ priority: 0, time: 0, timer: 0 as number | ReturnType<typeof setTimeout> })
   const recentLinesRef = useRef<string[]>([])
+  const pokeStateRef = useRef({ count: 0, times: [] as number[] })
   const overheadRef = useRef(false)
   const characterRef = useRef<HTMLDivElement>(null)
+  const characterCollidersRef = useRef<Matter.Body[]>([])
   const tapeCanvasRef = useRef<HTMLCanvasElement>(null)
   const tapePointsRef = useRef<Array<{ x: number; y: number; px: number; py: number }>>([])
   const tapeActiveRef = useRef(false)
@@ -106,7 +109,7 @@ export default function DraggableScene() {
   const speech = useCharacterSpeech(characterRef)
   const speechRef = useRef(speech); speechRef.current = speech
   const setSpeech = (text: string, holdMs = 1900) => {
-    if (text) speechRef.current.start({ text, holdMs, onFinish: () => { setExpression('neutral'); reactionRef.current.priority = 0; if (characterRef.current) { delete characterRef.current.dataset.blush; delete characterRef.current.dataset.mouth } } })
+    if (text) speechRef.current.start({ text, holdMs, onFinish: () => { setExpression('neutral'); reactionRef.current.priority = 0; if (characterRef.current) { delete characterRef.current.dataset.blush; delete characterRef.current.dataset.mouth; delete characterRef.current.dataset.brow } } })
     else speechRef.current.cancel()
   }
   const [expression, setExpression] = useState<CharacterExpression>(() => document.documentElement.dataset.avatarSleep === 'true' ? 'sleepy' : 'neutral')
@@ -133,7 +136,6 @@ export default function DraggableScene() {
       if (reaction?.expressionSound === 'happy' || reaction?.expressionSound === 'surprised' || reaction?.expressionSound === 'sleepy' || reaction?.expressionSound === 'ticklish' || reaction?.expressionSound === 'wake') soundRef.current.playExpressionCue(reaction.expressionSound)
       reactionRef.current.priority = 5
       reactionRef.current.time = performance.now()
-      soundRef.current.playToyEffect('theme')
     }
     const onReaction = (event: Event) => {
       const incoming = (event as CustomEvent<Reaction>).detail ?? {}
@@ -166,7 +168,7 @@ export default function DraggableScene() {
       setSpeech(detail.message ?? '', detail.durationMs)
       setExpression(detail.expression ?? 'neutral')
       const registered = characterReactionRegistry.find(reaction => reaction.id === detail.reactionId)
-      if (characterRef.current && registered) { characterRef.current.dataset.blush = String(registered.blush); characterRef.current.dataset.mouth = registered.mouthShape }
+      if (characterRef.current && registered) { characterRef.current.dataset.blush = String(registered.blush); characterRef.current.dataset.mouth = registered.mouthShape; characterRef.current.dataset.brow = registered.eyebrowState; characterRef.current.dataset.reactionId = registered.id }
       if (registered?.expressionSound && registered.expressionSound !== 'none') soundRef.current.playExpressionCue(registered.expressionSound)
       state.priority = detail.priority ?? 1; state.time = performance.now()
       if (detail.kind === 'impact') shakeCharacter(detail.impact ?? 1, detail.direction ?? 1)
@@ -303,13 +305,16 @@ export default function DraggableScene() {
       floor = Bodies.rectangle(width / 2, height + wall / 2 - 1, width + wall * 2, wall, { isStatic: true, label: 'scene-floor', friction: .92, restitution: .035, slop: .01 })
       leftWall = Bodies.rectangle(-wall / 2 + 1, height / 2, wall, height * 3, { isStatic: true, label: 'scene-left', friction: .7, restitution: .12, slop: .01 })
       rightWall = Bodies.rectangle(width + wall / 2 - 1, height / 2, wall, height * 3, { isStatic: true, label: 'scene-right', friction: .7, restitution: .12, slop: .01 })
-      const characterWidth = Math.min(230, width * .33)
-      const cx = width - characterWidth * .5 - 24 * unit
-      const cy = height - characterWidth * .5 - 16 * unit
-      const head = Bodies.circle(cx, cy - characterWidth * .12, characterWidth * .2, { isStatic: true, label: 'character-head', friction: .82, restitution: .02, slop: .01 })
-      const torso = Bodies.trapezoid(cx, cy + characterWidth * .24, characterWidth * .32, characterWidth * .35, .32, { isStatic: true, label: 'character-torso', friction: .82, restitution: .025, slop: .01 })
-      const shoulder = Bodies.rectangle(cx, cy + characterWidth * .04, characterWidth * .52, characterWidth * .12, { isStatic: true, label: 'character-shoulders', chamfer: { radius: characterWidth * .05 }, friction: .82, restitution: .025, slop: .01 })
+      // Public pile.js uses these three shapes in the rendered character's coordinates.
+      const stageBox = scene.getBoundingClientRect(), box = characterRef.current!.getBoundingClientRect()
+      const characterWidth = box.width, left = box.left - stageBox.left, top = box.top - stageBox.top
+      const options = { isStatic: true, friction: .4, restitution: .45, slop: .01 }
+      const head = Bodies.circle(left + characterWidth * .5, top + characterWidth * .31, characterWidth * .23, { ...options, label: 'character-head' })
+      const torso = Bodies.rectangle(left + characterWidth * .49, top + characterWidth * .49, characterWidth * .3, characterWidth * .26, { ...options, label: 'character-torso', chamfer: { radius: characterWidth * .09 } })
+      const shoulder = Bodies.fromVertices(left + characterWidth * .5, top + characterWidth * .84, [[{ x: -.2 * characterWidth, y: -.17 * characterWidth },{ x: .22 * characterWidth, y: -.17 * characterWidth },{ x: .43 * characterWidth, y: .17 * characterWidth },{ x: -.43 * characterWidth, y: .17 * characterWidth }]], { ...options, label: 'character-shoulders' })
+      scene.dataset.colliderHeadX = head.position.x.toFixed(2); scene.dataset.colliderHeadY = head.position.y.toFixed(2); scene.dataset.colliderHeadRadius = String(characterWidth * .23)
       characterBodies = [head, torso, shoulder]
+      characterCollidersRef.current = characterBodies
       Composite.add(engine.world, [floor, leftWall, rightWall, ...characterBodies])
     }
     function bounds() {
@@ -345,7 +350,7 @@ export default function DraggableScene() {
       const y = -bodyHeight / 2 - 32 - above
       const body = createToyBody(config, x, y, unit)
       Body.setStatic(body, true)
-      Body.setAngle(body, index % 2 ? -.035 : .035)
+      Body.setAngle(body, config.id === 'tripod' ? (Math.random() < .5 ? -1 : 1) * (1.4 + .25 * Math.random()) : (Math.random() - .5) * 1.4)
       const node = scene.querySelector<HTMLButtonElement>(`[data-pile-item="${config.id}"]`)
       const toy = { config, body, node, scale: unit, baseZ: 2 + index }
       toysRef.current.push(toy)
@@ -367,13 +372,14 @@ export default function DraggableScene() {
     function recoverOutOfBounds() {
       for (const toy of toysRef.current) {
         const body = toy.body
+        if (body.isStatic) continue
         const bounds = body.bounds
         let x = body.position.x, y = body.position.y, vx = body.velocity.x, vy = body.velocity.y
         const halfW = (bounds.max.x - bounds.min.x) / 2, halfH = (bounds.max.y - bounds.min.y) / 2
         let changed = false
         if (bounds.min.x < -2) { x += -bounds.min.x + 2; vx = Math.abs(vx) * .38; changed = true }
         if (bounds.max.x > width + 2) { x -= bounds.max.x - width + 2; vx = -Math.abs(vx) * .38; changed = true }
-        if (bounds.min.y < -Math.max(140, height * .45)) { y = halfH + 2; vy = Math.abs(vy) * .24; changed = true }
+        if (bounds.min.y < -Math.max(140, height * .45) && body.velocity.y < 0) { y = halfH + 2; vy = Math.abs(vy) * .24; changed = true }
         if (bounds.max.y > height + 3) { y -= bounds.max.y - height + 3; vy = -Math.abs(vy) * .22; changed = true }
         if (changed) { Body.setPosition(body, { x: clamp(x, halfW + 2, width - halfW - 2), y: clamp(y, halfH + 1, height - halfH - 1) }); Body.setVelocity(body, { x: vx, y: vy }); Sleeping.set(body, false) }
         if (body.speed > maxVelocity) Body.setVelocity(body, { x: body.velocity.x * maxVelocity / body.speed, y: body.velocity.y * maxVelocity / body.speed })
@@ -418,7 +424,8 @@ export default function DraggableScene() {
       lastFrameRef.current = time
       accumulatorRef.current = Math.min(accumulatorRef.current + elapsed, fixedDelta * maxSubsteps)
       let steps = 0
-      while (accumulatorRef.current >= fixedDelta && steps < maxSubsteps) { Engine.update(engine, fixedDelta); recoverOutOfBounds(); accumulatorRef.current -= fixedDelta; steps++ }
+      const stepDelta = dragRef.current || toysRef.current.some(toy => toy.body.speed > 10) ? fixedDelta / 4 : fixedDelta
+      while (accumulatorRef.current >= stepDelta && steps < maxSubsteps) { Engine.update(engine, stepDelta); recoverOutOfBounds(); accumulatorRef.current -= stepDelta; steps++ }
       draw()
       frameRef.current = requestAnimationFrame(tick)
     }
@@ -436,6 +443,9 @@ export default function DraggableScene() {
       }
       poses.forEach((toy, index) => {
         const timer = window.setTimeout(() => {
+          // Spawn when released, rather than stacking all waiting static bodies
+          // above the stage where boundary recovery used to pile them together.
+          Body.setPosition(toy.body, { x: toy.body.position.x, y: -toy.config.height * toy.scale * .6 - 20 })
           Body.setStatic(toy.body, false); Sleeping.set(toy.body, false)
           Body.setVelocity(toy.body, { x: (index % 2 ? -1 : 1) * .25, y: 0 })
           dropTimersRef.current = dropTimersRef.current.filter(item => item !== timer)
@@ -499,10 +509,11 @@ export default function DraggableScene() {
     const item = toysRef.current.find(toy => toy.config.id === id)
     if (!item || item.body.isStatic) return
     event.preventDefault()
+    soundRef.current.playInteraction('tick', event.clientX)
     soundRef.current.playToyEffect('pickup', id)
     const p = point(event), body = item.body
     const localX = p.x - body.position.x, localY = p.y - body.position.y
-      const constraint = Constraint.create({ bodyB: body, pointA: { x: p.x, y: p.y }, pointB: { x: localX * Math.cos(body.angle) + localY * Math.sin(body.angle), y: -localX * Math.sin(body.angle) + localY * Math.cos(body.angle) }, length: 0, stiffness: .24, damping: .18 })
+    const constraint = Constraint.create({ bodyB: body, pointA: { x: p.x, y: p.y }, pointB: { x: localX, y: localY }, length: 0, stiffness: .16, damping: .08 })
     dragRef.current = { id, pointerId: event.pointerId, constraint, x: p.x, y: p.y, lastX: p.x, lastY: p.y, lastTime: performance.now(), vx: 0, vy: 0, moved: 0 }
     Composite.add(engineRef.current!.world, constraint)
     item.node?.setPointerCapture(event.pointerId)
@@ -525,7 +536,13 @@ export default function DraggableScene() {
     drag.vy = drag.vy * .35 + (nextY - drag.y) / dt * .65
     if (drag.id === 'cassette' && soundRef.current.playing) soundRef.current.setMovementGain(clamp(1 - Math.hypot(drag.vx, drag.vy) * 1.35, .48, 1))
     drag.moved += step; drag.x = nextX; drag.y = nextY; drag.lastX = p.x; drag.lastY = p.y; drag.lastTime = now
-    drag.constraint.pointA = { x: nextX, y: nextY }
+    const anchor = drag.constraint.pointB
+    const desired = { x: nextX - anchor.x, y: nextY - anchor.y }
+    const fraction = safeDragFraction(item.body, desired, characterCollidersRef.current)
+    drag.constraint.pointA = {
+      x: item.body.position.x + (desired.x - item.body.position.x) * fraction + anchor.x,
+      y: item.body.position.y + (desired.y - item.body.position.y) * fraction + anchor.y,
+    }
     const character = characterRef.current
     const head = character?.getBoundingClientRect()
     if (head && event.clientX >= head.left && event.clientX <= head.right && event.clientY < head.top + head.height * .2 && event.clientY > head.top - head.height) {
@@ -544,8 +561,10 @@ export default function DraggableScene() {
     lastDragMovedRef.current = drag.moved >= 12
     if (item) {
       if (id === 'cassette') soundRef.current.setMovementGain(1)
-      Body.setVelocity(item.body, { x: cancelled ? 0 : clamp(drag.vx * 16.667, -maxVelocity, maxVelocity), y: cancelled ? 0 : clamp(drag.vy * 16.667, -maxVelocity, maxVelocity) })
-      Body.setAngularVelocity(item.body, cancelled ? 0 : clamp((drag.vx - drag.vy) * .006, -.28, .28))
+      // Release the spring's measured momentum; injecting pointer velocity can
+      // launch a blocked object into the obstacle it is pressed against.
+      Body.setVelocity(item.body, { x: cancelled ? 0 : clamp(item.body.velocity.x, -maxVelocity, maxVelocity), y: cancelled ? 0 : clamp(item.body.velocity.y, -maxVelocity, maxVelocity) })
+      Body.setAngularVelocity(item.body, cancelled ? 0 : clamp(item.body.angularVelocity, -.28, .28))
       Sleeping.set(item.body, false)
       if (item.node) { item.node.style.zIndex = String(item.baseZ); item.node.classList.remove('is-dragging'); try { item.node.releasePointerCapture(event.pointerId) } catch { /* Pointer capture may already be released by the browser. */ } }
       if (drag.moved < 12) {
@@ -576,7 +595,7 @@ export default function DraggableScene() {
     void cameraNode?.offsetWidth
     cameraNode?.classList.add('camera-shutter')
     window.setTimeout(() => cameraNode?.classList.remove('camera-shutter'), 280)
-    soundRef.current.playToyEffect('pickup', 'camera', .7)
+    soundRef.current.playInteraction('flick')
     setStatus(`Photograph developed: ${painting.title ?? 'painting'}. Click the print to view or save it.`)
   }
 
@@ -597,9 +616,23 @@ export default function DraggableScene() {
   }
 
   function pokeCharacter() {
-    soundRef.current.playToyEffect('character')
-    const reaction = reactionsFor('footer-touch', 'footer')[0]
-    if (reaction) window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: { message: reaction.text, expression: reaction.expression, priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup', target: 'footer', reactionId: reaction.id } }))
+    soundRef.current.playInteraction('boop')
+    const now = performance.now(), state = pokeStateRef.current
+    state.count++
+    state.times = [...state.times.filter(time => now - time < 2500), now]
+    // The reference distinguishes ordinary pokes, repeated rapid pokes and milestones.
+    const trigger = state.times.length >= 6 ? 'reference-ignoring'
+      : state.count % 8 === 0 ? 'reference-lots'
+      : state.count >= 10 && state.count % 4 === 2 ? 'reference-flirt'
+      : state.times.length >= 3 ? 'reference-annoyed' : 'reference-poke'
+    const reaction = selectReaction(trigger, 'footer', recentLinesRef.current)
+    if (!reaction) return
+    recentLinesRef.current = [...recentLinesRef.current, reaction.id].slice(-12)
+    if (characterRef.current) characterRef.current.dataset.pokeCount = String(state.count)
+    window.dispatchEvent(new CustomEvent('portfolio:avatar-speech', { detail: {
+      message: reaction.text.replaceAll('{{count}}', String(state.count)), expression: reaction.expression,
+      priority: reaction.priority, durationMs: reaction.durationMs, kind: 'pickup', target: 'footer', reactionId: reaction.id,
+    } }))
   }
   function reactToCollection(collection: string) {
     const reaction = selectReaction(`reference-${collection}`, 'footer', recentLinesRef.current)
@@ -614,6 +647,9 @@ export default function DraggableScene() {
     reactToCollection('tidy')
     const stage = stageRef.current
     if (!stage) return
+    setMagnifierAt(null); setOpenPhoto(null)
+    setPhotos([])
+    soundRef.current.pause(); soundRef.current.stopFluteSequence(); soundRef.current.setMovementGain(1)
     triggerHaptic('poof')
     soundRef.current.playToyEffect('tidy')
     root.current?.classList.remove('is-interacting')
@@ -628,10 +664,11 @@ export default function DraggableScene() {
     tidyTweensRef.current.forEach(tween => tween.kill()); tidyTweensRef.current = []
     const margin = 10, gap = 8, rowTargets: Array<{ toy: LiveToy; x: number; y: number }> = []
     let cursorX = margin, rowY = stage.clientHeight - margin, rowHeight = 0
-    for (const toy of toysRef.current) {
+    for (const toy of toysRef.current.filter(item => !item.config.id.startsWith('photo-'))) {
       const bodyWidth = (toy.config.bodyWidth ?? toy.config.width) * toy.scale
       const bodyHeight = (toy.config.bodyHeight ?? toy.config.height) * toy.scale
-      if (cursorX + bodyWidth / 2 > stage.clientWidth - margin) { cursorX = margin; rowY -= rowHeight + gap; rowHeight = 0 }
+      const characterLeft = (characterRef.current?.getBoundingClientRect().left ?? stage.getBoundingClientRect().right) - stage.getBoundingClientRect().left
+      if (cursorX + bodyWidth > characterLeft - gap) { cursorX = margin; rowY -= rowHeight + gap; rowHeight = 0 }
       rowTargets.push({ toy, x: cursorX + bodyWidth / 2, y: rowY - bodyHeight / 2 })
       cursorX += bodyWidth + gap; rowHeight = Math.max(rowHeight, bodyHeight)
     }
@@ -670,7 +707,7 @@ export default function DraggableScene() {
       <div className="pile-character-wrap" data-character-instance="footer"><div className={`pile-character${expression !== 'neutral' ? ` is-${expression}` : ''}`} ref={characterRef} data-expression={expression} role="button" tabIndex={0} aria-label="Tap the illustrated character to get a reaction" onClick={pokeCharacter} onKeyDown={onCharacterKeyDown}>
         <div className="pile-character-art"><img className="character-base character-light" src="/avatar/me.webp" alt="" /><img className="character-base character-dark" src="/avatar/me-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-l.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-l-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-r.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-r-dark.svg" alt="" /><div className="avatar-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay.replaceAll('me1-', 'footer-me-') }} /></div>
       </div>
-      <CharacterSpeechBubble state={speech.state} className="pile-speech" /></div>
+      <CharacterSpeechBubble state={speech.state} className="pile-speech" placement="footer" /></div>
       {footerToys.map((toy, index) => <button key={toy.id} ref={node => { const current = toysRef.current.find(value => value.config.id === toy.id); if (current) current.node = node }} type="button" className={`pile-object${toy.id === 'cassette' && sound.playing ? ' cassette-playing' : ''}`} data-pile-item={toy.id} aria-label={`${toy.label}. ${toy.id === 'magnifier' ? 'Double-click to magnify the page. ' : ''}${toy.id === 'camera' ? 'Tap to take a photograph. ' : ''}${toy.id === 'flute' ? 'Tap to play a short note sequence. ' : ''}${toy.id === 'cassette' ? 'Tap to play or pause the cassette. ' : ''}Drag to throw, use arrow keys to move, or Home to tidy the pile.`} style={{ '--toy-z': String(2 + index), width: `${toy.width * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${toy.height * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, toy.id)} onPointerMove={move} onPointerUp={event => end(event, toy.id)} onPointerCancel={event => end(event, toy.id, true)} onDoubleClick={toy.id === 'magnifier' ? openMagnifier : undefined} onClick={event => { if (event.detail !== 0) return; if (toy.id === 'camera') takePhoto(toysRef.current.find(item => item.config.id === 'camera')); if (toy.id === 'flute') playFlute(event.clientX || innerWidth / 2); if (toy.id === 'cassette') { if (sound.playing) sound.pause(); else void sound.play() }; if (toy.id === 'magnifier') openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }) }} onKeyDown={event => { if ((event.key === 'Enter' || event.key === ' ') && toy.id === 'magnifier') { event.preventDefault(); openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }); return }; onKey(event, toy.id) }}><span className="pile-object-art" dangerouslySetInnerHTML={{ __html: art[toy.id] }} /></button>)}
       {photos.map((photo, index) => <button key={photo.id} ref={node => { const current = toysRef.current.find(value => value.config.id === photo.id); if (current) current.node = node }} type="button" className="pile-object pile-photo" data-pile-item={photo.id} aria-label={`Photograph: ${photo.painting.title ?? 'original artwork'}. Drag to move or activate to view and save.`} style={{ '--toy-z': String(22 + index), width: `${66 * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${78 * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, photo.id)} onPointerMove={move} onPointerUp={event => end(event, photo.id)} onPointerCancel={event => end(event, photo.id, true)} onClick={event => { if (event.detail === 0 || !lastDragMovedRef.current) setOpenPhoto(photo) }}><span className="pol-frame"><img src={photo.painting.thumbnail} alt="" draggable="false"/><span>{photo.painting.title ?? 'photo'}</span></span></button>)}
       <canvas ref={tapeCanvasRef} className="cassette-tape-canvas" aria-hidden="true" />

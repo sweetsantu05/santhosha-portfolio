@@ -1,4 +1,5 @@
 # Local audio
 
 - `local-forecast.mp3` — “Local Forecast” by Kevin MacLeod (incompetech.com), licensed under Creative Commons Attribution 4.0. Official track and attribution: https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300010. The supplied MP3 is used unmodified. The cassette player starts it only after the visitor presses Play; it is never autoplayed.
-- Avatar cues are not supplied. The avatar remains silent until a separately licensed local cue and attribution are added.
+- `human-reading.mp3` — exact file served as `https://krishnagupta.web.app/music.mp3`, copied locally on 2026-12-10. The user explicitly confirmed full permission to reuse this brother-owned reference asset in this conversation. The file and reference reading player publish no title/artist or separate license text; no identity or Creative Commons license is inferred from the cassette credit. SHA-256: `e60504f5ff7c925666ca9cc4fccd78fd2bcdd0ef59ddb0946cc25f6d174c75b7`. Starts only after pressing Play on the Human page.
+- Character speech and interaction effects use the site's shared Web Audio context. Interaction synthesis parameters were adapted from the authorized reference `sound.js`; no sampled UI sound recording is bundled.

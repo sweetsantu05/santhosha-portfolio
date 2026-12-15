@@ -1,7 +1,8 @@
-import { useEffect, useRef, useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { gsap, motionAllowed } from '../../animations/gsap'
 import faceOverlay from '../home/face-overlay.svg?raw'
 import './EntranceOverlay.css'
+import { CharacterSpeechBubble } from '../home/CharacterSpeechBubble'
 
 type EntranceExpression = 'happy' | 'neutral' | 'curious' | 'surprised' | 'closed-eye-smile'
 type EntranceGreeting = { id: string; text: string; expression: EntranceExpression }
@@ -29,7 +30,7 @@ export default function EntranceOverlay({ onComplete }: { onComplete: () => void
   const portraitRef = useRef<HTMLDivElement>(null)
   const [greeting] = useState(chooseGreeting)
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     try { sessionStorage.setItem(greetingStorageKey, greeting.id) } catch { /* Greeting selection still works without storage. */ }
 
     const portrait = portraitRef.current
@@ -37,7 +38,12 @@ export default function EntranceOverlay({ onComplete }: { onComplete: () => void
     const app = document.querySelector<HTMLElement>('.app-content')
     const backdrop = document.querySelector<HTMLElement>('.entrance-backdrop')
     const bubble = document.querySelector<HTMLElement>('.entrance-greeting')
-    if (!portrait || !target || !app || !backdrop || !motionAllowed()) {
+    const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
+    if (navigation?.type === 'reload' || navigation?.type === 'back_forward') {
+      try { const saved = Number(sessionStorage.getItem('portfolio:scroll:/')); if (saved > 0) window.scrollTo({ top: saved, behavior: 'instant' }) } catch { /* native restoration */ }
+    }
+    const visibleTarget = () => { const box = target?.getBoundingClientRect(); return Boolean(box && box.bottom > 0 && box.top < innerHeight) }
+    if (!portrait || !target || !app || !backdrop || !motionAllowed() || !visibleTarget()) {
       document.documentElement.dataset.entrance = 'done'
       gsap.set('.app-content', { clearProps: 'filter,opacity,visibility' })
       onComplete()
@@ -46,11 +52,18 @@ export default function EntranceOverlay({ onComplete }: { onComplete: () => void
 
     const viewport = window.visualViewport
     const size = Math.min(200, viewport?.height ?? innerHeight)
-    const targetBox = target.getBoundingClientRect()
     // Fixed-position 50% is based on the layout viewport (which excludes the
     // scrollbar), unlike innerWidth on desktop Chrome.
-    const x = targetBox.left + targetBox.width / 2 - document.documentElement.clientWidth / 2
-    const y = targetBox.top + targetBox.height / 2 - document.documentElement.clientHeight / 2
+    const flight = { progress: 0 }
+    const renderFlight = () => {
+      const box = target.getBoundingClientRect(), p = flight.progress
+      gsap.set(portrait, {
+        x: p * (box.left + box.width / 2 - document.documentElement.clientWidth / 2),
+        y: p * (box.top + box.height / 2 - document.documentElement.clientHeight / 2),
+        width: size + p * (box.width - size), height: size + p * (box.height - size),
+        borderRadius: size * .18 + p * (parseFloat(getComputedStyle(target).borderRadius) - size * .18),
+      })
+    }
     const lids = portrait.querySelectorAll('.me-eyelid')
     const pupils = portrait.querySelectorAll('.me-pupil')
     const brows = portrait.querySelectorAll<HTMLElement>('.entrance-avatar-brow-right')
@@ -88,12 +101,21 @@ export default function EntranceOverlay({ onComplete }: { onComplete: () => void
       .to(backdrop, { opacity: 0, duration: .92, ease: 'power1.inOut' }, '+=0.02')
       .fromTo(app, { opacity: 0, filter: 'blur(7px)' }, { opacity: 1, filter: 'blur(0px)', duration: .76, ease: 'power2.out' }, '<')
       .to(bubble, { autoAlpha: 0, y: -5, duration: .18, ease: 'power1.out' }, '<')
-      .to(portrait, { x, y, width: targetBox.width, height: targetBox.height, borderRadius: getComputedStyle(target).borderRadius, duration: 1.18, ease: 'power3.inOut' }, '<')
-      .set(portrait, { x, y, width: targetBox.width, height: targetBox.height, borderRadius: getComputedStyle(target).borderRadius }, '>')
+      .to(flight, { progress: 1, duration: 1.18, ease: 'power3.inOut', onUpdate: renderFlight }, '<')
+      .call(renderFlight)
       .to(target, { opacity: 1, duration: .18, ease: 'power1.out' }, '>')
       .to(portrait, { opacity: 0, duration: .18, ease: 'power1.out' }, '<')
 
+    const onGeometryChange = () => {
+      if (!visibleTarget()) timeline.progress(1)
+      else if (flight.progress > 0) renderFlight()
+    }
+    window.addEventListener('scroll', onGeometryChange, { passive: true })
+    window.addEventListener('resize', onGeometryChange)
     return () => {
+      window.removeEventListener('scroll', onGeometryChange)
+      window.removeEventListener('resize', onGeometryChange)
+      target.style.removeProperty('opacity')
       timeline.kill()
       gsap.killTweensOf([portrait, target, app, backdrop, bubble, ...lids, ...pupils, ...brows])
     }
@@ -112,6 +134,6 @@ export default function EntranceOverlay({ onComplete }: { onComplete: () => void
         <div className="entrance-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay.replaceAll('me1-', 'entrance-me-') }} />
       </div>
     </div>
-    <span className="entrance-greeting">{greeting.text}</span>
+    <div className="entrance-speech-anchor"><CharacterSpeechBubble placement="entrance" className="entrance-greeting" state={{ text: greeting.text, fullText: greeting.text, phase: 'hold' }} /></div>
   </div>
 }

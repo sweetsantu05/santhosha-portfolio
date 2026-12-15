@@ -49,3 +49,11 @@
 .human-gallery-frame img { height: 100%; }
 .human-player-button:disabled { cursor: not-allowed; opacity: 1; }
 .human-player-wave.is-unavailable { cursor: default; }
+.human-player { min-height: 0; padding: 16px 18px; border-radius: 14px; gap: 18px; }
+.human-player-top,.human-player-time { font: 11.5px/1.4 var(--meta); }
+.human-player-wave { height: 32px; gap: 2px; touch-action: none; }
+.human-wave-bar { flex: 1; min-width: 1px; border-radius: 2px; }
+.human-wave-bar.is-played { background: var(--ink); }
+.human-player-button svg { fill: currentColor; }
+.human-player-error { margin: 8px 0 0; color: var(--muted); font: 12px/1.5 var(--sans); }
+@media(max-width:560px) { .human-player-top span:last-child { display:none; } }

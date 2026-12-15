@@ -1,0 +1,24 @@
+{
+  "headCollision": {
+    "head": {
+      "x": 597,
+      "y": 170.3,
+      "r": 52.900000000000006
+    },
+    "held": {
+      "x": 520.82,
+      "y": 185.74
+    },
+    "released": {
+      "x": 508.51,
+      "y": 207.2
+    },
+    "heldDistance": 77.72892640452454,
+    "releasedDistance": 95.8753883955627
+  },
+  "ribbon": "true",
+  "cassette": true,
+  "freshRoute": true,
+  "touch": true,
+  "touchDrag": true
+}

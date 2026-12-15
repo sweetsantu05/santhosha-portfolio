@@ -1,0 +1,268 @@
+{
+  "reloads": [
+    {
+      "ratio": 0,
+      "before": 0,
+      "early": {
+        "y": 0,
+        "restoration": "auto"
+      },
+      "after": 0
+    },
+    {
+      "ratio": 0.05,
+      "before": 126,
+      "early": {
+        "y": 0,
+        "restoration": "auto"
+      },
+      "after": 126
+    },
+    {
+      "ratio": 0.15,
+      "before": 378,
+      "early": {
+        "y": 378,
+        "restoration": "auto"
+      },
+      "after": 378
+    },
+    {
+      "ratio": 0.3,
+      "before": 756,
+      "early": {
+        "y": 732,
+        "restoration": "auto"
+      },
+      "after": 756
+    },
+    {
+      "ratio": 0.5,
+      "before": 1260,
+      "early": {
+        "y": 1031,
+        "restoration": "auto"
+      },
+      "after": 1260
+    },
+    {
+      "ratio": 0.75,
+      "before": 1890,
+      "early": {
+        "y": 1742,
+        "restoration": "auto"
+      },
+      "after": 1890
+    },
+    {
+      "ratio": 1,
+      "before": 2520,
+      "early": {
+        "y": 910,
+        "restoration": "auto"
+      },
+      "after": 2519
+    }
+  ],
+  "scripts": [
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/pile.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/sound.js",
+    "https://krishnagupta.web.app/site.js",
+    "https://krishnagupta.web.app/pile.js"
+  ],
+  "human": {
+    "audio": [
+      {
+        "src": "https://krishnagupta.web.app/music.mp3",
+        "html": "<audio src=\"music.mp3\" preload=\"none\"></audio>"
+      }
+    ],
+    "scripts": [
+      "",
+      "https://cloud.umami.is/script.js",
+      "https://krishnagupta.web.app/sound.js",
+      "https://krishnagupta.web.app/motion.js",
+      "https://krishnagupta.web.app/site.js",
+      "https://krishnagupta.web.app/island.js",
+      "https://krishnagupta.web.app/me.js",
+      "https://krishnagupta.web.app/pile-items.js",
+      "https://krishnagupta.web.app/pile.js",
+      "",
+      ""
+    ],
+    "players": [
+      {
+        "cls": "player-wrap reveal visible",
+        "html": "<section class=\"player-wrap reveal visible\" style=\"--d:280ms\"><div class=\"player\" id=\"player\"><audio src=\"music.mp3\" preload=\"none\"></audio><button type=\"button\" class=\"player-btn\" aria-label=\"play the music\" data-haptic=\"tap\"><svg class=\"i-play\" viewBox=\"0 0 18 18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M6.2 3.9c0-.7.8-1.2 1.4-.8l7 4.4c.6.4.6 1.2 0 1.6l-7 4.4c-.6.4-1.4 0-1.4-.8z\"></path></svg> <svg class=\"i-pause\" viewBox=\"0 0 18 18\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"4.6\" y=\"3.6\" width=\"2.9\" height=\"10.8\" rx=\"1.2\"></rect><rect x=\"10.5\" y=\"3.6\" width=\"2.9\" height=\"10.8\" rx=\"1.2\"></rect></svg></button><div class=\"player-body\"><div class=\"player-top\"><p>listen while you read</p><p class=\"soft\">your ears will thank you</p></div><div class=\"player-wave\" role=\"slider\" tabindex=\"0\" aria-label=\"seek\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i style=\"--h: 0.460;\"></i><i style=\"--h: 0.516;\"></i><i style=\"--h: 0.561;\"></i><i style=\"--h: 0.591;\"></i><i style",
+        "rect": {
+          "x": 360,
+          "y": 365.4236755371094,
+          "width": 720,
+          "height": 142.1875,
+          "top": 365.4236755371094,
+          "right": 1080,
+          "bottom": 507.6111755371094,
+          "left": 360
+        }
+      },
+      {
+        "cls": "player",
+        "html": "<div class=\"player\" id=\"player\"><audio src=\"music.mp3\" preload=\"none\"></audio><button type=\"button\" class=\"player-btn\" aria-label=\"play the music\" data-haptic=\"tap\"><svg class=\"i-play\" viewBox=\"0 0 18 18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M6.2 3.9c0-.7.8-1.2 1.4-.8l7 4.4c.6.4.6 1.2 0 1.6l-7 4.4c-.6.4-1.4 0-1.4-.8z\"></path></svg> <svg class=\"i-pause\" viewBox=\"0 0 18 18\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"4.6\" y=\"3.6\" width=\"2.9\" height=\"10.8\" rx=\"1.2\"></rect><rect x=\"10.5\" y=\"3.6\" width=\"2.9\" height=\"10.8\" rx=\"1.2\"></rect></svg></button><div class=\"player-body\"><div class=\"player-top\"><p>listen while you read</p><p class=\"soft\">your ears will thank you</p></div><div class=\"player-wave\" role=\"slider\" tabindex=\"0\" aria-label=\"seek\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i style=\"--h: 0.460;\"></i><i style=\"--h: 0.516;\"></i><i style=\"--h: 0.561;\"></i><i style=\"--h: 0.591;\"></i><i style=\"--h: 0.611;\"></i><i style=\"--h: 0.632;\"></i><i style=\"--h: 0",
+        "rect": {
+          "x": 384,
+          "y": 365.4236755371094,
+          "width": 672,
+          "height": 112.1875,
+          "top": 365.4236755371094,
+          "right": 1056,
+          "bottom": 477.6111755371094,
+          "left": 384
+        }
+      },
+      {
+        "cls": "player-btn",
+        "html": "<button type=\"button\" class=\"player-btn\" aria-label=\"play the music\" data-haptic=\"tap\"><svg class=\"i-play\" viewBox=\"0 0 18 18\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M6.2 3.9c0-.7.8-1.2 1.4-.8l7 4.4c.6.4.6 1.2 0 1.6l-7 4.4c-.6.4-1.4 0-1.4-.8z\"></path></svg> <svg class=\"i-pause\" viewBox=\"0 0 18 18\" fill=\"currentColor\" aria-hidden=\"true\"><rect x=\"4.6\" y=\"3.6\" width=\"2.9\" height=\"10.8\" rx=\"1.2\"></rect><rect x=\"10.5\" y=\"3.6\" width=\"2.9\" height=\"10.8\" rx=\"1.2\"></rect></svg></button>",
+        "rect": {
+          "x": 403,
+          "y": 399.5174255371094,
+          "width": 44,
+          "height": 44,
+          "top": 399.5174255371094,
+          "right": 447,
+          "bottom": 443.5174255371094,
+          "left": 403
+        }
+      },
+      {
+        "cls": "player-body",
+        "html": "<div class=\"player-body\"><div class=\"player-top\"><p>listen while you read</p><p class=\"soft\">your ears will thank you</p></div><div class=\"player-wave\" role=\"slider\" tabindex=\"0\" aria-label=\"seek\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i style=\"--h: 0.460;\"></i><i style=\"--h: 0.516;\"></i><i style=\"--h: 0.561;\"></i><i style=\"--h: 0.591;\"></i><i style=\"--h: 0.611;\"></i><i style=\"--h: 0.632;\"></i><i style=\"--h: 0.659;\"></i><i style=\"--h: 0.686;\"></i><i style=\"--h: 0.700;\"></i><i style=\"--h: 0.682;\"></i><i style=\"--h: 0.621;\"></i><i style=\"--h: 0.520;\"></i><i style=\"--h: 0.399;\"></i><i style=\"--h: 0.292;\"></i><i style=\"--h: 0.229;\"></i><i style=\"--h: 0.229;\"></i><i style=\"--h: 0.286;\"></i><i style=\"--h: 0.373;\"></i><i style=\"--h: 0.451;\"></i><i style=\"--h: 0.487;\"></i><i style=\"--h: 0.469;\"></i><i style=\"--h: 0.407;\"></i><i style=\"--h: 0.337;\"></i><i style=\"--h: 0.296;\"></i><i style=\"--h: 0.311;\"></i><i style=\"--h: 0.383;\"></i><i style=\"--h: 0.486;\"></i><i style=\"--h: 0.5",
+        "rect": {
+          "x": 465,
+          "y": 382.4236755371094,
+          "width": 572,
+          "height": 78.1875,
+          "top": 382.4236755371094,
+          "right": 1037,
+          "bottom": 460.6111755371094,
+          "left": 465
+        }
+      },
+      {
+        "cls": "player-top",
+        "html": "<div class=\"player-top\"><p>listen while you read</p><p class=\"soft\">your ears will thank you</p></div>",
+        "rect": {
+          "x": 465,
+          "y": 382.4236755371094,
+          "width": 572,
+          "height": 16.09375,
+          "top": 382.4236755371094,
+          "right": 1037,
+          "bottom": 398.5174255371094,
+          "left": 465
+        }
+      },
+      {
+        "cls": "player-wave",
+        "html": "<div class=\"player-wave\" role=\"slider\" tabindex=\"0\" aria-label=\"seek\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><i style=\"--h: 0.460;\"></i><i style=\"--h: 0.516;\"></i><i style=\"--h: 0.561;\"></i><i style=\"--h: 0.591;\"></i><i style=\"--h: 0.611;\"></i><i style=\"--h: 0.632;\"></i><i style=\"--h: 0.659;\"></i><i style=\"--h: 0.686;\"></i><i style=\"--h: 0.700;\"></i><i style=\"--h: 0.682;\"></i><i style=\"--h: 0.621;\"></i><i style=\"--h: 0.520;\"></i><i style=\"--h: 0.399;\"></i><i style=\"--h: 0.292;\"></i><i style=\"--h: 0.229;\"></i><i style=\"--h: 0.229;\"></i><i style=\"--h: 0.286;\"></i><i style=\"--h: 0.373;\"></i><i style=\"--h: 0.451;\"></i><i style=\"--h: 0.487;\"></i><i style=\"--h: 0.469;\"></i><i style=\"--h: 0.407;\"></i><i style=\"--h: 0.337;\"></i><i style=\"--h: 0.296;\"></i><i style=\"--h: 0.311;\"></i><i style=\"--h: 0.383;\"></i><i style=\"--h: 0.486;\"></i><i style=\"--h: 0.578;\"></i><i style=\"--h: 0.617;\"></i><i style=\"--h: 0.583;\"></i><i style=\"--h: 0.485;\"></i><i style=\"--h: 0.362;\"></i><i style=\"",
+        "rect": {
+          "x": 465,
+          "y": 406.5174255371094,
+          "width": 572,
+          "height": 32,
+          "top": 406.5174255371094,
+          "right": 1037,
+          "bottom": 438.5174255371094,
+          "left": 465
+        }
+      },
+      {
+        "cls": "player-time",
+        "html": "<div class=\"player-time\"><span id=\"t-now\">0:00</span> <span id=\"t-total\">–:––</span></div>",
+        "rect": {
+          "x": 465,
+          "y": 444.5174255371094,
+          "width": 572,
+          "height": 16.09375,
+          "top": 444.5174255371094,
+          "right": 1037,
+          "bottom": 460.6111755371094,
+          "left": 465
+        }
+      }
+    ],
+    "links": [
+      {
+        "text": "local forecast",
+        "url": "https://incompetech.com/music/royalty-free/music.html"
+      },
+      {
+        "text": "cc by 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "geometry": [
+    {
+      "cls": "me",
+      "rect": {
+        "x": 345.40625,
+        "y": -2270.1875,
+        "width": 193.59375,
+        "height": 193.59375,
+        "top": -2270.1875,
+        "right": 539,
+        "bottom": -2076.59375,
+        "left": 345.40625
+      }
+    },
+    {
+      "cls": "pile pile-ready",
+      "rect": {
+        "x": 360,
+        "y": 458.078125,
+        "width": 720,
+        "height": 330,
+        "top": 458.078125,
+        "right": 1080,
+        "bottom": 788.078125,
+        "left": 360
+      }
+    },
+    {
+      "cls": "pile-me me",
+      "rect": {
+        "x": 842,
+        "y": 558.078125,
+        "width": 230,
+        "height": 230,
+        "top": 558.078125,
+        "right": 1072,
+        "bottom": 788.078125,
+        "left": 842
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+[
+  {
+    "width": 1440,
+    "placement": "home",
+    "rect": {
+      "x": 508,
+      "y": 216,
+      "width": 210,
+      "height": 52,
+      "top": 216,
+      "right": 718,
+      "bottom": 268,
+      "left": 508
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "radii": "16px 16px 4px",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "parent": "profile-intro-row"
+  },
+  {
+    "width": 1440,
+    "placement": "footer",
+    "rect": {
+      "x": 873.390625,
+      "y": 613.46875,
+      "width": 51.421875,
+      "height": 36.25,
+      "top": 613.46875,
+      "right": 924.8125,
+      "bottom": 649.71875,
+      "left": 873.390625
+    },
+    "font": "17px / 21.25px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "6px 15px 7px",
+    "radii": "24px 22px 20px 7px",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "parent": "pile-character-wrap"
+  },
+  {
+    "width": 1440,
+    "placement": "about",
+    "rect": {
+      "x": 746.890625,
+      "y": 114.5,
+      "width": 212.109375,
+      "height": 32.5,
+      "top": 114.5,
+      "right": 959,
+      "bottom": 147,
+      "left": 746.890625
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "radii": "16px 16px 4px",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "parent": "editorial-portrait"
+  },
+  {
+    "width": 390,
+    "placement": "home",
+    "rect": {
+      "x": 120,
+      "y": 165,
+      "width": 210,
+      "height": 52,
+      "top": 165,
+      "right": 330,
+      "bottom": 217,
+      "left": 120
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "radii": "16px 16px 4px",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "parent": "profile-intro-row"
+  },
+  {
+    "width": 390,
+    "placement": "footer",
+    "rect": {
+      "x": 87.21875,
+      "y": 596.46875,
+      "width": 198.78125,
+      "height": 29.5,
+      "top": 596.46875,
+      "right": 286,
+      "bottom": 625.96875,
+      "left": 87.21875
+    },
+    "font": "14px / 17.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 10px",
+    "radii": "24px 22px 20px 7px",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "parent": "pile-character-wrap"
+  },
+  {
+    "width": 390,
+    "placement": "about",
+    "rect": {
+      "x": 169.265625,
+      "y": 72.5,
+      "width": 93.734375,
+      "height": 32.5,
+      "top": 72.5,
+      "right": 263,
+      "bottom": 105,
+      "left": 169.265625
+    },
+    "font": "15px / 19.5px \"Architects Daughter\", \"Segoe Print\", cursive",
+    "padding": "5px 12px 6px",
+    "radii": "16px 16px 4px",
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "parent": "editorial-portrait"
+  }
+]

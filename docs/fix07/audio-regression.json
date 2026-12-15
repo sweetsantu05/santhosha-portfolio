@@ -1,0 +1,16 @@
+{
+  "chatOscillators": 8,
+  "contexts": 1,
+  "mute": true,
+  "cancellation": true,
+  "avatar": {
+    "filter": "none",
+    "opacity": "1"
+  },
+  "avatarRouteReturn": true,
+  "footerReactions": [
+    "reference.footer.poke.0",
+    "reference.footer.poke.1",
+    "reference.footer.poke.2"
+  ]
+}

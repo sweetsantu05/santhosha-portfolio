@@ -1,4 +1,7 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
+import { createReferenceEffects } from './referenceEffects'
+import { interactionSounds } from '../../data/interactionSounds'
+import { footerToys } from '../../data/footerToys'
 
 type SoundContextValue = {
   available: boolean
@@ -18,6 +21,9 @@ type SoundContextValue = {
   playFluteSequence: (frequencies: number[]) => void
   stopFluteSequence: () => void
   playSpeechUnit: (unit: string, question?: boolean) => void
+  playInteraction: (event: string, x?: number, strength?: number) => void
+  rufflePainting: (strength: number, x: number) => void
+  connectReadingAudio: (audio: HTMLAudioElement) => AnalyserNode | null
   stopCharacterSpeech: () => void
   playExpressionCue: (expression: 'happy' | 'surprised' | 'sleepy' | 'ticklish' | 'wake') => void
   playAvatarCue: () => Promise<boolean>
@@ -26,7 +32,6 @@ type SoundContextValue = {
 
 const SoundContext = createContext<SoundContextValue | null>(null)
 const trackUrl = '/audio/local-forecast.mp3'
-const toyPitch: Record<string, number> = { book: 178, cassette: 262, camera: 392, nokia: 310, watch: 520, duck: 440, chai: 206, hourglass: 155, feather: 690, flute: 587, nautilus: 330, magnifier: 480, tripod: 230 }
 
 function readStoredMuted() {
   try { return localStorage.getItem('santhosha-sound-muted') === 'true' } catch { return false }
@@ -44,10 +49,12 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   const trackGainRef = useRef<GainNode | null>(null)
   const audioCleanupRef = useRef<() => void>(() => {})
   const soundContextRef = useRef<AudioContext | null>(null)
+  const effectsRef = useRef<ReturnType<typeof createReferenceEffects> | null>(null)
+  const effectsGainRef = useRef<GainNode | null>(null)
+  const readingNodesRef = useRef(new WeakMap<HTMLAudioElement, AnalyserNode>())
   const activeSequenceRef = useRef<OscillatorNode[]>([])
   const speechNodesRef = useRef<OscillatorNode[]>([])
   const movementGainRef = useRef(1)
-  const lastEffectAtRef = useRef(0)
   const [playing, setPlaying] = useState(false)
   const [muted, setMuted] = useState(readStoredMuted)
   const [volume, setVolumeState] = useState(readStoredVolume)
@@ -55,12 +62,44 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   const [duration, setDuration] = useState(0)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(false)
+  const interactionRef = useRef<(event: string, x?: number) => void>(() => {})
+
+  function getEffects() {
+    const context = getContext()
+    if (!context) return null
+    if (!effectsRef.current) {
+      const gain = context.createGain(), compressor = context.createDynamicsCompressor()
+      compressor.threshold.value = -20; compressor.knee.value = 12; compressor.ratio.value = 5; compressor.attack.value = .002; compressor.release.value = .18
+      gain.connect(compressor).connect(context.destination)
+      effectsGainRef.current = gain
+      effectsRef.current = createReferenceEffects(context, gain)
+    }
+    effectsGainRef.current!.gain.setValueAtTime(volume, context.currentTime)
+    return effectsRef.current
+  }
+  function playInteraction(event: string, x?: number, strength?: number) { getEffects()?.play(event, x, strength) }
+  function rufflePainting(strength: number, x: number) { getEffects()?.ruffle(strength, x) }
+  interactionRef.current = playInteraction
+  useEffect(() => {
+    const click = (event: MouseEvent) => {
+      const element = event.target instanceof Element ? event.target : null
+      if (!element || element.closest('.sound-toggle,.theme-control,.haptics-control,.pile-object,.pile-character,[data-profile-avatar],.say-name,.human-player-button,.human-viewer-controls,[data-interaction-audio="owned"]')) return
+      const rule = interactionSounds.find(rule => element.closest(rule.selector))
+      if (!rule) return
+      const node = element.closest(rule.selector)!
+      const sound = rule.event === 'open-close' ? node.getAttribute('aria-expanded') === 'true' ? 'open' : 'close' : rule.event
+      interactionRef.current(sound, event.clientX || undefined)
+    }
+    document.addEventListener('click', click)
+    return () => document.removeEventListener('click', click)
+  }, [])
 
   const available = true
 
   async function play() {
     if (!available) return false
     try {
+      window.dispatchEvent(new CustomEvent('portfolio:music-start', { detail: 'cassette' }))
       if (!audioRef.current) {
         audioRef.current = new Audio(trackUrl)
         audioRef.current.preload = 'none'
@@ -119,42 +158,16 @@ export function SoundProvider({ children }: { children: ReactNode }) {
     }
   }
   function playToyEffect(event: 'pickup' | 'drag' | 'release' | 'impact' | 'character' | 'tidy' | 'theme', toyId = 'duck', intensity = 1) {
-    if (muted || typeof window === 'undefined' || !('AudioContext' in window)) return
-    const nowMs = performance.now()
-    if (event === 'drag' && nowMs - lastEffectAtRef.current < 170) return
-    if (event !== 'drag' && nowMs - lastEffectAtRef.current < 42) return
-    lastEffectAtRef.current = nowMs
-    const context = soundContextRef.current ?? (soundContextRef.current = new AudioContext())
-    if (context.state === 'suspended') void context.resume()
-    const base = toyPitch[toyId] ?? 300
-    const strength = Math.max(.35, Math.min(2.4, intensity))
-    const start = context.currentTime
-    const master = context.createGain()
-    master.gain.setValueAtTime(Math.min(.14, .17 * volume), start)
-    master.connect(context.destination)
-    const addTone = (frequency: number, duration: number, wave: OscillatorType, delay = 0, level = .5, fall = .55) => {
-      const oscillator = context.createOscillator()
-      const gain = context.createGain()
-      const at = start + delay
-      oscillator.type = wave
-      oscillator.frequency.setValueAtTime(frequency, at)
-      oscillator.frequency.exponentialRampToValueAtTime(Math.max(50, frequency * fall), at + duration)
-      gain.gain.setValueAtTime(.0001, at)
-      gain.gain.exponentialRampToValueAtTime(Math.max(.0002, level * strength), at + .008)
-      gain.gain.exponentialRampToValueAtTime(.0001, at + duration)
-      oscillator.connect(gain).connect(master)
-      oscillator.start(at)
-      oscillator.stop(at + duration + .01)
-    }
-    if (event === 'pickup') addTone(base * 1.35, .095, toyId === 'magnifier' || toyId === 'chai' ? 'sine' : 'triangle', 0, .22, .82)
-    else if (event === 'drag') addTone(base * .55, .045, 'sine', 0, .07, .78)
-    else if (event === 'release') { addTone(base * 1.12, .11, 'triangle', 0, .18, .68); addTone(base * .74, .09, 'sine', .045, .08, .72) }
-    else if (event === 'impact') { addTone(base * (.95 + Math.min(.5, strength * .12)), .15, toyId === 'magnifier' || toyId === 'chai' ? 'sine' : 'triangle', 0, .3, .42); addTone(base * 2.1, .045, 'square', 0, .045, .32) }
-    else if (event === 'character') { addTone(520, .13, 'sine', 0, .16, .73); addTone(740, .18, 'sine', .075, .12, .8) }
-    else if (event === 'tidy') { addTone(330, .12, 'sine', 0, .1, 1.15); addTone(440, .12, 'sine', .08, .11, 1.12); addTone(587, .18, 'sine', .16, .13, .9) }
-    else addTone(620, .12, 'sine', 0, .11, event === 'theme' ? 1.1 : .7)
+    const effects = getEffects()
+    if (!effects) return
+    const material = footerToys.find(toy => toy.id === toyId)?.material ?? 'paper'
+    if (event === 'pickup') effects.pickup(toyId)
+    else if (event === 'impact' || event === 'character') effects.impact(material, Math.min(1, intensity))
+    else if (event === 'tidy') effects.play('poof')
+    else if (event === 'theme') effects.play('toggle')
+    // The reference has no continuous generic dragging/release beep.
   }
-  async function playAvatarCue() { playToyEffect('character'); return !muted }
+  async function playAvatarCue() { playInteraction('boop'); return !muted }
   function pause() { audioRef.current?.pause(); setPlaying(false); setLoading(false) }
   function seek(time: number) {
     if (!audioRef.current || !Number.isFinite(time)) return
@@ -163,7 +176,9 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   }
   function toggleMute() {
     const next = !muted
-    if (next) stopCharacterSpeech()
+    if (next) { stopCharacterSpeech(); stopFluteSequence() }
+    if (next && effectsGainRef.current && soundContextRef.current) effectsGainRef.current.gain.setValueAtTime(0, soundContextRef.current.currentTime)
+    if (!next) { setTimeout(() => interactionRef.current('toggle'), 0) }
     setMuted(next)
     try { localStorage.setItem('santhosha-sound-muted', String(next)) } catch { /* The preference remains active for this visit. */ }
     if (audioRef.current) audioRef.current.muted = next
@@ -171,6 +186,7 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   function setVolume(value: number) {
     const next = Math.max(0, Math.min(1, value))
     setVolumeState(next)
+    if (effectsGainRef.current && soundContextRef.current) effectsGainRef.current.gain.setTargetAtTime(muted ? 0 : next, soundContextRef.current.currentTime, .02)
     try { localStorage.setItem('santhosha-sound-volume', String(next)) } catch { /* The preference remains active for this visit. */ }
     if (trackGainRef.current && soundContextRef.current) trackGainRef.current.gain.setTargetAtTime(next * movementGainRef.current, soundContextRef.current.currentTime, .045)
     else if (audioRef.current) audioRef.current.volume = next * movementGainRef.current
@@ -195,6 +211,8 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   }
 
   function playFluteSequence(frequencies: number[]) {
+    window.dispatchEvent(new CustomEvent('portfolio:music-start', { detail: 'flute' }))
+    pause()
     const context = getContext()
     if (!context) return
     stopFluteSequence()
@@ -217,6 +235,18 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   function stopCharacterSpeech() {
     for (const node of speechNodesRef.current) { try { node.stop() } catch { /* already ended */ } }
     speechNodesRef.current = []
+  }
+
+  function connectReadingAudio(audio: HTMLAudioElement) {
+    const context = getContext()
+    if (!context) return null
+    const existing = readingNodesRef.current.get(audio)
+    if (existing) return existing
+    const source = context.createMediaElementSource(audio), analyser = context.createAnalyser()
+    analyser.fftSize = 256; analyser.smoothingTimeConstant = .8
+    source.connect(analyser).connect(context.destination)
+    readingNodesRef.current.set(audio, analyser)
+    return analyser
   }
 
   function playSpeechUnit(unit: string, question = false) {
@@ -257,12 +287,14 @@ export function SoundProvider({ children }: { children: ReactNode }) {
       oscillator.type = 'sine'; oscillator.frequency.setValueAtTime(frequency, at)
       envelope.gain.setValueAtTime(.0001, at); envelope.gain.exponentialRampToValueAtTime(Math.max(.0002, .038 * volume), at + .01); envelope.gain.exponentialRampToValueAtTime(.0001, at + .075)
       oscillator.connect(envelope).connect(context.destination); oscillator.start(at); oscillator.stop(at + .08)
+      speechNodesRef.current.push(oscillator)
+      oscillator.onended = () => { oscillator.disconnect(); envelope.disconnect(); speechNodesRef.current = speechNodesRef.current.filter(node => node !== oscillator) }
     })
   }
 
   useEffect(() => () => { audioRef.current?.pause(); stopFluteSequence(); for (const node of speechNodesRef.current) { try { node.stop() } catch { /* already ended */ } }; if (soundContextRef.current) void soundContextRef.current.close(); audioCleanupRef.current() }, [])
 
-  return <SoundContext.Provider value={{ available, playing, muted, volume, currentTime, duration, loading, error, play, pause, seek, toggleMute, setVolume, setMovementGain, playFluteSequence, stopFluteSequence, playSpeechUnit, stopCharacterSpeech, playExpressionCue, playAvatarCue, playToyEffect }}>{children}</SoundContext.Provider>
+  return <SoundContext.Provider value={{ available, playing, muted, volume, currentTime, duration, loading, error, play, pause, seek, toggleMute, setVolume, setMovementGain, playFluteSequence, stopFluteSequence, playSpeechUnit, stopCharacterSpeech, playExpressionCue, playAvatarCue, playToyEffect, playInteraction, rufflePainting, connectReadingAudio }}>{children}</SoundContext.Provider>
 }
 
 export function useSound() {

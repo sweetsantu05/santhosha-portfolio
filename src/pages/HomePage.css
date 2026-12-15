@@ -1,6 +1,6 @@
 .home-hero {
   display: block;
-  padding: 0 0 30px;
+  padding: 0;
 }
 .home-section {
   display: block;
@@ -17,8 +17,16 @@
 .home-text-link:hover { color: var(--accent); }
 .home-text-link:hover span { transform: translate(3px, -3px); }
 @media (max-width: 760px) {
-  .home-hero { padding-bottom: 1.25rem; }
+  .home-hero { padding-bottom: 0; }
   .home-section { padding: 16px 20px 40px; }
   .home-section-heading > span { margin-bottom: .35rem; }
 }
 @media (max-width: 390px) { .home-section { padding-bottom: 2.2rem; } }
+
+.about-preview { padding: 0; border-top: 0; }
+.about-preview .home-section-heading { margin: 0; padding: 16px 24px 12px; border-bottom: 1px dotted var(--grid-line); }
+.about-preview .home-section-heading h2 { font: 400 30px/1.1 var(--display); letter-spacing: -.01em; }
+.about-preview .home-section-content { padding: 22px 24px 30px; }
+.about-preview .section-intro { font-size: 15px; }
+.about-preview .preview-supporting { max-width: none; color: var(--body); font-size: 15px; }
+@media(max-width:760px) { .about-preview { padding: 0; } .about-preview .home-section-heading { padding-inline: 20px; } .about-preview .home-section-content { padding-inline: 20px; } }

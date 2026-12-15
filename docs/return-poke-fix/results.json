@@ -1,0 +1,218 @@
+{
+  "navigation": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "route": "home",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "route": "about (back)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "route": "home (forward)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "route": "home",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "route": "about (back)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "route": "home (forward)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "route": "home",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "route": "about (back)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "route": "home (forward)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "route": "home",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "route": "about (back)",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "route": "home (forward)",
+      "filter": "none",
+      "opacity": "1"
+    }
+  ],
+  "visibility": [
+    {
+      "theme": "light",
+      "width": 1440,
+      "mode": "visibility handlers + native freeze/resume",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "mode": "visibility handlers + native freeze/resume",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "mode": "visibility handlers + native freeze/resume",
+      "filter": "none",
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "mode": "visibility handlers + native freeze/resume",
+      "filter": "none",
+      "opacity": "1"
+    }
+  ],
+  "normalPokes": [
+    {
+      "id": "reference.footer.poke.0",
+      "expression": "curious",
+      "brow": "tilted",
+      "mouth": "neutral",
+      "count": "1",
+      "text": "hm?"
+    },
+    {
+      "id": "reference.footer.poke.1",
+      "expression": "curious",
+      "brow": "raised",
+      "mouth": "neutral",
+      "count": "2",
+      "text": "yes?"
+    },
+    {
+      "id": "reference.footer.poke.2",
+      "expression": "curious",
+      "brow": "tilted",
+      "mouth": "neutral",
+      "count": "3",
+      "text": "i'm right here."
+    },
+    {
+      "id": "reference.footer.poke.3",
+      "expression": "ticklish",
+      "brow": "raised",
+      "mouth": "smile",
+      "count": "4",
+      "text": "that tickles."
+    },
+    {
+      "id": "reference.footer.poke.4",
+      "expression": "curious",
+      "brow": "tilted",
+      "mouth": "neutral",
+      "count": "5",
+      "text": "okay, hi."
+    },
+    {
+      "id": "reference.footer.poke.5",
+      "expression": "curious",
+      "brow": "raised",
+      "mouth": "neutral",
+      "count": "6",
+      "text": "what's up?"
+    },
+    {
+      "id": "reference.footer.poke.6",
+      "expression": "curious",
+      "brow": "tilted",
+      "mouth": "neutral",
+      "count": "7",
+      "text": "you rang?"
+    },
+    {
+      "id": "reference.footer.lots.0",
+      "expression": "happy",
+      "brow": "rest",
+      "mouth": "smile",
+      "count": "8",
+      "text": "you've poked me 8 times. we're friends now."
+    }
+  ],
+  "rapidPokes": [
+    {
+      "id": "reference.footer.poke.0",
+      "expression": "curious"
+    },
+    {
+      "id": "reference.footer.flirt.0",
+      "expression": "happy"
+    },
+    {
+      "id": "reference.footer.annoyed.0",
+      "expression": "annoyed"
+    },
+    {
+      "id": "reference.footer.annoyed.1",
+      "expression": "annoyed"
+    },
+    {
+      "id": "reference.footer.annoyed.2",
+      "expression": "annoyed"
+    },
+    {
+      "id": "reference.footer.ignoring.0",
+      "expression": "confused"
+    }
+  ],
+  "mobilePokes": [
+    "reference.footer.poke.0",
+    "reference.footer.poke.1"
+  ],
+  "errors": [],
+  "passed": true,
+  "keyboard": true,
+  "footerReturn": true
+}

@@ -1,0 +1,11 @@
+{
+  "resizeDuringEntrance": true,
+  "back": true,
+  "forward": true,
+  "production": {
+    "src": "http://127.0.0.1:4173/audio/human-reading.mp3",
+    "duration": 135.549375,
+    "time": 1.36127,
+    "paused": false
+  }
+}

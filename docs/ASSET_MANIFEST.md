@@ -1,5 +1,9 @@
 # Phase 2.3 — Asset manifest
 
+## Targeted Fix 04 update (supersedes historical Human audio exclusions)
+
+`public/audio/human-reading.mp3` is the exact reference Human reading file at `/music.mp3`, included under the user's explicit full reuse permission confirmed on 2026-12-10. Its file tags and page do not identify an artist/title; the cassette's Kevin MacLeod credit is not applied to it. Provenance and SHA-256 are in `public/audio/README.md`. It loads locally on the Human route and starts only on user activation. Authorized interaction synthesis parameters from public `sound.js` are isolated in `src/components/audio/referenceEffects.ts` and use the existing AudioContext.
+
 ## Assets used by the local portfolio
 
 | Asset | Location | Source / rights | Notes |
@@ -86,3 +90,11 @@ The user explicitly reaffirmed permission to use the original goldfish artwork a
 The user explicitly authorized reuse of the brother-owned original paintings, original profile illustration and layers, footer toy SVGs, gallery art, and interaction concepts for this project. Camera photographs and develops images from `src/data/humanGallery.ts` and `public/artwork/human-gallery/{thumbs,full}/`; all are served from local project files. The magnifier, toy art, face reactions, and 54-image gallery likewise use existing authorized local assets. No reference artwork is hotlinked.
 
 The flute, character speech/expression cues, and musical name flourish use original Web Audio synthesis in `src/components/audio/SoundProvider.tsx`; they do not contain reference sound recordings. The cassette plays the existing `public/audio/local-forecast.mp3`, attributed to Kevin MacLeod under CC BY 4.0 in `public/audio/README.md`. The reference `music.mp3` and reference sound effects remain excluded because redistribution terms could not be verified. See `CHARACTER_AUDIO_PARITY.md`, `CASSETTE_TAPE_SIMULATION.md`, `CAMERA_PHOTOGRAPH_PHYSICS.md`, and `MAGNIFYING_GLASS_IMPLEMENTATION.md` for implementation details.
+
+## Targeted Fix 05 painterly rendering
+
+Under the user's authorization to inspect and reuse the brother-owned original renderer and artwork, `src/components/home/painterlyRenderer.ts` adapts the publicly served `https://krishnagupta.web.app/painting.js` algorithm to an instance with React lifecycle cleanup and the existing shared sound provider. The four local `public/artwork/painting-{06,24,02,03}.jpg` originals and eye stamp remain locally served; no generated replacement art or production hotlink was added. The margin annotation deliberately uses neutral wording rather than attributing these paintings to Santhosha. Source snapshots and output comparisons are in `docs/fix05/`.
+
+## Targeted Fix 07 project screenshots
+
+Twelve genuine screenshots of the user's `sweetsantu05/ai-dev-collab-platform` implementation branch at commit `470adca795a6730ef1e8d14ddf7e87fc4da77520` are served locally from `public/projects/devcollab/{desktop,mobile}/`. Six desktop 1440×900 and six responsive-web 390×844 views show synthetic Studio Labs data entered through the real app. No reference Ambitio screenshots or generated product screens are used. The adjacent `manifest.json` records exact routes, dimensions, sizes and native SQLite/demo-provider capture limits. Total JPEG size: 710,116 bytes. Existing authorized portrait layers are reused for the scripted experience conversation; the purple W remains a typographic monogram, not an official company logo.

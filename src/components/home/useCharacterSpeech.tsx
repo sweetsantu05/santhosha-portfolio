@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState, type RefObject } from 'react'
 import { useSound } from '../audio/SoundProvider'
 
 export type SpeechRequest = { text: string; id?: string; holdMs?: number; intervalMs?: number; priority?: number; silent?: boolean; onFinish?: () => void }
-type SpeechState = { text: string; fullText: string; phase: 'typing' | 'hold' | 'exit'; id?: string }
+export type SpeechState = { text: string; fullText: string; phase: 'typing' | 'hold' | 'exit'; id?: string }
 
 /** Reference me.js: 48 ms per unit, then a reading hold. One clock owns reveal and voice. */
 export function useCharacterSpeech(character: RefObject<HTMLElement | null>) {
@@ -70,10 +70,4 @@ export function useCharacterSpeech(character: RefObject<HTMLElement | null>) {
   return { state, start, cancel, active }
 }
 
-export function CharacterSpeechBubble({ state, className }: { state: SpeechState | null; className: string }) {
-  if (!state) return null
-  return <span className={className} data-speech-phase={state.phase} data-reaction-id={state.id}>
-    <span aria-hidden="true">{state.text || '\u200b'}</span>
-    <span className="visually-hidden" role="status" aria-live="polite" aria-atomic="true">{state.fullText}</span>
-  </span>
-}
+export { CharacterSpeechBubble } from './CharacterSpeechBubble'

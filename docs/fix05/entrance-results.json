@@ -1,0 +1,34 @@
+[
+  {
+    "width": 1440,
+    "theme": "light",
+    "frames": 113,
+    "bestLanding": 0,
+    "opacity": "1",
+    "overlays": 0
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "frames": 121,
+    "bestLanding": 0,
+    "opacity": "1",
+    "overlays": 0
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "frames": 126,
+    "bestLanding": 0,
+    "opacity": "1",
+    "overlays": 0
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "frames": 130,
+    "bestLanding": 0,
+    "opacity": "1",
+    "overlays": 0
+  }
+]

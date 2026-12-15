@@ -3,7 +3,6 @@ import HeroArtwork from '../components/home/HeroArtwork'
 import HeroIntroduction from '../components/home/HeroIntroduction'
 import AboutPreview from '../components/home/AboutPreview'
 import ExperiencePreview from '../components/home/ExperiencePreview'
-import SelectedProjects from '../components/home/SelectedProjects'
 import Testimonials from '../components/home/Testimonials'
 import ContactSection from '../components/home/ContactSection'
 import SectionDivider from '../components/layout/SectionDivider'
@@ -22,11 +21,10 @@ export default function HomePage() {
       <HeroArtwork />
       <HeroIntroduction />
     </section>
+    <SectionDivider variant="profile" />
     <AboutPreview />
     <SectionDivider />
     <ExperiencePreview />
-    <SectionDivider />
-    <SelectedProjects />
     <SectionDivider />
     <Testimonials />
     <SectionDivider />

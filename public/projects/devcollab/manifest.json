@@ -1,0 +1,130 @@
+{
+  "repository": "https://github.com/sweetsantu05/ai-dev-collab-platform",
+  "branch": "feature/devcollab-initial-platform",
+  "commit": "470adca795a6730ef1e8d14ddf7e87fc4da77520",
+  "captured": "2026-12-15T14:02:11.829Z",
+  "runtime": "Unmodified native FastAPI + Vite application, isolated SQLite demo database; AI_PROVIDER=demo. PostgreSQL/worker/vector behavior is not claimed by these captures.",
+  "data": "Synthetic Studio Labs workspace and Developer Platform project. Mobile images show the responsive web app, not a native app.",
+  "screenshots": [
+    {
+      "file": "desktop/overview.jpg",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/overview",
+      "label": "overview",
+      "bytes": 79848
+    },
+    {
+      "file": "desktop/projects.jpg",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/projects",
+      "label": "projects",
+      "bytes": 62468
+    },
+    {
+      "file": "desktop/board.jpg",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/projects/556f7dcd-ba17-48ab-b09e-7f1632bb48e3",
+      "label": "board",
+      "bytes": 102592
+    },
+    {
+      "file": "desktop/issue.jpg",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/projects/556f7dcd-ba17-48ab-b09e-7f1632bb48e3?tab=Board&issue=55da5c69-b4eb-4fc8-b5ea-ba70b356ac20",
+      "label": "issue",
+      "bytes": 90801
+    },
+    {
+      "file": "desktop/collaboration.jpg",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/collaboration",
+      "label": "collaboration",
+      "bytes": 89336
+    },
+    {
+      "file": "desktop/knowledge.jpg",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/intelligence",
+      "label": "knowledge",
+      "bytes": 85448
+    },
+    {
+      "file": "mobile/overview.jpg",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/overview",
+      "label": "overview",
+      "bytes": 34966
+    },
+    {
+      "file": "mobile/projects.jpg",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/projects",
+      "label": "projects",
+      "bytes": 26197
+    },
+    {
+      "file": "mobile/board.jpg",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/projects/556f7dcd-ba17-48ab-b09e-7f1632bb48e3",
+      "label": "board",
+      "bytes": 29395
+    },
+    {
+      "file": "mobile/issue.jpg",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/projects/556f7dcd-ba17-48ab-b09e-7f1632bb48e3?tab=Board&issue=55da5c69-b4eb-4fc8-b5ea-ba70b356ac20",
+      "label": "issue",
+      "bytes": 34255
+    },
+    {
+      "file": "mobile/collaboration.jpg",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/collaboration",
+      "label": "collaboration",
+      "bytes": 36329
+    },
+    {
+      "file": "mobile/knowledge.jpg",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "route": "/intelligence",
+      "label": "knowledge",
+      "bytes": 38481
+    }
+  ]
+}

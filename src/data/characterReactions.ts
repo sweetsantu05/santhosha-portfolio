@@ -95,9 +95,13 @@ for (const [collection, copy] of Object.entries(referenceCharacterCopy)) {
   if (collection === 'things') continue
   const texts: readonly string[] = typeof copy === 'string' ? [copy] : copy as readonly string[]
   for (const target of ['profile', 'footer'] as const) texts.forEach((text, index) => {
-    const expression: CharacterExpression = ['dark', 'hard', 'hit', 'close', 'above', 'awake'].includes(collection) ? 'surprised' : collection === 'annoyed' ? 'annoyed' : collection === 'light' || collection === 'ignoring' ? 'confused' : ['hello', 'flirt', 'offHead', 'tidy'].includes(collection) ? 'happy' : 'curious'
+    const footerPoke = target === 'footer' && collection === 'poke'
+    const ticklish = footerPoke && text === 'that tickles.'
+    const expression: CharacterExpression = ticklish ? 'ticklish' : ['dark', 'hard', 'hit', 'close', 'above', 'awake'].includes(collection) ? 'surprised' : collection === 'annoyed' ? 'annoyed' : collection === 'light' || collection === 'ignoring' ? 'confused' : ['hello', 'flirt', 'offHead', 'tidy'].includes(collection) || target === 'footer' && collection === 'lots' ? 'happy' : 'curious'
     characterReactionRegistry.push(make(`reference.${target}.${collection}.${index}`, text.replaceAll('{n}', '{{count}}'), `reference-${collection}`, target, expression, 'public-source', {
-      mouthShape: expression === 'surprised' ? 'open' : expression === 'happy' ? 'smile' : 'neutral',
+      mouthShape: expression === 'surprised' ? 'open' : expression === 'happy' || ticklish ? 'smile' : 'neutral',
+      eyebrowState: footerPoke ? index % 2 ? 'raised' : 'tilted' : 'rest',
+      ...(ticklish ? { expressionSound: 'ticklish', headMotion: 'wiggle', bodyMotion: 'wiggle' } as const : {}),
       blush: ['poke', 'flirt', 'hello'].includes(collection), priority: ['dark', 'light', 'awake'].includes(collection) ? 5 : 3,
       durationMs: collection === 'poke' ? 1500 : collection === 'annoyed' ? 1200 : 1900,
     }))

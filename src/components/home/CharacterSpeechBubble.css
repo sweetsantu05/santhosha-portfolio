@@ -1,0 +1,64 @@
+/* Measured from the authorized reference's site.css, motion.css and About styles. */
+.speech-position {
+  --speech-angle: 2deg;
+  --speech-enter-x: -10px;
+  --speech-origin: 0% 100%;
+  --speech-radius: 16px 16px 16px 4px;
+  --speech-paper: #fff;
+  --speech-spring: linear(0 0%, .0471 2.5641%, .1646 5.12821%, .3209 7.69231%, .4904 10.2564%, .6539 12.8205%, .7989 15.3846%, .9179 17.9487%, 1.0084 20.5128%, 1.0707 23.0769%, 1.108 25.641%, 1.1244 28.2051%, 1.1248 30.7692%, 1.114 33.3333%, 1.0963 35.8974%, 1.0754 38.4615%, 1.0542 41.0256%, 1.0345 43.5897%, 1.0177 46.1538%, 1.0044 48.7179%, .9947 51.2821%, .9884 53.8462%, .9851 56.4103%, .984 58.9744%, .9848 61.5385%, .9866 64.1026%, .9891 66.6667%, .9918 69.2308%, .9944 71.7949%, .9967 74.359%, .9986 76.9231%, 1.0001 79.4872%, 1.0011 82.0513%, 1.0017 84.6154%, 1.002 87.1795%, 1.002 89.7436%, 1.0018 92.3077%, 1.0015 94.8718%, 1.0012 97.4359%, 1 100%);
+  position: absolute;
+  z-index: 12;
+  width: max-content;
+  max-width: var(--speech-available,calc(100vw - 32px));
+  pointer-events: none;
+}
+:root[data-theme='dark'] .speech-position { --speech-paper: #111; }
+.speech-position--home { left: calc(100% - 16px); bottom: calc(100% - 20px); }
+.speech-position--about { right: calc(100% - 14px); bottom: calc(100% - 20px); --speech-origin: 100% 100%; --speech-radius: 16px 16px 4px 16px; }
+.speech-position--footer { right: 70%; top: 6%; --speech-angle: -3deg; --speech-enter-x: 10px; --speech-origin: 100% 100%; --speech-radius: 18px 18px 5px 18px; }
+.speech-position--entrance { left: calc(100% - 26px); bottom: calc(100% - 34px); }
+.character-speech {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  width: max-content;
+  max-width: 100%;
+  min-width: 1ch;
+  margin: 0;
+  padding: 5px 12px 6px;
+  border: 1.2px solid var(--ink);
+  border-radius: var(--speech-radius);
+  background: var(--speech-paper);
+  color: var(--ink);
+  box-shadow: none;
+  font: 400 15px/1.3 var(--handwriting);
+  letter-spacing: normal;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  transform: rotate(var(--speech-angle));
+  transform-origin: var(--speech-origin);
+  animation: speech-pop .5s var(--speech-spring) both, speech-appear .2s cubic-bezier(.16,1,.3,1) both, speech-focus .3s cubic-bezier(.16,1,.3,1) both;
+}
+.character-speech[data-speech-phase='exit'] {
+  animation: none;
+  opacity: 0;
+  filter: blur(4px);
+  transform: translate(var(--speech-enter-x),10px) scale(.6) rotate(var(--speech-angle));
+  transition: opacity 180ms ease-out,filter 180ms ease-out,transform 180ms ease-out;
+}
+.speech-position--entrance .character-speech { padding: 7px 15px 8px; font-size: 20px; animation: none; }
+.speech-announcement { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@keyframes speech-pop { from { transform: translate(var(--speech-enter-x),10px) scale(.6) rotate(var(--speech-angle)); } to { transform: rotate(var(--speech-angle)); } }
+@keyframes speech-appear { from { opacity: 0; } to { opacity: 1; } }
+@keyframes speech-focus { from { filter: blur(4px); } to { filter: none; } }
+@media (max-width: 560px) {
+  .speech-position { max-width: min(210px,var(--speech-available,calc(100vw - 32px))); }
+  .speech-position--home { left: calc(100% - 12px); bottom: calc(100% - 22px); }
+  .speech-position--entrance { left: 50%; bottom: calc(100% + 14px); transform: translateX(-50%); max-width: min(calc(100vw - 48px),var(--speech-available,calc(100vw - 48px))); --speech-origin: 50% 100%; }
+  .speech-position--entrance .character-speech { text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .character-speech { animation: none; }
+  .character-speech[data-speech-phase='exit'] { transition: none; }
+}

@@ -1,0 +1,2309 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 384,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 477.5625,
+            "bottom": 501.5,
+            "left": 384
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 485.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 570.015625,
+            "bottom": 501.5,
+            "left": 485.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 578.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 669.234375,
+            "bottom": 501.5,
+            "left": 578.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 677.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 783.953125,
+            "bottom": 501.5,
+            "left": 677.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 791.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 949.203125,
+            "bottom": 501.5,
+            "left": 791.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 384,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 496,
+        "bottom": 374,
+        "left": 384
+      },
+      "painting": {
+        "x": 360,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1080,
+        "bottom": 296,
+        "left": 360
+      },
+      "band": {
+        "x": 360,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 1080,
+        "bottom": 557.5,
+        "left": 360
+      },
+      "heading": {
+        "x": 360,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 1080,
+        "bottom": 619.5,
+        "left": 360
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "143.3",
+      "tooltip": "0"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 534.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 534.25,
+            "right": 113.5625,
+            "bottom": 566.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 534.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 534.25,
+            "right": 206.015625,
+            "bottom": 566.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 534.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 534.25,
+            "right": 305.234375,
+            "bottom": 566.25,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 574.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 574.25,
+            "right": 126.71875,
+            "bottom": 606.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 574.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 574.25,
+            "right": 291.96875,
+            "bottom": 606.25,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 211,
+        "width": 92,
+        "height": 92,
+        "top": 211,
+        "right": 112,
+        "bottom": 303,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 195,
+        "top": 56,
+        "right": 390,
+        "bottom": 251,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 630.25,
+        "width": 390,
+        "height": 32,
+        "top": 630.25,
+        "right": 390,
+        "bottom": 662.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 662.25,
+        "width": 390,
+        "height": 62,
+        "top": 662.25,
+        "right": 390,
+        "bottom": 724.25,
+        "left": 0
+      },
+      "canvas": 390,
+      "dpr": 1,
+      "strokes": "2741",
+      "buildMs": "68.1",
+      "tooltip": "0"
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 535.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 535.25,
+            "right": 113.5625,
+            "bottom": 567.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 535.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 535.25,
+            "right": 206.015625,
+            "bottom": 567.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 20,
+            "y": 575.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 575.25,
+            "right": 111.21875,
+            "bottom": 607.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 119.21875,
+            "y": 575.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 575.25,
+            "right": 225.9375,
+            "bottom": 607.25,
+            "left": 119.21875
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 20,
+            "y": 615.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 615.25,
+            "right": 177.25,
+            "bottom": 647.25,
+            "left": 20
+          }
+        }
+      ],
+      "socialRows": 3,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 176,
+        "width": 92,
+        "height": 92,
+        "top": 176,
+        "right": 112,
+        "bottom": 268,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 320,
+        "height": 160,
+        "top": 56,
+        "right": 320,
+        "bottom": 216,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 671.25,
+        "width": 320,
+        "height": 32,
+        "top": 671.25,
+        "right": 320,
+        "bottom": 703.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 703.25,
+        "width": 320,
+        "height": 62,
+        "top": 703.25,
+        "right": 320,
+        "bottom": 765.25,
+        "left": 0
+      },
+      "canvas": 320,
+      "dpr": 1,
+      "strokes": "2566",
+      "buildMs": "63.0",
+      "tooltip": "0"
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 519.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 519.25,
+            "right": 113.5625,
+            "bottom": 551.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 519.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 519.25,
+            "right": 206.015625,
+            "bottom": 551.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 519.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 519.25,
+            "right": 305.234375,
+            "bottom": 551.25,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 559.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 559.25,
+            "right": 126.71875,
+            "bottom": 591.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 559.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 559.25,
+            "right": 291.96875,
+            "bottom": 591.25,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 196,
+        "width": 92,
+        "height": 92,
+        "top": 196,
+        "right": 112,
+        "bottom": 288,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 360,
+        "height": 180,
+        "top": 56,
+        "right": 360,
+        "bottom": 236,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 615.25,
+        "width": 360,
+        "height": 32,
+        "top": 615.25,
+        "right": 360,
+        "bottom": 647.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 647.25,
+        "width": 360,
+        "height": 62,
+        "top": 647.25,
+        "right": 360,
+        "bottom": 709.25,
+        "left": 0
+      },
+      "canvas": 360,
+      "dpr": 1,
+      "strokes": "2741",
+      "buildMs": "52.6",
+      "tooltip": "0"
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 526.75,
+            "width": 93.5625,
+            "height": 32,
+            "top": 526.75,
+            "right": 113.5625,
+            "bottom": 558.75,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 526.75,
+            "width": 84.453125,
+            "height": 32,
+            "top": 526.75,
+            "right": 206.015625,
+            "bottom": 558.75,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 526.75,
+            "width": 91.21875,
+            "height": 32,
+            "top": 526.75,
+            "right": 305.234375,
+            "bottom": 558.75,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 566.75,
+            "width": 106.71875,
+            "height": 32,
+            "top": 566.75,
+            "right": 126.71875,
+            "bottom": 598.75,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 566.75,
+            "width": 157.25,
+            "height": 32,
+            "top": 566.75,
+            "right": 291.96875,
+            "bottom": 598.75,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 203.5,
+        "width": 92,
+        "height": 92,
+        "top": 203.5,
+        "right": 112,
+        "bottom": 295.5,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 375,
+        "height": 187.5,
+        "top": 56,
+        "right": 375,
+        "bottom": 243.5,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 622.75,
+        "width": 375,
+        "height": 32,
+        "top": 622.75,
+        "right": 375,
+        "bottom": 654.75,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 654.75,
+        "width": 375,
+        "height": 62,
+        "top": 654.75,
+        "right": 375,
+        "bottom": 716.75,
+        "left": 0
+      },
+      "canvas": 375,
+      "dpr": 1,
+      "strokes": "2744",
+      "buildMs": "109.3",
+      "tooltip": "0"
+    },
+    {
+      "width": 414,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 546.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 546.25,
+            "right": 113.5625,
+            "bottom": 578.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 546.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 546.25,
+            "right": 206.015625,
+            "bottom": 578.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 546.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 546.25,
+            "right": 305.234375,
+            "bottom": 578.25,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 586.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 586.25,
+            "right": 126.71875,
+            "bottom": 618.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 586.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 586.25,
+            "right": 291.96875,
+            "bottom": 618.25,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 223,
+        "width": 92,
+        "height": 92,
+        "top": 223,
+        "right": 112,
+        "bottom": 315,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 414,
+        "height": 207,
+        "top": 56,
+        "right": 414,
+        "bottom": 263,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 642.25,
+        "width": 414,
+        "height": 32,
+        "top": 642.25,
+        "right": 414,
+        "bottom": 674.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 674.25,
+        "width": 414,
+        "height": 62,
+        "top": 674.25,
+        "right": 414,
+        "bottom": 736.25,
+        "left": 0
+      },
+      "canvas": 414,
+      "dpr": 1,
+      "strokes": "2741",
+      "buildMs": "52.9",
+      "tooltip": "0"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 48,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 141.5625,
+            "bottom": 501.5,
+            "left": 48
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 149.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 234.015625,
+            "bottom": 501.5,
+            "left": 149.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 242.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 333.234375,
+            "bottom": 501.5,
+            "left": 242.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 341.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 447.953125,
+            "bottom": 501.5,
+            "left": 341.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 455.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 613.203125,
+            "bottom": 501.5,
+            "left": 455.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 48,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 160,
+        "bottom": 374,
+        "left": 48
+      },
+      "painting": {
+        "x": 24,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 744,
+        "bottom": 296,
+        "left": 24
+      },
+      "band": {
+        "x": 24,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 744,
+        "bottom": 557.5,
+        "left": 24
+      },
+      "heading": {
+        "x": 24,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 744,
+        "bottom": 619.5,
+        "left": 24
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "66.0",
+      "tooltip": "0"
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 304,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 397.5625,
+            "bottom": 501.5,
+            "left": 304
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 405.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 490.015625,
+            "bottom": 501.5,
+            "left": 405.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 498.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 589.234375,
+            "bottom": 501.5,
+            "left": 498.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 597.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 703.953125,
+            "bottom": 501.5,
+            "left": 597.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 711.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 869.203125,
+            "bottom": 501.5,
+            "left": 711.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 304,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 416,
+        "bottom": 374,
+        "left": 304
+      },
+      "painting": {
+        "x": 280,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1000,
+        "bottom": 296,
+        "left": 280
+      },
+      "band": {
+        "x": 280,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 1000,
+        "bottom": 557.5,
+        "left": 280
+      },
+      "heading": {
+        "x": 280,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 1000,
+        "bottom": 619.5,
+        "left": 280
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "66.0",
+      "tooltip": "0"
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:23 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 624,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 717.5625,
+            "bottom": 501.5,
+            "left": 624
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 725.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 810.015625,
+            "bottom": 501.5,
+            "left": 725.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 818.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 909.234375,
+            "bottom": 501.5,
+            "left": 818.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 917.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 1023.953125,
+            "bottom": 501.5,
+            "left": 917.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 1031.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 1189.203125,
+            "bottom": 501.5,
+            "left": 1031.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 624,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 736,
+        "bottom": 374,
+        "left": 624
+      },
+      "painting": {
+        "x": 600,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1320,
+        "bottom": 296,
+        "left": 600
+      },
+      "band": {
+        "x": 600,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 1320,
+        "bottom": 557.5,
+        "left": 600
+      },
+      "heading": {
+        "x": 600,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 1320,
+        "bottom": 619.5,
+        "left": 600
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "66.0",
+      "tooltip": "0"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 384,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 477.5625,
+            "bottom": 501.5,
+            "left": 384
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 485.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 570.015625,
+            "bottom": 501.5,
+            "left": 485.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 578.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 669.234375,
+            "bottom": 501.5,
+            "left": 578.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 677.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 783.953125,
+            "bottom": 501.5,
+            "left": 677.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 791.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 949.203125,
+            "bottom": 501.5,
+            "left": 791.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 384,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 496,
+        "bottom": 374,
+        "left": 384
+      },
+      "painting": {
+        "x": 360,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1080,
+        "bottom": 296,
+        "left": 360
+      },
+      "band": {
+        "x": 360,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 1080,
+        "bottom": 557.5,
+        "left": 360
+      },
+      "heading": {
+        "x": 360,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 1080,
+        "bottom": 619.5,
+        "left": 360
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "159.8",
+      "tooltip": "0"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 534.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 534.25,
+            "right": 113.5625,
+            "bottom": 566.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 534.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 534.25,
+            "right": 206.015625,
+            "bottom": 566.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 534.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 534.25,
+            "right": 305.234375,
+            "bottom": 566.25,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 574.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 574.25,
+            "right": 126.71875,
+            "bottom": 606.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 574.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 574.25,
+            "right": 291.96875,
+            "bottom": 606.25,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 211,
+        "width": 92,
+        "height": 92,
+        "top": 211,
+        "right": 112,
+        "bottom": 303,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 195,
+        "top": 56,
+        "right": 390,
+        "bottom": 251,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 630.25,
+        "width": 390,
+        "height": 32,
+        "top": 630.25,
+        "right": 390,
+        "bottom": 662.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 662.25,
+        "width": 390,
+        "height": 62,
+        "top": 662.25,
+        "right": 390,
+        "bottom": 724.25,
+        "left": 0
+      },
+      "canvas": 390,
+      "dpr": 1,
+      "strokes": "2741",
+      "buildMs": "63.7",
+      "tooltip": "0"
+    },
+    {
+      "width": 320,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 535.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 535.25,
+            "right": 113.5625,
+            "bottom": 567.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 535.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 535.25,
+            "right": 206.015625,
+            "bottom": 567.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 20,
+            "y": 575.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 575.25,
+            "right": 111.21875,
+            "bottom": 607.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 119.21875,
+            "y": 575.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 575.25,
+            "right": 225.9375,
+            "bottom": 607.25,
+            "left": 119.21875
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 20,
+            "y": 615.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 615.25,
+            "right": 177.25,
+            "bottom": 647.25,
+            "left": 20
+          }
+        }
+      ],
+      "socialRows": 3,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 176,
+        "width": 92,
+        "height": 92,
+        "top": 176,
+        "right": 112,
+        "bottom": 268,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 320,
+        "height": 160,
+        "top": 56,
+        "right": 320,
+        "bottom": 216,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 671.25,
+        "width": 320,
+        "height": 32,
+        "top": 671.25,
+        "right": 320,
+        "bottom": 703.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 703.25,
+        "width": 320,
+        "height": 62,
+        "top": 703.25,
+        "right": 320,
+        "bottom": 765.25,
+        "left": 0
+      },
+      "canvas": 320,
+      "dpr": 1,
+      "strokes": "2566",
+      "buildMs": "51.3",
+      "tooltip": "0"
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 519.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 519.25,
+            "right": 113.5625,
+            "bottom": 551.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 519.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 519.25,
+            "right": 206.015625,
+            "bottom": 551.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 519.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 519.25,
+            "right": 305.234375,
+            "bottom": 551.25,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 559.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 559.25,
+            "right": 126.71875,
+            "bottom": 591.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 559.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 559.25,
+            "right": 291.96875,
+            "bottom": 591.25,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 196,
+        "width": 92,
+        "height": 92,
+        "top": 196,
+        "right": 112,
+        "bottom": 288,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 360,
+        "height": 180,
+        "top": 56,
+        "right": 360,
+        "bottom": 236,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 615.25,
+        "width": 360,
+        "height": 32,
+        "top": 615.25,
+        "right": 360,
+        "bottom": 647.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 647.25,
+        "width": 360,
+        "height": 62,
+        "top": 647.25,
+        "right": 360,
+        "bottom": 709.25,
+        "left": 0
+      },
+      "canvas": 360,
+      "dpr": 1,
+      "strokes": "2741",
+      "buildMs": "54.2",
+      "tooltip": "0"
+    },
+    {
+      "width": 375,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 526.75,
+            "width": 93.5625,
+            "height": 32,
+            "top": 526.75,
+            "right": 113.5625,
+            "bottom": 558.75,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 526.75,
+            "width": 84.453125,
+            "height": 32,
+            "top": 526.75,
+            "right": 206.015625,
+            "bottom": 558.75,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 526.75,
+            "width": 91.21875,
+            "height": 32,
+            "top": 526.75,
+            "right": 305.234375,
+            "bottom": 558.75,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 566.75,
+            "width": 106.71875,
+            "height": 32,
+            "top": 566.75,
+            "right": 126.71875,
+            "bottom": 598.75,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 566.75,
+            "width": 157.25,
+            "height": 32,
+            "top": 566.75,
+            "right": 291.96875,
+            "bottom": 598.75,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 203.5,
+        "width": 92,
+        "height": 92,
+        "top": 203.5,
+        "right": 112,
+        "bottom": 295.5,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 375,
+        "height": 187.5,
+        "top": 56,
+        "right": 375,
+        "bottom": 243.5,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 622.75,
+        "width": 375,
+        "height": 32,
+        "top": 622.75,
+        "right": 375,
+        "bottom": 654.75,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 654.75,
+        "width": 375,
+        "height": 62,
+        "top": 654.75,
+        "right": 375,
+        "bottom": 716.75,
+        "left": 0
+      },
+      "canvas": 375,
+      "dpr": 1,
+      "strokes": "2744",
+      "buildMs": "63.8",
+      "tooltip": "0"
+    },
+    {
+      "width": 414,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 20,
+            "y": 546.25,
+            "width": 93.5625,
+            "height": 32,
+            "top": 546.25,
+            "right": 113.5625,
+            "bottom": 578.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 121.5625,
+            "y": 546.25,
+            "width": 84.453125,
+            "height": 32,
+            "top": 546.25,
+            "right": 206.015625,
+            "bottom": 578.25,
+            "left": 121.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 214.015625,
+            "y": 546.25,
+            "width": 91.21875,
+            "height": 32,
+            "top": 546.25,
+            "right": 305.234375,
+            "bottom": 578.25,
+            "left": 214.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 20,
+            "y": 586.25,
+            "width": 106.71875,
+            "height": 32,
+            "top": 586.25,
+            "right": 126.71875,
+            "bottom": 618.25,
+            "left": 20
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 134.71875,
+            "y": 586.25,
+            "width": 157.25,
+            "height": 32,
+            "top": 586.25,
+            "right": 291.96875,
+            "bottom": 618.25,
+            "left": 134.71875
+          }
+        }
+      ],
+      "socialRows": 2,
+      "aboutLink": "none",
+      "counter": "none",
+      "avatar": {
+        "x": 20,
+        "y": 223,
+        "width": 92,
+        "height": 92,
+        "top": 223,
+        "right": 112,
+        "bottom": 315,
+        "left": 20
+      },
+      "painting": {
+        "x": 0,
+        "y": 56,
+        "width": 414,
+        "height": 207,
+        "top": 56,
+        "right": 414,
+        "bottom": 263,
+        "left": 0
+      },
+      "band": {
+        "x": 0,
+        "y": 642.25,
+        "width": 414,
+        "height": 32,
+        "top": 642.25,
+        "right": 414,
+        "bottom": 674.25,
+        "left": 0
+      },
+      "heading": {
+        "x": 0,
+        "y": 674.25,
+        "width": 414,
+        "height": 62,
+        "top": 674.25,
+        "right": 414,
+        "bottom": 736.25,
+        "left": 0
+      },
+      "canvas": 414,
+      "dpr": 1,
+      "strokes": "2741",
+      "buildMs": "96.2",
+      "tooltip": "0"
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 48,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 141.5625,
+            "bottom": 501.5,
+            "left": 48
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 149.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 234.015625,
+            "bottom": 501.5,
+            "left": 149.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 242.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 333.234375,
+            "bottom": 501.5,
+            "left": 242.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 341.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 447.953125,
+            "bottom": 501.5,
+            "left": 341.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 455.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 613.203125,
+            "bottom": 501.5,
+            "left": 455.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 48,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 160,
+        "bottom": 374,
+        "left": 48
+      },
+      "painting": {
+        "x": 24,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 744,
+        "bottom": 296,
+        "left": 24
+      },
+      "band": {
+        "x": 24,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 744,
+        "bottom": 557.5,
+        "left": 24
+      },
+      "heading": {
+        "x": 24,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 744,
+        "bottom": 619.5,
+        "left": 24
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "112.0",
+      "tooltip": "0"
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 304,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 397.5625,
+            "bottom": 501.5,
+            "left": 304
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 405.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 490.015625,
+            "bottom": 501.5,
+            "left": 405.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 498.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 589.234375,
+            "bottom": 501.5,
+            "left": 498.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 597.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 703.953125,
+            "bottom": 501.5,
+            "left": 597.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 711.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 869.203125,
+            "bottom": 501.5,
+            "left": 711.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 304,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 416,
+        "bottom": 374,
+        "left": 304
+      },
+      "painting": {
+        "x": 280,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1000,
+        "bottom": 296,
+        "left": 280
+      },
+      "band": {
+        "x": 280,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 1000,
+        "bottom": 557.5,
+        "left": 280
+      },
+      "heading": {
+        "x": 280,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 1000,
+        "bottom": 619.5,
+        "left": 280
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "112.0",
+      "tooltip": "0"
+    },
+    {
+      "width": 1920,
+      "theme": "light",
+      "overflow": false,
+      "name": "santhosha mohananda",
+      "tagline": "software engineer with a curious mind",
+      "facts": [
+        "software engineer",
+        "Bengaluru time11:24 am · friday",
+        "bengaluru, india",
+        "santoshseadam2323@gmail.com"
+      ],
+      "pills": [
+        {
+          "text": "linkedin",
+          "rect": {
+            "x": 624,
+            "y": 469.5,
+            "width": 93.5625,
+            "height": 32,
+            "top": 469.5,
+            "right": 717.5625,
+            "bottom": 501.5,
+            "left": 624
+          }
+        },
+        {
+          "text": "github",
+          "rect": {
+            "x": 725.5625,
+            "y": 469.5,
+            "width": 84.453125,
+            "height": 32,
+            "top": 469.5,
+            "right": 810.015625,
+            "bottom": 501.5,
+            "left": 725.5625
+          }
+        },
+        {
+          "text": "resume",
+          "rect": {
+            "x": 818.015625,
+            "y": 469.5,
+            "width": 91.21875,
+            "height": 32,
+            "top": 469.5,
+            "right": 909.234375,
+            "bottom": 501.5,
+            "left": 818.015625
+          }
+        },
+        {
+          "text": "instagram",
+          "rect": {
+            "x": 917.234375,
+            "y": 469.5,
+            "width": 106.71875,
+            "height": 32,
+            "top": 469.5,
+            "right": 1023.953125,
+            "bottom": 501.5,
+            "left": 917.234375
+          }
+        },
+        {
+          "text": "?before you hire me",
+          "rect": {
+            "x": 1031.953125,
+            "y": 469.5,
+            "width": 157.25,
+            "height": 32,
+            "top": 469.5,
+            "right": 1189.203125,
+            "bottom": 501.5,
+            "left": 1031.953125
+          }
+        }
+      ],
+      "socialRows": 1,
+      "aboutLink": "block",
+      "counter": "block",
+      "avatar": {
+        "x": 624,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 736,
+        "bottom": 374,
+        "left": 624
+      },
+      "painting": {
+        "x": 600,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1320,
+        "bottom": 296,
+        "left": 600
+      },
+      "band": {
+        "x": 600,
+        "y": 525.5,
+        "width": 720,
+        "height": 32,
+        "top": 525.5,
+        "right": 1320,
+        "bottom": 557.5,
+        "left": 600
+      },
+      "heading": {
+        "x": 600,
+        "y": 557.5,
+        "width": 720,
+        "height": 62,
+        "top": 557.5,
+        "right": 1320,
+        "bottom": 619.5,
+        "left": 600
+      },
+      "canvas": 720,
+      "dpr": 1,
+      "strokes": "4612",
+      "buildMs": "112.0",
+      "tooltip": "0"
+    }
+  ],
+  "errors": []
+}

@@ -3,11 +3,14 @@ import { createPortal } from 'react-dom'
 import { gsap, ScrollTrigger, motionAllowed } from '../../animations/gsap'
 import type { HumanPainting } from '../../data/humanGallery'
 import './ArtworkGallery.css'
+import { useSound } from '../audio/SoundProvider'
 
 const featured = ['08','21','09','06','24','03']
 const waveEase = (value: number) => 1 - Math.pow(1 - value, 3)
 
 export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
+  const sound = useSound(), soundRef = useRef(sound)
+  soundRef.current = sound
   const trackRef = useRef<HTMLDivElement>(null)
   const wallRef = useRef<HTMLDivElement>(null)
   const triggerRef = useRef<HTMLElement | null>(null)
@@ -55,6 +58,7 @@ export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
 
   const close = useCallback(() => {
     if (activeRef.current === null || closingRef.current) return
+    soundRef.current.playInteraction('close')
     closingRef.current = true
     const image = imageRef.current
     const rect = triggerRef.current?.getBoundingClientRect()
@@ -76,8 +80,8 @@ export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
     requestAnimationFrame(() => dialogRef.current?.querySelector<HTMLButtonElement>('.human-viewer-prev')?.focus())
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') { event.preventDefault(); close(); return }
-      if (event.key === 'ArrowRight') { event.preventDefault(); triggerRef.current = null; setActive(index => index === null ? null : (index + 1) % items.length); setLoaded(false); return }
-      if (event.key === 'ArrowLeft') { event.preventDefault(); triggerRef.current = null; setActive(index => index === null ? null : (index - 1 + items.length) % items.length); setLoaded(false); return }
+      if (event.key === 'ArrowRight') { event.preventDefault(); soundRef.current.playInteraction('flick'); triggerRef.current = null; setActive(index => index === null ? null : (index + 1) % items.length); setLoaded(false); return }
+      if (event.key === 'ArrowLeft') { event.preventDefault(); soundRef.current.playInteraction('flick'); triggerRef.current = null; setActive(index => index === null ? null : (index - 1 + items.length) % items.length); setLoaded(false); return }
       if (event.key === 'Tab') {
         const buttons = [...(dialogRef.current?.querySelectorAll<HTMLButtonElement>('button') ?? [])]
         const first = buttons[0], last = buttons.at(-1)
@@ -118,6 +122,7 @@ export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
   }
   function seekBy(delta: number) {
     if (closingRef.current) return
+    soundRef.current.playInteraction('flick')
     triggerRef.current = null
     setLoaded(false)
     setActive(index => index === null ? null : (index + delta + items.length) % items.length)

@@ -41,7 +41,7 @@ export default function Navigation() {
     <div className="nav-right">
       <nav className="primary-nav" aria-label="Main navigation">
         {links.map(({ to, label }) => <NavLink key={to} to={to} end className={({ isActive }) => `nav-link${isActive ? ' is-active' : ''}`}>
-          {label}
+          {to === '/case-studies' ? <><span className="nav-long">case </span>studies</> : label}
         </NavLink>)}
       </nav>
       <div className="site-controls" aria-label="Site controls"><AudioControls /><ThemeControl /></div>

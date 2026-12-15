@@ -1,0 +1,762 @@
+[
+  [
+    {
+      "cls": "nav wide-line",
+      "text": "k.about work case studies human.",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 56,
+        "top": 0,
+        "right": 390,
+        "bottom": 56,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "flex",
+      "padding": "0px 12px 0px 20px",
+      "gap": "normal",
+      "bg": "color(srgb 0.992157 0.992157 0.988235 / 0.84) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "nav-mark",
+      "text": "k.",
+      "rect": {
+        "x": 20,
+        "y": 16,
+        "width": 15.515625,
+        "height": 24,
+        "top": 16,
+        "right": 35.515625,
+        "bottom": 40,
+        "left": 20
+      },
+      "font": "italic 24px / 24px \"Instrument Serif\", Georgia, serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "nav-link wide",
+      "text": "about",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "none",
+      "padding": "5px 7px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "nav-link",
+      "text": "work",
+      "rect": {
+        "x": 89.8125,
+        "y": 11.453125,
+        "width": 46.140625,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 135.953125,
+        "bottom": 44.546875,
+        "left": 89.8125
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 7px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "nav-link",
+      "text": "case studies",
+      "rect": {
+        "x": 137.953125,
+        "y": 11.453125,
+        "width": 94.328125,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 232.28125,
+        "bottom": 44.546875,
+        "left": 137.953125
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 7px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "nav-link",
+      "text": "human.",
+      "rect": {
+        "x": 234.28125,
+        "y": 11.453125,
+        "width": 60.71875,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 295,
+        "bottom": 44.546875,
+        "left": 234.28125
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 7px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "cover wide-line is-live",
+      "text": "01 / 04 · goldfishi painted this.go on, ruffle it. send me a postcard",
+      "rect": {
+        "x": 0,
+        "y": 56,
+        "width": 390,
+        "height": 195,
+        "top": 56,
+        "right": 390,
+        "bottom": 251,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "cover-cap reveal visible settled",
+      "text": "01 / 04 · goldfish",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "font": "11px / 16.5px \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "display": "none",
+      "padding": "3px 8px",
+      "gap": "normal",
+      "bg": "color(srgb 0.992157 0.992157 0.988235 / 0.78) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "6px"
+    },
+    {
+      "cls": "cover-stamp reveal visible settled",
+      "text": "send me a postcard",
+      "rect": {
+        "x": 338,
+        "y": 66,
+        "width": 42,
+        "height": 54,
+        "top": 66,
+        "right": 380,
+        "bottom": 120,
+        "left": 338
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "profile",
+      "text": "krishna guptamobile engineer with an artist’s eye",
+      "rect": {
+        "x": 0,
+        "y": 211,
+        "width": 390,
+        "height": 186.75,
+        "top": 211,
+        "right": 390,
+        "bottom": 397.75,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "flex",
+      "padding": "0px 20px 18px",
+      "gap": "14px",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "avatar reveal visible settled",
+      "text": "",
+      "rect": {
+        "x": 20,
+        "y": 211,
+        "width": 92,
+        "height": 92,
+        "top": 211,
+        "right": 112,
+        "bottom": 303,
+        "left": 20
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "meta reveal visible settled",
+      "text": "mobile engineer at ambitio11:07 am · friday bengaluru, indiae.krishnag",
+      "rect": {
+        "x": 0,
+        "y": 397.75,
+        "width": 390,
+        "height": 135,
+        "top": 397.75,
+        "right": 390,
+        "bottom": 532.75,
+        "left": 0
+      },
+      "font": "13px / 19.5px \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "display": "grid",
+      "padding": "6px 20px 20px",
+      "gap": "10px 24px",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(64, 64, 64)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "links reveal visible settled",
+      "text": "linkedin github resume instagram before you hire me",
+      "rect": {
+        "x": 0,
+        "y": 532.75,
+        "width": 390,
+        "height": 96,
+        "top": 532.75,
+        "right": 390,
+        "bottom": 628.75,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "flex",
+      "padding": "0px 20px 24px",
+      "gap": "8px",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 628.75,
+        "width": 390,
+        "height": 32,
+        "top": 628.75,
+        "right": 390,
+        "bottom": 660.75,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 1138.5,
+        "width": 390,
+        "height": 32,
+        "top": 1138.5,
+        "right": 390,
+        "bottom": 1170.5,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 2818.34375,
+        "width": 390,
+        "height": 32,
+        "top": 2818.34375,
+        "right": 390,
+        "bottom": 2850.34375,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 3228.78125,
+        "width": 390,
+        "height": 32,
+        "top": 3228.78125,
+        "right": 390,
+        "bottom": 3260.78125,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 0,
+        "y": 3612.671875,
+        "width": 390,
+        "height": 32,
+        "top": 3612.671875,
+        "right": 390,
+        "bottom": 3644.671875,
+        "left": 0
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    }
+  ],
+  [
+    {
+      "cls": "nav wide-line",
+      "text": "k.about work case studies human.",
+      "rect": {
+        "x": 360,
+        "y": 0,
+        "width": 720,
+        "height": 56,
+        "top": 0,
+        "right": 1080,
+        "bottom": 56,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "flex",
+      "padding": "0px 16px 0px 24px",
+      "gap": "normal",
+      "bg": "color(srgb 0.992157 0.992157 0.988235 / 0.84) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "nav-mark",
+      "text": "k.",
+      "rect": {
+        "x": 384,
+        "y": 16,
+        "width": 15.515625,
+        "height": 24,
+        "top": 16,
+        "right": 399.515625,
+        "bottom": 40,
+        "left": 384
+      },
+      "font": "italic 24px / 24px \"Instrument Serif\", Georgia, serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "nav-link wide",
+      "text": "about",
+      "rect": {
+        "x": 706.984375,
+        "y": 11.453125,
+        "width": 54.828125,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 761.8125,
+        "bottom": 44.546875,
+        "left": 706.984375
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 9px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "nav-link",
+      "text": "work",
+      "rect": {
+        "x": 763.8125,
+        "y": 11.453125,
+        "width": 50.140625,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 813.953125,
+        "bottom": 44.546875,
+        "left": 763.8125
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 9px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "nav-link",
+      "text": "case studies",
+      "rect": {
+        "x": 815.953125,
+        "y": 11.453125,
+        "width": 98.328125,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 914.28125,
+        "bottom": 44.546875,
+        "left": 815.953125
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 9px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "nav-link",
+      "text": "human.",
+      "rect": {
+        "x": 916.28125,
+        "y": 11.453125,
+        "width": 64.71875,
+        "height": 33.09375,
+        "top": 11.453125,
+        "right": 981,
+        "bottom": 44.546875,
+        "left": 916.28125
+      },
+      "font": "14px / 23.1px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "5px 9px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "8px"
+    },
+    {
+      "cls": "cover wide-line is-live",
+      "text": "01 / 04 · goldfishi painted this.go on, ruffle it. send me a postcard",
+      "rect": {
+        "x": 360,
+        "y": 56,
+        "width": 720,
+        "height": 240,
+        "top": 56,
+        "right": 1080,
+        "bottom": 296,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "cover-cap reveal visible settled",
+      "text": "01 / 04 · goldfish",
+      "rect": {
+        "x": 935.171875,
+        "y": 263.5,
+        "width": 134.828125,
+        "height": 22.5,
+        "top": 263.5,
+        "right": 1070,
+        "bottom": 286,
+        "left": 935.171875
+      },
+      "font": "11px / 16.5px \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "display": "block",
+      "padding": "3px 8px",
+      "gap": "normal",
+      "bg": "color(srgb 0.992157 0.992157 0.988235 / 0.78) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(115, 115, 115)",
+      "borderRadius": "6px"
+    },
+    {
+      "cls": "cover-stamp reveal visible settled",
+      "text": "send me a postcard",
+      "rect": {
+        "x": 1012,
+        "y": 70,
+        "width": 54,
+        "height": 66,
+        "top": 70,
+        "right": 1066,
+        "bottom": 136,
+        "left": 1012
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "profile",
+      "text": "krishna guptamobile engineer with an artist’s eye",
+      "rect": {
+        "x": 360,
+        "y": 262,
+        "width": 720,
+        "height": 130,
+        "top": 262,
+        "right": 1080,
+        "bottom": 392,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "flex",
+      "padding": "0px 24px 18px",
+      "gap": "18px",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "avatar reveal visible settled",
+      "text": "",
+      "rect": {
+        "x": 384,
+        "y": 262,
+        "width": 112,
+        "height": 112,
+        "top": 262,
+        "right": 496,
+        "bottom": 374,
+        "left": 384
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "meta reveal visible settled",
+      "text": "mobile engineer at ambitio11:07 am · friday bengaluru, indiae.krishnag",
+      "rect": {
+        "x": 360,
+        "y": 392,
+        "width": 720,
+        "height": 76,
+        "top": 392,
+        "right": 1080,
+        "bottom": 468,
+        "left": 360
+      },
+      "font": "13px / 19.5px \"Geist Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "display": "grid",
+      "padding": "6px 24px 20px",
+      "gap": "10px 24px",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(64, 64, 64)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "links reveal visible settled",
+      "text": "linkedin github resume instagram before you hire me",
+      "rect": {
+        "x": 360,
+        "y": 468,
+        "width": 720,
+        "height": 56,
+        "top": 468,
+        "right": 1080,
+        "bottom": 524,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "flex",
+      "padding": "0px 24px 24px",
+      "gap": "8px",
+      "bg": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 360,
+        "y": 524,
+        "width": 720,
+        "height": 32,
+        "top": 524,
+        "right": 1080,
+        "bottom": 556,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 360,
+        "y": 876.25,
+        "width": 720,
+        "height": 32,
+        "top": 876.25,
+        "right": 1080,
+        "bottom": 908.25,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 360,
+        "y": 2192.84375,
+        "width": 720,
+        "height": 32,
+        "top": 2192.84375,
+        "right": 1080,
+        "bottom": 2224.84375,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 360,
+        "y": 2492.84375,
+        "width": 720,
+        "height": 32,
+        "top": 2492.84375,
+        "right": 1080,
+        "bottom": 2524.84375,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    },
+    {
+      "cls": "band",
+      "text": "",
+      "rect": {
+        "x": 360,
+        "y": 2833.984375,
+        "width": 720,
+        "height": 32,
+        "top": 2833.984375,
+        "right": 1080,
+        "bottom": 2865.984375,
+        "left": 360
+      },
+      "font": "15px / 24.75px Geist, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+      "display": "block",
+      "padding": "0px",
+      "gap": "normal",
+      "bg": "rgba(0, 0, 0, 0) radial-gradient(circle, rgb(220, 220, 217) 0.6px, rgba(0, 0, 0, 0) 1px) repeat scroll 0px 0px / 8px 8px padding-box border-box",
+      "border": "0px none rgb(10, 10, 10)",
+      "borderRadius": "0px"
+    }
+  ]
+]

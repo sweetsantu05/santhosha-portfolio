@@ -1,0 +1,203 @@
+{
+  "entrance": [
+    {
+      "theme": "dark",
+      "width": 1440,
+      "frames": 112,
+      "bestLanding": 0,
+      "overlays": 0,
+      "opacity": "1"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "frames": 121,
+      "bestLanding": 0,
+      "overlays": 0,
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "frames": 124,
+      "bestLanding": 0,
+      "overlays": 0,
+      "opacity": "1"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "frames": 130,
+      "bestLanding": 0,
+      "overlays": 0,
+      "opacity": "1"
+    }
+  ],
+  "edges": [
+    {
+      "route": "/",
+      "width": 320,
+      "rect": {
+        "x": 100,
+        "y": 146.03167724609375,
+        "width": 211.68682861328125,
+        "height": 59.297210693359375
+      }
+    },
+    {
+      "route": "/",
+      "width": 360,
+      "rect": {
+        "x": 100,
+        "y": 166.03167724609375,
+        "width": 211.68682861328125,
+        "height": 59.297210693359375
+      }
+    },
+    {
+      "route": "/",
+      "width": 560,
+      "rect": {
+        "x": 100,
+        "y": 266.03167724609375,
+        "width": 211.68682861328125,
+        "height": 59.297210693359375
+      }
+    },
+    {
+      "route": "/",
+      "width": 561,
+      "rect": {
+        "x": 120,
+        "y": 196.51979064941406,
+        "width": 213.1143798828125,
+        "height": 39.882720947265625
+      }
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "rect": {
+        "x": 144,
+        "y": 249.51979064941406,
+        "width": 213.1143798828125,
+        "height": 39.88273620605469
+      }
+    },
+    {
+      "route": "/about",
+      "width": 320,
+      "rect": {
+        "x": 9.127925872802734,
+        "y": 61.702781677246094,
+        "width": 211.68684768676758,
+        "height": 59.297218322753906
+      }
+    },
+    {
+      "route": "/about",
+      "width": 360,
+      "rect": {
+        "x": 49.127925872802734,
+        "y": 61.702781677246094,
+        "width": 211.68683242797852,
+        "height": 59.297218322753906
+      }
+    },
+    {
+      "route": "/about",
+      "width": 560,
+      "rect": {
+        "x": 249.1279296875,
+        "y": 61.702781677246094,
+        "width": 211.68682861328125,
+        "height": 59.297218322753906
+      }
+    },
+    {
+      "route": "/about",
+      "width": 561,
+      "rect": {
+        "x": 248.01983642578125,
+        "y": 81.1172866821289,
+        "width": 213.1143798828125,
+        "height": 39.882713317871094
+      }
+    },
+    {
+      "route": "/about",
+      "width": 768,
+      "rect": {
+        "x": 437.01983642578125,
+        "y": 123.1172866821289,
+        "width": 213.1143798828125,
+        "height": 39.882713317871094
+      }
+    }
+  ],
+  "footerRoutes": [
+    {
+      "route": "/",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    },
+    {
+      "route": "/about",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    },
+    {
+      "route": "/work",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    },
+    {
+      "route": "/case-studies",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    },
+    {
+      "route": "/case-studies/incident-management",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    },
+    {
+      "route": "/case-studies/ai-developer-platform",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    },
+    {
+      "route": "/human",
+      "placement": "footer",
+      "radii": "18px 18px 5px",
+      "font": "15px",
+      "text": "i was out walking when i took that.",
+      "parent": "pile-character-wrap"
+    }
+  ],
+  "impact": {
+    "rightAnchor": 911,
+    "topAnchor": 615.75,
+    "stable": true
+  },
+  "errors": [],
+  "passed": true
+}

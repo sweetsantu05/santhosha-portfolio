@@ -1,0 +1,64 @@
+[
+  {
+    "width": 1440,
+    "theme": "dark",
+    "greeting": {
+      "rect": {
+        "x": 794,
+        "y": 391.02618408203125,
+        "width": 126.6119384765625,
+        "height": 47.342864990234375,
+        "top": 391.02618408203125,
+        "right": 920.6119384765625,
+        "bottom": 438.3690490722656,
+        "left": 794
+      },
+      "font": "20px",
+      "placement": "entrance"
+    },
+    "speech": {
+      "text": "who t",
+      "expression": "surprised",
+      "voices": 8
+    },
+    "wake": {
+      "id": "reference.profile.awake.0",
+      "trigger": "reference-awake",
+      "text": "oh! you're still h",
+      "expression": "surprised"
+    },
+    "nameAnimation": true,
+    "sleepWake": true
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "greeting": {
+      "rect": {
+        "x": 163.363037109375,
+        "y": 341.92138671875,
+        "width": 64.77462768554688,
+        "height": 45.18341064453125,
+        "top": 341.92138671875,
+        "right": 228.13766479492188,
+        "bottom": 387.10479736328125,
+        "left": 163.363037109375
+      },
+      "font": "20px",
+      "placement": "entrance"
+    },
+    "speech": {
+      "text": "who t",
+      "expression": "surprised",
+      "voices": 8
+    },
+    "wake": {
+      "id": "reference.profile.awake.0",
+      "trigger": "reference-awake",
+      "text": "oh! you're still h",
+      "expression": "surprised"
+    },
+    "nameAnimation": true,
+    "sleepWake": true
+  }
+]

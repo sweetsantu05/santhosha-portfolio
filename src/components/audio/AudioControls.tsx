@@ -2,9 +2,11 @@ import { useRef, useState } from 'react'
 import { useSound } from './SoundProvider'
 
 export function ThemeControl() {
+  const sound = useSound()
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light')
   const themeRef = useRef(theme)
   function toggleTheme() {
+    sound.playInteraction('toggle')
     const previous = themeRef.current
     const next = previous === 'dark' ? 'light' : 'dark'
     themeRef.current = next

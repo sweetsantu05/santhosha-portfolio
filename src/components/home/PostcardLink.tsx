@@ -1,16 +1,11 @@
 import { Link } from 'react-router-dom'
 import './PostcardLink.css'
-
 export default function PostcardLink() {
   return <div className="postcard-entry">
+    <svg width="0" height="0" aria-hidden="true" className="stamp-filter"><defs><filter id="postcard-stamp-matte" colorInterpolationFilters="sRGB"><feColorMatrix type="saturate" values="1.12"/><feComponentTransfer><feFuncR type="linear" slope="0.95" intercept="0.035"/><feFuncG type="linear" slope="0.95" intercept="0.035"/><feFuncB type="linear" slope="0.94" intercept="0.03"/></feComponentTransfer></filter></defs></svg>
     <Link className="postcard-trigger" to="/postcards" aria-label="Send Santhosha a postcard" data-reveal data-reveal-delay="1">
-      <span>send me a postcard</span>
-      <svg className="postcard-stamp" viewBox="0 0 48 60" aria-hidden="true">
-        <defs><clipPath id="postcard-stamp-window"><path d="M6 7h36v46H6z" /></clipPath></defs>
-        <path className="stamp-paper" d="M2 2h44v56H2z" />
-        <image className="stamp-artwork" href="/artwork/art-08.jpg" x="6" y="7" width="36" height="46" preserveAspectRatio="xMidYMid slice" clipPath="url(#postcard-stamp-window)" />
-        <path className="stamp-frame" d="M6 6h36v48H6z" />
-      </svg>
+      <span className="postcard-tooltip" aria-hidden="true">send me a postcard</span>
+      <span className="postcard-stamp" aria-hidden="true"><span className="stamp-paper"><span className="stamp-picture"><img src="/artwork/art-08.jpg" alt="" draggable={false}/></span></span></span>
     </Link>
   </div>
 }

@@ -24,7 +24,6 @@
 .entrance-portrait[data-expression='surprised'] .entrance-avatar-brow { transform: translateY(-1px); }
 .entrance-portrait[data-expression='closed-eye-smile'] .me-eyelid { opacity: 1; }
 .entrance-portrait[data-expression='closed-eye-smile'] .me-pupil { opacity: 0; }
-.entrance-greeting { position: fixed; z-index: 2; top: calc(50% - 94px); left: calc(50% + 77px); max-width: min(240px,calc(100vw - 32px)); padding: 7px 15px 8px; border: 1px solid var(--ink); border-radius: 18px 18px 18px 5px; background: var(--paper); color: var(--ink); font: 400 17px/1.15 var(--handwriting); white-space: nowrap; opacity: 0; visibility: hidden; }
 :root[data-theme='dark'] .entrance-face-overlay .me-pupil { fill: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth { stroke: #ededed; }
 :root[data-theme='dark'] .entrance-face-overlay .me-mouth-o { fill: #ededed; }
@@ -32,4 +31,6 @@
 :root[data-entrance='pending'] .app-content,:root[data-entrance='active'] .app-content { visibility: hidden; opacity: 0; }
 :root[data-entrance='active'] .app-content { visibility: visible; opacity: 0; filter: blur(7px); }
 @media (prefers-reduced-motion: reduce) { .entrance-overlay { display: none; } }
-@media (max-width: 560px) { .entrance-greeting { top: calc(50% - 112px); left: max(16px,calc(50% - 128px)); } }
+
+.entrance-speech-anchor { position: fixed; z-index: 2; top: 50%; left: 50%; width: min(200px,100dvh); height: min(200px,100dvh); transform: translate(-50%,-50%); }
+.entrance-greeting { opacity: 0; visibility: hidden; }

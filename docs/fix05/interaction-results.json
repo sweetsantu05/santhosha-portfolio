@@ -1,0 +1,74 @@
+{
+  "artwork": [
+    {
+      "index": 1,
+      "meanAbsoluteChannelDifference": 0,
+      "alphaDifference": 0,
+      "pixels": 172800
+    },
+    {
+      "index": 2,
+      "meanAbsoluteChannelDifference": 0,
+      "alphaDifference": 0,
+      "pixels": 172800
+    },
+    {
+      "index": 3,
+      "meanAbsoluteChannelDifference": 0,
+      "alphaDifference": 0,
+      "pixels": 172800
+    },
+    {
+      "index": 4,
+      "meanAbsoluteChannelDifference": 0.00001736111111111111,
+      "alphaDifference": 0,
+      "pixels": 172800
+    }
+  ],
+  "assets": [
+    {
+      "file": "06",
+      "identical": true,
+      "sha256": "aaf416af4e5d99029f3a78e73336f4bfd89e920d91fa23f6cc2b7df33f9bb5a6"
+    },
+    {
+      "file": "24",
+      "identical": true,
+      "sha256": "d3557485b73b264bfd6cf3d6d1bf650f8241a1b55614c0bd736139704d00d7c8"
+    },
+    {
+      "file": "02",
+      "identical": true,
+      "sha256": "23b1b40d9d8cb77975ca53a11749d6a07dfb9f35f9204ced3cf41493d0205193"
+    },
+    {
+      "file": "03",
+      "identical": true,
+      "sha256": "03faf728fc6464051f60368c3783fb463724c895c4d787b25df5a1105765331b"
+    }
+  ],
+  "interaction": {
+    "peakDifference": 1.1374392361111112,
+    "settledDifference": 0.00015190972222222222,
+    "recoveryState": {
+      "paintingPhase": "live",
+      "strokeCount": "5268",
+      "buildMs": "185.1",
+      "movingStrokes": "0",
+      "idleSweep": "false",
+      "redraws": 958
+    },
+    "transitionCoverage": 1,
+    "offscreenRedraws": 0,
+    "touchDpr2": true,
+    "touchDpr3": true
+  },
+  "regressions": {
+    "nameSoundPeak": 0.05499997362494469,
+    "progressiveSpeech": true,
+    "postcardNavigation": true,
+    "remount": true,
+    "restoredScroll": 900
+  },
+  "errors": []
+}

@@ -1,14 +1,9 @@
 import { useEffect, useState } from 'react'
-
-function getBengaluruTime() {
-  return new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', hour: 'numeric', minute: '2-digit', hour12: true }).format(new Date())
-}
-
+const formatter = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Kolkata', weekday: 'long', hour: 'numeric', minute: '2-digit', hour12: true })
 export default function BengaluruClock() {
-  const [time, setTime] = useState(getBengaluruTime)
-  useEffect(() => {
-    const timer = window.setInterval(() => setTime(getBengaluruTime()), 30_000)
-    return () => window.clearInterval(timer)
-  }, [])
-  return <time className="bengaluru-clock" dateTime={new Date().toISOString()}>{time}</time>
+  const [now, setNow] = useState(() => new Date())
+  useEffect(() => { const timer = window.setInterval(() => setNow(new Date()), 30_000); return () => window.clearInterval(timer) }, [])
+  const parts = formatter.formatToParts(now)
+  const part = (name: Intl.DateTimeFormatPartTypes) => parts.find(p => p.type === name)?.value.toLowerCase() ?? ''
+  return <time className="bengaluru-clock" dateTime={now.toISOString()}>{part('hour')}:{part('minute')} {part('dayPeriod')} · {part('weekday')}</time>
 }

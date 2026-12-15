@@ -1,3 +1,8 @@
 .section-divider { height: 42px; background-image: radial-gradient(circle, var(--grid-line) .65px, transparent .8px); background-position: 0 0; background-size: 6px 6px; opacity: .82; }
 @media (max-width: 560px) { .section-divider { height: 34px; background-size: 6px 6px; } }
 @media (prefers-reduced-motion: reduce) { .section-divider { opacity: 1; } }
+
+.section-divider.profile-separator { --band-dot: #dcdcd9; --band-boundary: #a3a3a3; position: relative; height: 32px; opacity: 1; background: radial-gradient(circle,var(--band-dot) .6px,transparent 1px) 0 0 / 8px 8px; }
+:root[data-theme='dark'] .profile-separator { --band-dot: #2c2c2c; --band-boundary: #5f5f5f; }
+.profile-separator::before,.profile-separator::after { content: ''; position: absolute; inset-inline: 0; height: 1px; background: linear-gradient(to right,var(--band-boundary) 1px,transparent 1px) 0 0 / 4px 1px repeat-x; }
+.profile-separator::before { top: 0; } .profile-separator::after { bottom: 0; }

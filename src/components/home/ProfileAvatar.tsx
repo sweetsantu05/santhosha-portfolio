@@ -215,7 +215,9 @@ export default function ProfileAvatar({ variant = 'home' }: { variant?: 'home' |
       idle.kill()
       clearTimeout(hoverTimerRef.current)
 
-      gsap.killTweensOf([root, art, ...pupils].filter(Boolean))
+      // The page owns the portrait's reveal/entrance tween. Killing it here can
+      // strand its opacity and blur during a StrictMode remount or route return.
+      gsap.killTweensOf([art, ...root.querySelectorAll('.avatar-brow,.me-pupil,.me-eyelid')])
     }
   }, { scope: rootRef, dependencies: [performReaction, transition] })
 
@@ -247,7 +249,7 @@ export default function ProfileAvatar({ variant = 'home' }: { variant?: 'home' |
     if (reaction) performReaction(reaction)
   }, [performReaction, sound])
 
-  return <>
+  return <div className={`profile-character profile-character-${variant}`}>
     <button ref={rootRef} type="button" className={`profile-avatar profile-avatar-${variant}`} data-profile-avatar data-character-instance="profile" data-expression="neutral" data-reveal aria-label="Illustrated profile character. Move the pointer to look around; click to say hello." onClick={onClick} onPointerEnter={() => {
       hoverTimerRef.current = setTimeout(() => {
         const reaction = expressionRef.current === 'sleepy' ? reactionsFor('profile-sleep-hover', 'profile')[0] : selectReaction('reference-hello', 'profile', recentReactionIdsRef.current['reference-hello'] ?? [])
@@ -269,6 +271,6 @@ export default function ProfileAvatar({ variant = 'home' }: { variant?: 'home' |
       </div>
       <span className="avatar-sleep-z" aria-hidden="true">z<span>z</span></span>
     </button>
-    <CharacterSpeechBubble state={speech.state} className="avatar-speech" />
-  </>
+    <CharacterSpeechBubble state={speech.state} className="avatar-speech" placement={variant === 'editorial' ? 'about' : 'home'} />
+  </div>
 }
