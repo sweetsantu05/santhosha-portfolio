@@ -1,4 +1,4 @@
-import { collection, doc, getDocsFromServer, limit, onSnapshot, orderBy, query, serverTimestamp, setDoc, where, type DocumentData, type QueryDocumentSnapshot } from 'firebase/firestore'
+import { collection, doc, getDocsFromServer, limit, onSnapshot, orderBy, query, serverTimestamp, setDoc, startAfter, where, type DocumentData, type QueryDocumentSnapshot } from 'firebase/firestore'
 import { firestore } from '../../lib/firebase'
 import { FIRESTORE_SETUP_MESSAGE } from '../../lib/firebaseConfig'
 import { postcardStampIds, type PostcardStampId } from '../../data/postcardStamps'
@@ -34,23 +34,35 @@ function publicCard(document: QueryDocumentSnapshot<DocumentData>): PublicPostca
   const data = document.data()
   return { id: document.id, message: String(data.message), signature: String(data.signature ?? ''), stampId: data.stampId as PostcardStampId, createdAt: data.createdAt?.toDate?.() ?? null }
 }
-function mailboxQuery() {
+function mailboxQuery(pageSize = 30) {
   if (!firestore) throw new Error(FIRESTORE_SETUP_MESSAGE)
-  return query(collection(firestore, 'postcards'), where('moderationStatus', '==', 'approved'), orderBy('createdAt', 'desc'), limit(24))
+  return query(collection(firestore, 'postcards'), where('moderationStatus', '==', 'approved'), orderBy('createdAt', 'desc'), limit(pageSize))
 }
 
 export async function getApprovedPostcards(): Promise<PublicPostcard[]> {
-  const snapshot = await getDocsFromServer(mailboxQuery())
-  return snapshot.docs.map(publicCard)
+  const cards: PublicPostcard[] = []
+  let cursor: QueryDocumentSnapshot<DocumentData> | undefined
+  while (true) {
+    const base = mailboxQuery(30)
+    const snapshot = await getDocsFromServer(cursor ? query(base, startAfter(cursor)) : base)
+    cards.push(...snapshot.docs.map(publicCard))
+    if (snapshot.size < 30) return cards
+    cursor = snapshot.docs[snapshot.docs.length - 1]
+  }
 }
 
 export function watchApprovedPostcards(onCards: (cards: PublicPostcard[]) => void, onError: () => void) {
   const timer = setTimeout(onError, 12000)
-  const unsubscribe = onSnapshot(mailboxQuery(), { includeMetadataChanges: true }, snapshot => {
+  let refresh = 0
+  const unsubscribe = onSnapshot(mailboxQuery(30), { includeMetadataChanges: true }, snapshot => {
     if (snapshot.metadata.fromCache) return
-    clearTimeout(timer); onCards(snapshot.docs.map(publicCard))
+    const generation = ++refresh
+    void getApprovedPostcards().then(cards => {
+      if (generation !== refresh) return
+      clearTimeout(timer); onCards(cards)
+    }).catch(() => { if (generation === refresh) { clearTimeout(timer); onError() } })
   }, () => { clearTimeout(timer); onError() })
-  return () => { clearTimeout(timer); unsubscribe() }
+  return () => { clearTimeout(timer); refresh++; unsubscribe() }
 }
 
 export function postcardErrorMessage(cause: unknown) {

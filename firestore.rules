@@ -2,7 +2,8 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function validStamp(stampId) {
-      return stampId in ['goldfish', 'peacock', 'krishna', 'moon-vines', 'eye'];
+      return stampId in ['goldfish', 'peacock', 'krishna', 'moon-vines', 'eye']
+        || stampId.matches('^(0[1-9]|[1-4][0-9]|5[0-4])$');
     }
     match /postcards/{postcardId} {
       allow create: if request.resource.data.keys().hasAll(['message', 'signature', 'stampId', 'createdAt', 'moderationStatus'])

@@ -18,7 +18,8 @@
     "test:phase7.1c": "node scripts/phase7-1c-qa.mjs",
     "test:postcard-rules": "firebase emulators:exec --only firestore --project demo-santhosha-postcards \"node --test scripts/postcard-rules.test.mjs\"",
     "test:postcard-ui": "firebase emulators:exec --only firestore --project demo-santhosha-postcards \"node scripts/postcard-ui-emulator-qa.mjs\"",
-    "test:phase7.1d": "node scripts/phase7-1d-qa.mjs"
+    "test:phase7.1d": "node scripts/phase7-1d-qa.mjs",
+    "test:fix10-postcard-ui": "node scripts/fix10-postcard-ui-qa.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

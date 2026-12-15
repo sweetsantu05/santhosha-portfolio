@@ -8,8 +8,8 @@ export const paintings = [
 export type Painting = (typeof paintings)[number]
 
 export const contactStamps = [
-  { id: 'goldfish', label: 'Goldfish painting', image: paintings[0].image, rotation: '-5deg' },
-  { id: 'peacock', label: 'Peacock feather painting', image: paintings[1].image, rotation: '3deg' },
-  { id: 'krishna', label: 'Krishna with his flute painting', image: paintings[2].image, rotation: '-2deg' },
-  { id: 'moon-vines', label: 'Moon and vines painting', image: paintings[3].image, rotation: '5deg' },
+  { id: '06', label: 'Goldfish painting', image: '/artwork/human-gallery/thumbs/06.jpg', rotation: '-5deg' },
+  { id: '24', label: 'Peacock feather painting', image: '/artwork/human-gallery/thumbs/24.jpg', rotation: '3deg' },
+  { id: '22', label: 'Underwater painting', image: '/artwork/human-gallery/thumbs/22.jpg', rotation: '-2deg' },
+  { id: '27', label: 'Butterfly painting', image: '/artwork/human-gallery/thumbs/27.jpg', rotation: '5deg' },
 ] as const

@@ -1,0 +1,7 @@
+.postage-stamp { position: relative; display: block; flex: none; padding: 5px; overflow: hidden; background: #f4efdf; box-shadow: 0 2px 5px rgb(38 31 19 / 22%), inset 0 0 0 1px #e6ddc7; transform: rotate(var(--stamp-rotation, 0deg)); transition: transform 220ms cubic-bezier(.2,.8,.2,1), filter 220ms ease; -webkit-mask: radial-gradient(circle 5.2px at 50% 50%, #000 95%, transparent 100%) 0 0/8px 8px; mask: radial-gradient(circle 5.2px at 50% 50%, #000 95%, transparent 100%) 0 0/8px 8px; }
+.postage-stamp img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.postage-stamp--home { width: 44px; height: 57px; padding: 4px; }
+.postage-stamp--selector { width: 42px; height: 55px; padding: 4px; }
+.postage-stamp--composer { width: 96px; height: 122px; padding: 7px; }
+.postage-stamp--mailbox { width: 74px; height: 94px; padding: 6px; }
+@media (prefers-reduced-motion: reduce) { .postage-stamp { transition: none; } }

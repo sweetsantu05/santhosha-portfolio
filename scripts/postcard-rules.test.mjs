@@ -7,10 +7,11 @@ import { collection, deleteDoc, doc, getDoc, getDocs, limit, query, serverTimest
 const projectId = 'demo-santhosha-postcards'
 let environment
 let anonymous
+const emulatorPort = Number(process.env.FIRESTORE_PORT ?? 8080)
 const valid = () => ({ message: 'A little hello from Bengaluru.', signature: 'A friend', stampId: 'goldfish', createdAt: serverTimestamp(), moderationStatus: 'pending' })
 
 before(async () => {
-  environment = await initializeTestEnvironment({ projectId, firestore: { host: '127.0.0.1', port: 8080, rules: await readFile(new URL('../firestore.rules', import.meta.url), 'utf8') } })
+  environment = await initializeTestEnvironment({ projectId, firestore: { host: '127.0.0.1', port: emulatorPort, rules: await readFile(new URL('../firestore.rules', import.meta.url), 'utf8') } })
   anonymous = environment.unauthenticatedContext().firestore()
 })
 after(async () => environment?.cleanup())
@@ -42,6 +43,8 @@ test('rejects invalid fields, lengths, status and stamps', async () => {
 test('accepts multiline messages, optional signature and exact length boundaries', async () => {
   await assertSucceeds(setDoc(doc(anonymous, 'postcards/multiline'), { ...valid(), message: 'first line\nsecond line', signature: '' }))
   await assertSucceeds(setDoc(doc(anonymous, 'postcards/boundaries'), { ...valid(), message: 'x'.repeat(240), signature: 's'.repeat(30) }))
+  await assertSucceeds(setDoc(doc(anonymous, 'postcards/gallery-stamp'), { ...valid(), stampId: '22' }))
+  await assertFails(setDoc(doc(anonymous, 'postcards/invalid-gallery-stamp'), { ...valid(), stampId: '55' }))
 })
 
 test('only approved postcards can be listed; updates and deletes are denied', async () => {
