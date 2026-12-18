@@ -1,0 +1,84 @@
+{
+  "browser": "Chromium",
+  "previewUrl": "http://127.0.0.1:5212",
+  "testedWidths": [
+    320,
+    375,
+    390,
+    402,
+    430,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "routes": [
+    {
+      "route": "/",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": true
+    },
+    {
+      "route": "/about",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/work",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/case-studies",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/case-studies/ai-developer-platform",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/case-studies/incident-management",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/human",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/postcards",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    },
+    {
+      "route": "/postcard",
+      "horizontalOverflow": false,
+      "productionTestimonialsHidden": false
+    }
+  ],
+  "carousel": {
+    "developmentOnlySampleNotice": true,
+    "anonymousOnly": true,
+    "itemCount": 4,
+    "pagination": "pass",
+    "keyboard": "pass",
+    "touchSwipe": "pass",
+    "reducedMotion": "pass"
+  },
+  "resume": {
+    "status": 200,
+    "contentType": "application/pdf",
+    "originalMatches": true,
+    "viewInNewTab": "pass",
+    "download": "pass"
+  },
+  "errors": [],
+  "result": "PASS"
+}

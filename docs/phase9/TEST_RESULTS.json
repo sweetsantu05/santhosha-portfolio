@@ -1,0 +1,173 @@
+{
+  "browser": "Chromium desktop engine, touch emulation where noted",
+  "physicalDeviceTested": false,
+  "widths": [
+    {
+      "width": 320,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 375,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 402,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 414,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 430,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 304,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 330,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 330,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 330,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 402,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 414,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 287,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 430,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 304,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 330,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 330,
+      "horizontallyAccessible": true
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "toyCount": 13,
+      "horizontalOverflow": false,
+      "stageHeight": 330,
+      "horizontallyAccessible": true
+    }
+  ],
+  "interactions": {
+    "cameraTripodAttachment": "pass via dev-only geometry fixture, production proximity/snap/constraint path",
+    "cameraTripodDetachment": "pass via dragging the mounted camera"
+  },
+  "errors": [],
+  "result": "FAIL",
+  "failure": "ejected photo enters the physics simulation with momentum"
+}

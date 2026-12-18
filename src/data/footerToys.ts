@@ -12,9 +12,9 @@ export const footerToys: FooterToy[] = [
   { id: 'duck', label: 'rubber duck', material: 'rubber', width: 72, height: 62, chamfer: 22, shape: 'duck', density: .0008, friction: .8, air: .035, restitution: .32, x: 35, floorLift: 36 },
   { id: 'chai', label: 'glass tumbler', material: 'glass', width: 46, height: 60, chamfer: 6, shape: 'rect', density: .0015, friction: .26, air: .018, restitution: .09, x: 450, floorLift: 34 },
   { id: 'hourglass', label: 'hourglass', material: 'wood', width: 56, height: 88, chamfer: 4, shape: 'hourglass', density: .0011, friction: .56, air: .024, restitution: .1, x: 325, floorLift: 48 },
-  { id: 'feather', label: 'peacock feather', material: 'soft', width: 62, height: 150, bodyWidth: 40, chamfer: 20, shape: 'feather', density: .00024, friction: .45, air: .05, restitution: .13, x: 195, floorLift: 83 },
-  { id: 'flute', label: 'flute', material: 'wood', width: 212, height: 16, bodyHeight: 12, chamfer: 6, shape: 'rect', density: .00075, friction: .48, air: .021, restitution: .13, x: 250, floorLift: 21 },
+  { id: 'feather', label: 'peacock feather', material: 'soft', width: 62, height: 150, chamfer: 20, shape: 'feather', density: .00024, friction: .45, air: .05, restitution: .13, x: 195, floorLift: 83 },
+  { id: 'flute', label: 'flute', material: 'wood', width: 212, height: 16, chamfer: 6, shape: 'rect', density: .00075, friction: .48, air: .021, restitution: .13, x: 250, floorLift: 21 },
   { id: 'nautilus', label: 'shell', material: 'glass', width: 63, height: 49, chamfer: 16, shape: 'circle', density: .001, friction: .6, air: .025, restitution: .1, x: 25, floorLift: 30 },
-  { id: 'magnifier', label: 'magnifying glass', material: 'glass', width: 116, height: 54, bodyHeight: 44, chamfer: 20, shape: 'magnifier', density: .00115, friction: .32, air: .02, restitution: .11, x: 385, floorLift: 32 },
-  { id: 'tripod', label: 'tripod', material: 'metal', width: 70, height: 150, bodyWidth: 62, bodyHeight: 144, shape: 'trapezoid', density: .0014, friction: .46, air: .023, restitution: .16, x: 75, floorLift: 84 },
+  { id: 'magnifier', label: 'magnifying glass', material: 'glass', width: 116, height: 54, chamfer: 20, shape: 'magnifier', density: .00115, friction: .32, air: .02, restitution: .11, x: 385, floorLift: 32 },
+  { id: 'tripod', label: 'tripod', material: 'metal', width: 70, height: 150, shape: 'trapezoid', density: .0014, friction: .46, air: .023, restitution: .16, x: 75, floorLift: 84 },
 ]

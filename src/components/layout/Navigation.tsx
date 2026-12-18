@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from 'react'
+﻿import { useEffect, useRef } from 'react'
 import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import AudioControls from '../audio/AudioControls'
 import { ThemeControl } from '../audio/AudioControls'
@@ -12,26 +12,36 @@ const links = [
 ]
 
 export default function Navigation() {
-  const { pathname } = useLocation()
+  const { pathname, key } = useLocation()
   const navigate = useNavigate()
-  const [readingProgress, setReadingProgress] = useState(0)
+  const progressRef = useRef<HTMLSpanElement>(null)
   useEffect(() => {
-    if (pathname !== '/human') { setReadingProgress(0); return }
-    let frame = 0
+    const progress = progressRef.current
+    if (!progress) return
+    let frame = 0, active = true
     const update = () => {
-      cancelAnimationFrame(frame)
+      if (frame) return
       frame = requestAnimationFrame(() => {
-        const end = document.documentElement.scrollHeight - window.innerHeight
-        setReadingProgress(end > 0 ? Math.min(1, Math.max(0, window.scrollY / end)) : 0)
+        frame = 0
+        if (!active) return
+        const root = document.documentElement, body = document.body
+        const end = Math.max(0, Math.max(root.scrollHeight, body.scrollHeight) - window.innerHeight)
+        const position = Math.max(0, Math.min(end, window.scrollY))
+        progress.style.transform = `scaleX(${end > 0 ? position / end : 0})`
       })
     }
+    progress.style.transform = 'scaleX(0)'
     update()
     window.addEventListener('scroll', update, { passive: true })
     window.addEventListener('resize', update)
+    window.addEventListener('load', update, true)
     const observer = new ResizeObserver(update)
-    observer.observe(document.documentElement)
-    return () => { cancelAnimationFrame(frame); window.removeEventListener('scroll', update); window.removeEventListener('resize', update); observer.disconnect() }
-  }, [pathname])
+    observer.observe(document.documentElement); observer.observe(document.body)
+    const content = document.querySelector('.route-content')
+    if (content) observer.observe(content)
+    void document.fonts?.ready.then(update)
+    return () => { active = false; cancelAnimationFrame(frame); window.removeEventListener('scroll', update); window.removeEventListener('resize', update); window.removeEventListener('load', update, true); observer.disconnect() }
+  }, [pathname, key])
 
   return <header className="site-header">
     <div className="header-brand">
@@ -46,6 +56,6 @@ export default function Navigation() {
       </nav>
       <div className="site-controls" aria-label="Site controls"><AudioControls /><ThemeControl /></div>
     </div>
-    {pathname === '/human' && <span className="human-reading-progress" aria-hidden="true" style={{ transform: `scaleX(${readingProgress})` }} />}
+    <span ref={progressRef} className="site-reading-progress" aria-hidden="true" />
   </header>
 }

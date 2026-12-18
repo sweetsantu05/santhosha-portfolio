@@ -1,5 +1,5 @@
 .human-page { color: var(--ink); font-family: var(--sans); }
-.human-essay-header { min-height: 300px; padding: 44px 24px 28px; }
+.human-essay-header { min-height: 0; padding: 44px 24px 18px; }
 .human-category { color: var(--muted); font: 11px/18px var(--meta); letter-spacing: .04em; text-transform: lowercase; }
 .human-essay-header h1 { max-width: 640px; margin: 15px 0 0; font: 400 52px/1.04 var(--display); letter-spacing: -.035em; }
 .human-byline { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0 0; color: var(--muted); font: 12px/19px var(--meta); }
@@ -32,7 +32,7 @@
 .human-closing a { color: var(--ink); text-decoration: none; font: 12px/20px var(--meta); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
 .human-closing a span { margin-left: 6px; color: var(--muted); }
 @media (max-width: 600px) {
-  .human-essay-header { min-height: 300px; padding: 36px 20px 28px; }
+  .human-essay-header { min-height: 0; padding: 36px 20px 18px; }
   .human-essay-header h1 { max-width: 350px; font-size: 38px; line-height: 1.04; }
   .human-byline { gap: 6px; font-size: 10px; }
   .human-player-wrap { padding: 0 20px 30px; }

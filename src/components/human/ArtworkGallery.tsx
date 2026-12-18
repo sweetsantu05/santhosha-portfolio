@@ -19,12 +19,32 @@ export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
   const imageRef = useRef<HTMLImageElement>(null)
   const pointerRef = useRef<{ id: number; x: number; y: number } | null>(null)
   const activeRef = useRef<number | null>(null)
+  const revealedRef = useRef(new Set<number>())
+  const revealQueueRef = useRef(0)
+  const revealTimerRef = useRef<number | null>(null)
   const closingRef = useRef(false)
   const [expanded, setExpanded] = useState(false)
   const [active, setActive] = useState<number | null>(null)
   const [loaded, setLoaded] = useState(false)
   activeRef.current = active
   const viewerOpen = active !== null
+
+  const queueRevealSound = useCallback(() => {
+    revealQueueRef.current += 1
+    if (revealTimerRef.current !== null) return
+    const playNext = () => {
+      if (revealQueueRef.current <= 0) { revealTimerRef.current = null; return }
+      revealQueueRef.current -= 1
+      soundRef.current.playInteraction('pop')
+      revealTimerRef.current = window.setTimeout(playNext, 86)
+    }
+    playNext()
+  }, [])
+
+  useEffect(() => () => {
+    if (revealTimerRef.current !== null) window.clearTimeout(revealTimerRef.current)
+    revealQueueRef.current = 0
+  }, [])
 
   useLayoutEffect(() => {
     const track = trackRef.current
@@ -41,6 +61,10 @@ export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
           const t = Math.max(0, Math.min(1, sequence - index))
           print.style.setProperty('--t', waveEase(t).toFixed(3))
           print.style.pointerEvents = t > .9 ? 'auto' : 'none'
+          if (t > 0 && !revealedRef.current.has(index)) {
+            revealedRef.current.add(index)
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) queueRevealSound()
+          }
           if (t >= 1) visible++
         })
         stage.style.setProperty('--more-progress', Math.max(0, Math.min(1, sequence - prints.length)).toFixed(3))
@@ -54,7 +78,7 @@ export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
     })
     media.add('(prefers-reduced-motion: reduce)', () => { track.dataset.reducedMotion = 'true'; return () => { delete track.dataset.reducedMotion } })
     return () => media.revert()
-  }, [])
+  }, [queueRevealSound])
 
   const close = useCallback(() => {
     if (activeRef.current === null || closingRef.current) return

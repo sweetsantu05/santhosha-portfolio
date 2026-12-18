@@ -39,22 +39,17 @@ export default function TestimonialsCarousel({ id = 'testimonials' }: { id?: str
       <span className="testimonial-count" aria-live="polite">{index + 1} <i>/</i> {entries.length}</span>
     </header>
     {import.meta.env.DEV && entries.some(entry => !entry.verified) && <p className="testimonial-preview-note">development preview · sample text, not real recommendations</p>}
-    <div className="testimonial-slide" key={`${active.name}-${index}`} aria-live="polite" aria-atomic="true">
+    <div className="testimonial-slide" key={`${active.quote}-${index}`} aria-live="polite" aria-atomic="true">
       <span className="testimonial-quote-mark" aria-hidden="true">“</span>
       <blockquote>{active.quote}</blockquote>
-      <div className="testimonial-byline">
-        <span className="testimonial-author">{active.name}</span>
-        <span className="testimonial-role">{active.role}</span>
-      </div>
-      {active.linkedinUrl && active.verified && <a className="testimonial-link" href={active.linkedinUrl} target="_blank" rel="noreferrer">full words on LinkedIn <span aria-hidden="true">↗</span></a>}
     </div>
     <nav className="testimonial-pagination" aria-label="Choose a testimonial">
       {entries.map((entry, itemIndex) => <button
-        key={entry.name}
+        key={entry.quote}
         type="button"
         className={`testimonial-dot${itemIndex === index ? ' is-active' : ''}`}
-        title={`Show ${entry.name}`}
-        aria-label={`Show testimonial ${itemIndex + 1} of ${entries.length}: ${entry.name}`}
+        title={`Show testimonial ${itemIndex + 1}`}
+        aria-label={`Show testimonial ${itemIndex + 1} of ${entries.length}`}
         aria-current={itemIndex === index ? 'true' : undefined}
         onClick={() => choose(itemIndex)}
       />)}

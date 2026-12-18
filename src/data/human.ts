@@ -1,3 +1,5 @@
+import { profile } from './profile'
+
 export const humanEssay = {
   category: 'personal essay',
   title: 'still figuring things out.',
@@ -11,7 +13,7 @@ export const humanEssay = {
     { text: 'but there is something satisfying about returning to a problem and realizing that i understand a little more than i did yesterday.' },
     { text: "outside of software, i've also completed a half marathon. running and learning to code have something in common: progress is not always obvious while you're making it. sometimes you just have to keep showing up." },
     { text: "i'm interested in what happens when curiosity meets consistency. not knowing everything is part of the process, and there is still a lot that i want to understand." },
-    { text: "i completed my MCA in december 2024, then spent a year as a software development apprentice at Wise Work. right now, i'm working through data structures and algorithms, building personal projects, and looking for the next opportunity to work with people who care about building good software." },
+    { text: `i completed my MCA in ${profile.educationYear}, then spent a year as a software development apprentice at Wise Work. right now, i'm working through data structures and algorithms, building personal projects, and looking for the next opportunity to work with people who care about building good software.` },
     { text: 'this website is a small collection of things i have worked on, things i am learning, and parts of who i am.' },
     { quote: 'i hope it keeps changing as i do.' },
     { text: "if you've made it this far,\nthank you for reading." },

@@ -15,7 +15,7 @@
 .site-control:disabled { opacity: .48; cursor: not-allowed; }
 .site-control svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
 .site-control:focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
-.human-reading-progress { position: absolute; z-index: 22; top: 100%; left: 0; width: 100%; height: 1px; background: var(--ink); opacity: .82; transform-origin: left center; pointer-events: none; }
+.site-reading-progress { position: absolute; z-index: 22; top: 100%; left: 0; width: 100%; height: 1px; background: var(--ink); opacity: .82; transform: scaleX(0); transform-origin: left center; pointer-events: none; will-change: transform; }
 @media (max-width: 560px) {
   .site-header { height: 56px; gap: 4px; padding: 0 12px 0 20px; }
   .nav-right { gap: 2px; }

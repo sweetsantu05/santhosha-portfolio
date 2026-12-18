@@ -18,7 +18,7 @@ a { color: inherit; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--muted); outline-offset: 3px; }
 button, a { -webkit-tap-highlight-color: transparent; }
 .site-shell { position: relative; width: min(100%, var(--content-width)); margin-inline: auto; }
-.site-shell::before,.site-shell::after { position: absolute; z-index: 24; top: 0; bottom: 0; width: 1px; background: radial-gradient(circle, var(--grid-line) .65px, transparent .8px) 0 0 / 1px 6px repeat-y; content: ''; pointer-events: none; }
+.site-shell::before,.site-shell::after { position: absolute; z-index: 24; top: 0; bottom: 0; width: 2px; background: radial-gradient(circle, var(--grid-line) var(--dot-radius), transparent calc(var(--dot-radius) + .2px)) 50% 0 / 2px var(--dot-pitch) repeat-y; content: ''; pointer-events: none; }
 .site-shell::before { left: 0; }
 .site-shell::after { right: 0; }
 .site-shell > .site-header { min-height: 56px; }

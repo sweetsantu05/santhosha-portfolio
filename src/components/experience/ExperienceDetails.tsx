@@ -8,7 +8,7 @@ export default function ExperienceDetails({ children }: { children?: React.React
   const [expanded, setExpanded] = useState(false), id = useId(), job = experience[0]
   const bullet = (item: typeof engineeringContributions[number]) => <li key={item.title}><strong>{item.title.toLowerCase()}.</strong> {item.text}</li>
   return <div className="wise-experience">
-    <div className="wise-company"><span className="wise-work-mark" aria-label="Wise Work monogram">W</span><div className="wise-company-copy"><div><h3>{job.company.toLowerCase()}</h3><span className="experience-status">completed</span></div><p>{job.title.toLowerCase()}</p></div><div className="wise-company-meta"><span>bengaluru, india</span><span>nov 2025 — nov 2026</span></div></div>
+    <div className="wise-company"><span className="wise-work-mark" aria-label="Wise Work monogram">W</span><div className="wise-company-copy"><div><h3>{job.company.toLowerCase()}</h3><span className="experience-status">completed</span></div><p>{job.title.toLowerCase()}</p></div><div className="wise-company-meta"><span>{job.location.toLowerCase()}</span><span>{job.periodShort}</span></div></div>
     <ExperienceChat />
     <p className="wise-role-summary">{job.summary}</p>
     <ul className="wise-contributions">{engineeringContributions.slice(0, 3).map(bullet)}</ul>

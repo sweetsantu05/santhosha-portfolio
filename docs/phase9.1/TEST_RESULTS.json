@@ -1,0 +1,269 @@
+{
+  "target": "local Vite production preview",
+  "browser": "Chromium",
+  "physicalDevicesTested": false,
+  "viewportChecks": [
+    {
+      "width": 320,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 375,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 402,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 174,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 414,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 174,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 430,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 174,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 1920,
+      "theme": "light",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 375,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 199,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 402,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 174,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 414,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 174,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 430,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 174,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    },
+    {
+      "width": 1920,
+      "theme": "dark",
+      "horizontalOverflow": false,
+      "indicatorCount": 1,
+      "headerHeight": 197,
+      "progressTop": 0,
+      "progressBottom": 1
+    }
+  ],
+  "routes": [
+    {
+      "path": "/",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/about",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/work",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/case-studies",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/case-studies/ai-developer-platform",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/case-studies/incident-management",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/human",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/postcards",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    },
+    {
+      "path": "/postcard",
+      "indicatorCount": 1,
+      "horizontalOverflow": false
+    }
+  ],
+  "audio": {
+    "firstTrustedInteraction": "pass, first click in a fresh browser context resumed one AudioContext and scheduled sound",
+    "reloadRecovery": "pass, normal reload also plays an effect on its first trusted interaction",
+    "mutePreference": "pass, mute state persisted and unmute restored effects",
+    "backgroundRecovery": "pass, resumed suspended context on return and trusted interaction",
+    "readingPlayer": "pass, local production asset started from the first play click",
+    "cassetteAndEffects": "pass, local production MP3 played after a simulated 450 ms delay and remained active with sound effects; asset response 206",
+    "routePersistence": "pass, in-app route changes reuse one shared AudioContext; direct routes each load one global progress indicator"
+  },
+  "paintingReveal": {
+    "status": "pass",
+    "visiblePaintings": 6,
+    "oscillatorStarts": 6,
+    "repeatedScrollAddedSounds": false
+  },
+  "errors": [],
+  "result": "PASS"
+}

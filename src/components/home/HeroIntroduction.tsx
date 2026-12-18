@@ -107,7 +107,8 @@ export default function HeroIntroduction() {
       <nav className="profile-socials" aria-label="Profile links">
         <a className="profile-pill" href={profile.linkedin} target="_blank" rel="noreferrer"><Icon kind="linkedin"/>linkedin</a>
         <a className="profile-pill" href={profile.github} target="_blank" rel="noreferrer"><Icon kind="github"/>github</a>
-        <span className="profile-pill is-unavailable" aria-disabled="true" title="A resume file has not been provided"><Icon kind="resume"/>resume</span>
+        <a className="profile-pill" href={profile.resume} target="_blank" rel="noreferrer" aria-label="View resume PDF in a new tab"><Icon kind="resume"/>resume</a>
+        <a className="profile-pill resume-download" href={profile.resume} download="Santhosha_Mohananda_Resume.pdf" aria-label="Download resume PDF"><Icon kind="resume"/>download</a>
         <a className="profile-pill" href={profile.instagram} target="_blank" rel="noreferrer"><Icon kind="instagram"/>instagram</a>
         <QuestionAnswers />
       </nav>

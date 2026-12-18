@@ -36,8 +36,8 @@
 :root[data-theme='dark'] .postcard-side { border-left-color: rgb(233 229 220 / 22%); }
 .postcard-stamp-slot { width: 98px; height: 124px; display: grid; place-items: center; margin: 0 3px 0 auto; border: 0; background: transparent; }
 .postage-stamp.is-on-card { filter: drop-shadow(0 2px 2px rgb(38 31 19 / 18%)); }
-.empty-stamp { width: 96px; height: 122px; display: grid; place-items: center; padding: 7px; color: #8d8779; background: #fbf8f1; font: 400 9px/1.45 var(--meta); text-align: center; -webkit-mask: radial-gradient(circle 5.2px at 50% 50%, #000 95%, transparent 100%) 0 0/8px 8px; mask: radial-gradient(circle 5.2px at 50% 50%, #000 95%, transparent 100%) 0 0/8px 8px; }
-:root[data-theme='dark'] .empty-stamp { background: #24221d; color: #aaa394; }
+.empty-stamp { --perforation-radius: 1.65px; --perforation-pitch: 12px; width: 96px; height: 122px; display: grid; place-items: center; padding: 7px; color: #8d8779; box-shadow: 0 2px 5px rgb(38 31 19 / 16%); font: 400 9px/1.45 var(--meta); text-align: center; }
+:root[data-theme='dark'] .empty-stamp { color: #aaa394; }
 .postcard-signature { display: grid; width: 100%; gap: 6px; margin-top: auto; padding-bottom: 1px; color: #888273; }
 .postcard-signature > span { font: 400 9px/1.3 var(--meta); }
 .postcard-signature textarea { width: 100%; min-height: 68px; resize: none; padding: 5px 0; border: 0; border-bottom: 1px dotted rgb(139 126 102 / 45%); background: repeating-linear-gradient(transparent 0, transparent 23px, rgb(139 126 102 / 16%) 24px); color: #625e54; font: 400 11px/23px var(--meta); overflow-wrap: anywhere; }
@@ -96,7 +96,7 @@
   .postcard-paper > textarea { min-height: 384px; font-size: 13px; line-height: 23px; }
   .postcard-side { padding-left: 14px; }
   .postcard-stamp-slot { width: 90px; height: 116px; }
-  .postage-stamp--composer,.empty-stamp { width: 88px; height: 112px; }
+  .postage-stamp--composer,.empty-stamp { --perforation-radius: 1.5px; --perforation-pitch: 11px; width: 88px; height: 112px; }
   .mailbox-board { padding: 12px; }
   .mailbox-cards { gap: 10px; }
   .mailbox-card { grid-template-columns: minmax(0,1fr) 82px; gap: 8px; padding: 12px 10px 10px 12px; }
@@ -114,7 +114,7 @@
   .postcard-count { left: 14px; bottom: 11px; }
   .postcard-side { padding-left: 9px; }
   .postcard-stamp-slot { width: 76px; height: 99px; margin-right: 0; }
-  .postage-stamp--composer,.empty-stamp { width: 74px; height: 96px; }
+  .postage-stamp--composer,.empty-stamp { --perforation-radius: 1.3px; --perforation-pitch: 10px; width: 74px; height: 96px; }
   .postcard-signature textarea { min-height: 54px; font-size: 9px; line-height: 19px; }
   .postcard-signature small { font-size: 7px; }
   .postcard-page > .profile-separator { margin-top: 30px; }

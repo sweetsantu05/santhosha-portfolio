@@ -1,6 +1,8 @@
+import { profile } from './profile'
+
 export const aboutNarrative = [
   "I'm a software engineer interested in how dependable backend systems, thoughtful interfaces, and careful testing fit together. I like looking past the screen to understand how APIs, data, and the services around them shape what a person experiences.",
-  'I completed my Master of Computer Applications in December 2024. From November 2025 to November 2026, I was a Software Development Apprentice at Wise Work, where I contributed across application development, backend services, frontend interfaces, and automation.',
+  `I completed my ${profile.educationDegree} in ${profile.educationYear}. From ${profile.formerPeriod}, I was a ${profile.formerRole} at ${profile.formerEmployer}, where I contributed across application development, backend services, frontend interfaces, and automation.`,
   'I worked on REST APIs with C# and ASP.NET Core, and on React and TypeScript interfaces that connected to those services. Moving between the two helped me understand how a small implementation choice can affect the whole feature.',
   'I also worked with Playwright tests, monitoring-related endpoints and metrics views, and real-time updates. I learned to look at loading, empty, error, and failure cases alongside the expected path.',
   'I try to understand the problem before choosing an implementation. Readable code, clear boundaries, and testing beyond the happy path are habits I keep developing through practical work and personal projects.',
