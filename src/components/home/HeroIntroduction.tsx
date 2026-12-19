@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react'
 import { useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { profile } from '../../data/profile'
 import QuestionAnswers from './QuestionAnswers'
 import ProfileAvatar from './ProfileAvatar'
@@ -107,8 +108,7 @@ export default function HeroIntroduction() {
       <nav className="profile-socials" aria-label="Profile links">
         <a className="profile-pill" href={profile.linkedin} target="_blank" rel="noreferrer"><Icon kind="linkedin"/>linkedin</a>
         <a className="profile-pill" href={profile.github} target="_blank" rel="noreferrer"><Icon kind="github"/>github</a>
-        <a className="profile-pill" href={profile.resume} target="_blank" rel="noreferrer" aria-label="View resume PDF in a new tab"><Icon kind="resume"/>resume</a>
-        <a className="profile-pill resume-download" href={profile.resume} download="Santhosha_Mohananda_Resume.pdf" aria-label="Download resume PDF"><Icon kind="resume"/>download</a>
+        <Link className="profile-pill" to="/resume"><Icon kind="resume"/>resume</Link>
         <a className="profile-pill" href={profile.instagram} target="_blank" rel="noreferrer"><Icon kind="instagram"/>instagram</a>
         <QuestionAnswers />
       </nav>

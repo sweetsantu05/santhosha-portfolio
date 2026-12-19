@@ -13,6 +13,7 @@ const AiDeveloperPlatform = lazy(() => import('./pages/case-studies/AiDeveloperP
 const IncidentManagement = lazy(() => import('./pages/case-studies/IncidentManagement'))
 const HumanPage = lazy(() => import('./pages/HumanPage'))
 const PostcardPage = lazy(() => import('./pages/PostcardPage'))
+const ResumePage = lazy(() => import('./pages/ResumePage'))
 
 export default function App() {
   const location = useLocation()
@@ -76,6 +77,7 @@ export default function App() {
     <Route path="/human" element={<HumanPage />} />
     <Route path="/postcards" element={<PostcardPage />} />
     <Route path="/postcard" element={<PostcardPage />} />
+    <Route path="/resume" element={<ResumePage />} />
     <Route path="*" element={<PlaceholderPage title="Page not found" description="That page has wandered off." />} />
   </Routes></Suspense></SiteLayout></div></div></SoundProvider>
 }

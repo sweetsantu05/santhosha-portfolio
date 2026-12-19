@@ -1,0 +1,77 @@
+{
+  "result": "pass",
+  "browser": "Chromium",
+  "responsiveWidths": [
+    320,
+    360,
+    375,
+    390,
+    402,
+    414,
+    430,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "devicePixelRatios": [
+    1,
+    2,
+    3
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "errors": [],
+  "carousel": {
+    "developmentOnlySampleNote": true,
+    "entries": 4,
+    "pagination": "pass",
+    "keyboard": "pass",
+    "swipe": "pass",
+    "stableHeight": "pass",
+    "reducedMotion": "emulated"
+  },
+  "stamps": {
+    "home": {
+      "count": 4,
+      "imagesLoaded": true
+    }
+  },
+  "postcard": {
+    "approvedMailboxPreview": "captured from actual approved Firestore data",
+    "selectorCount": 4,
+    "shuffle": "pass",
+    "selection": "pass",
+    "dragAndDrop": "pass",
+    "actualSubmission": "not attempted",
+    "paper": "ivory in both themes"
+  },
+  "productionTestimonials": {
+    "carouselVisible": false,
+    "sampleDisclosureVisible": false
+  },
+  "responsive": {
+    "widths": [
+      320,
+      360,
+      375,
+      390,
+      402,
+      414,
+      430,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "devicePixelRatios": [
+      1,
+      2,
+      3
+    ],
+    "themeCases": 66,
+    "horizontalOverflow": false
+  }
+}

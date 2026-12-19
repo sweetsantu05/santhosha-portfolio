@@ -5,7 +5,7 @@ import { firebaseConfigured, FIRESTORE_SETUP_MESSAGE } from '../lib/firebaseConf
 import type { PublicPostcard } from '../features/postcards/postcardService'
 import { useSound } from '../components/audio/SoundProvider'
 import SectionDivider from '../components/layout/SectionDivider'
-import PostageStamp from '../components/postcards/PostageStamp'
+import PostageStamp, { StampPaper } from '../components/postcards/PostageStamp'
 import './PostcardPage.css'
 
 const PAGE_SIZE = 6
@@ -141,7 +141,7 @@ export default function PostcardPage() {
           <span id="postcard-message-help" className="visually-hidden">Up to 240 characters.</span>
           <div className="postcard-side">
             <div className="postcard-stamp-slot" onDragOver={event => event.preventDefault()} onDrop={onStampDrop} aria-label={stamp ? `Selected stamp: ${stamp.label}. Drop another stamp here to change it.` : 'Choose a stamp above, or drag one here.'}>
-              {stamp ? <PostageStamp image={stamp.image} label={stamp.label} size="composer" rotation={stamp.rotation} className="is-on-card" /> : <span className="empty-stamp" aria-hidden="true"><span>pick a stamp<br />from above,<br />or drag one<br />here</span></span>}
+        {stamp ? <PostageStamp image={stamp.image} label={stamp.label} size="composer" rotation={stamp.rotation} className="is-on-card" /> : <StampPaper size="composer" className="empty-stamp" aria-hidden="true"><span className="stamp-placeholder">pick a stamp<br />from above,<br />or drag one<br />here</span></StampPaper>}
             </div>
             <label className="postcard-signature" htmlFor="postcard-signature"><span>from</span><textarea id="postcard-signature" readOnly={isSubmitting} maxLength={30} rows={2} value={signature} placeholder="a stranger" onKeyDown={event => { if (event.key.length === 1 || event.key === 'Backspace') soundRef.current.playInteraction('key') }} onChange={event => { setSignature(event.target.value); setError('') }} /><small>{signature.length} / 30 · optional</small></label>
           </div>

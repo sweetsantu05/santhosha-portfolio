@@ -1,8 +1,73 @@
-.postage-stamp,.stamp-paper,.empty-stamp { --perforation-radius: 2px; --perforation-pitch: 8px; position: relative; background-color: #f4efdf; background-image: linear-gradient(135deg,rgb(255 255 255 / 14%),rgb(160 140 100 / 5%)); -webkit-mask-image: radial-gradient(circle var(--perforation-radius) at 50% 0,transparent 97%,#000 100%),radial-gradient(circle var(--perforation-radius) at 50% 100%,transparent 97%,#000 100%),radial-gradient(circle var(--perforation-radius) at 0 50%,transparent 97%,#000 100%),radial-gradient(circle var(--perforation-radius) at 100% 50%,transparent 97%,#000 100%); -webkit-mask-size: var(--perforation-pitch) 100%,var(--perforation-pitch) 100%,100% var(--perforation-pitch),100% var(--perforation-pitch); -webkit-mask-position: center top,center bottom,left center,right center; -webkit-mask-repeat: round no-repeat,round no-repeat,no-repeat round,no-repeat round; -webkit-mask-composite: source-in,source-in,source-in; mask-image: radial-gradient(circle var(--perforation-radius) at 50% 0,transparent 97%,#000 100%),radial-gradient(circle var(--perforation-radius) at 50% 100%,transparent 97%,#000 100%),radial-gradient(circle var(--perforation-radius) at 0 50%,transparent 97%,#000 100%),radial-gradient(circle var(--perforation-radius) at 100% 50%,transparent 97%,#000 100%); mask-size: var(--perforation-pitch) 100%,var(--perforation-pitch) 100%,100% var(--perforation-pitch),100% var(--perforation-pitch); mask-position: center top,center bottom,left center,right center; mask-repeat: round no-repeat,round no-repeat,no-repeat round,no-repeat round; mask-composite: intersect,intersect,intersect; }
-.postage-stamp { position: relative; display: block; flex: none; padding: 5px; overflow: hidden; box-shadow: 0 2px 5px rgb(38 31 19 / 22%); transform: rotate(var(--stamp-rotation, 0deg)); transition: transform 220ms cubic-bezier(.2,.8,.2,1), filter 220ms ease; }
-.postage-stamp img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.postage-stamp--home { --perforation-radius: 1px; --perforation-pitch: 7px; width: 44px; height: 57px; padding: 4px; }
-.postage-stamp--selector { --perforation-radius: 1px; --perforation-pitch: 7px; width: 42px; height: 55px; padding: 4px; }
-.postage-stamp--composer { --perforation-radius: 1.65px; --perforation-pitch: 12px; width: 96px; height: 122px; padding: 7px; }
-.postage-stamp--mailbox { --perforation-radius: 1.35px; --perforation-pitch: 10px; width: 74px; height: 94px; padding: 6px; }
-@media (prefers-reduced-motion: reduce) { .postage-stamp { transition: none; } }
+.postage-stamp {
+  --stamp-inset: 7.2%;
+  position: relative;
+  display: block;
+  flex: none;
+  overflow: visible;
+  transform: rotate(var(--stamp-rotation, 0deg));
+  filter: drop-shadow(0 1.5px 1.7px rgb(38 31 19 / 18%));
+  transition: transform 240ms cubic-bezier(.2,.8,.2,1), filter 220ms ease;
+  isolation: isolate;
+}
+
+/* The SVG mask is confined to the paper layer. Artwork remains a separate, clean image. */
+.postage-stamp .stamp-paper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background-color: #f3ecd9;
+  -webkit-mask-image: url('/artwork/stamp-perforations.svg');
+  mask-image: url('/artwork/stamp-perforations.svg');
+  -webkit-mask-mode: alpha;
+  mask-mode: alpha;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  pointer-events: none;
+}
+
+.postage-stamp .stamp-paper::after {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse at 20% 18%, rgb(255 255 255 / 22%), transparent 54%),
+    radial-gradient(ellipse at 78% 84%, rgb(111 88 49 / 6%), transparent 52%),
+    repeating-linear-gradient(0deg, rgb(110 88 54 / 2%) 0 1px, transparent 1px 3px);
+  content: '';
+}
+
+.postage-stamp .stamp-artwork {
+  position: absolute;
+  z-index: 1;
+  inset: var(--stamp-inset);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.postage-stamp .stamp-artwork img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.postage-stamp--home { width: 44px; height: 57px; }
+.postage-stamp--selector { width: 42px; height: 55px; }
+.postage-stamp--composer { width: 96px; height: 122px; }
+.postage-stamp--mailbox { width: 74px; height: 94px; }
+
+.postage-stamp .stamp-placeholder {
+  padding: 4px;
+  color: #8d8779;
+  font: 400 9px/1.45 var(--meta);
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .postage-stamp { transition: none; }
+}
