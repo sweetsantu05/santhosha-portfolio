@@ -1,0 +1,248 @@
+{
+  "base": "http://127.0.0.1:4174",
+  "mode": "production-preview",
+  "routeResults": [
+    {
+      "route": "/",
+      "navigation": {
+        "domInteractiveMs": 35.30000001192093,
+        "domContentLoadedMs": 172.30000001192093,
+        "loadMs": 172.69999998807907,
+        "fcpMs": 528
+      },
+      "elapsedToSelectorAnd300msSettle": 1780,
+      "title": "Santhosha Mohananda — Software Engineer"
+    },
+    {
+      "route": "/about",
+      "navigation": {
+        "domInteractiveMs": 38.5,
+        "domContentLoadedMs": 46.80000001192093,
+        "loadMs": 47.5,
+        "fcpMs": 112
+      },
+      "elapsedToSelectorAnd300msSettle": 498,
+      "title": "About — Santhosha Mohananda"
+    },
+    {
+      "route": "/work",
+      "navigation": {
+        "domInteractiveMs": 123.19999998807907,
+        "domContentLoadedMs": 134,
+        "loadMs": 134.30000001192093,
+        "fcpMs": 192
+      },
+      "elapsedToSelectorAnd300msSettle": 575,
+      "title": "Work — Santhosha Mohananda"
+    },
+    {
+      "route": "/case-studies",
+      "navigation": {
+        "domInteractiveMs": 63.89999997615814,
+        "domContentLoadedMs": 72.80000001192093,
+        "loadMs": 73.09999996423721,
+        "fcpMs": 148
+      },
+      "elapsedToSelectorAnd300msSettle": 482,
+      "title": "Case studies — Santhosha Mohananda"
+    },
+    {
+      "route": "/case-studies/ai-developer-platform",
+      "navigation": {
+        "domInteractiveMs": 34.80000001192093,
+        "domContentLoadedMs": 42.69999998807907,
+        "loadMs": 43.10000002384186,
+        "fcpMs": 84
+      },
+      "elapsedToSelectorAnd300msSettle": 467,
+      "title": "Connecting a team’s projects, issues and knowledge — Santhosha Mohananda"
+    },
+    {
+      "route": "/case-studies/incident-management",
+      "navigation": {
+        "domInteractiveMs": 36,
+        "domContentLoadedMs": 43,
+        "loadMs": 43.40000003576279,
+        "fcpMs": 84
+      },
+      "elapsedToSelectorAnd300msSettle": 437,
+      "title": "Turning monitoring signals into actionable incidents — Santhosha Mohananda"
+    },
+    {
+      "route": "/human",
+      "navigation": {
+        "domInteractiveMs": 48.19999998807907,
+        "domContentLoadedMs": 57.10000002384186,
+        "loadMs": 57.40000003576279,
+        "fcpMs": 88
+      },
+      "elapsedToSelectorAnd300msSettle": 482,
+      "title": "Human — Santhosha Mohananda"
+    },
+    {
+      "route": "/postcards",
+      "navigation": {
+        "domInteractiveMs": 35.90000003576279,
+        "domContentLoadedMs": 43.19999998807907,
+        "loadMs": 43.40000003576279,
+        "fcpMs": 84
+      },
+      "elapsedToSelectorAnd300msSettle": 443,
+      "title": "Postcards — Santhosha Mohananda"
+    },
+    {
+      "route": "/resume",
+      "navigation": {
+        "domInteractiveMs": 50.40000003576279,
+        "domContentLoadedMs": 59.5,
+        "loadMs": 59.80000001192093,
+        "fcpMs": 388
+      },
+      "elapsedToSelectorAnd300msSettle": 738,
+      "title": "santhosha / resume"
+    }
+  ],
+  "navigation": {
+    "domInteractiveMs": 59.09999996423721,
+    "domContentLoadedMs": 94.09999996423721,
+    "loadMs": 94.39999997615814,
+    "paint": {
+      "first-paint": 116,
+      "first-contentful-paint": 132
+    },
+    "resourceCount": 21,
+    "transferBytes": 417494
+  },
+  "coldAudio": {
+    "before": {
+      "mutedPreference": null,
+      "mutedButton": "true",
+      "contextCountBeforeGesture": 0
+    },
+    "afterFirstGesture": {
+      "contexts": [
+        "running"
+      ],
+      "oscillatorStarts": 1
+    }
+  },
+  "frameSamples": {
+    "idleAfterLoad": {
+      "frames": 108,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.90000000000009,
+      "p99Ms": 16.90000000000009,
+      "over16_7ms": 26,
+      "over33ms": 0
+    },
+    "avatarPointerWorkload": {
+      "frames": 96,
+      "medianMs": 16.699999999999818,
+      "p95Ms": 16.900000000000546,
+      "p99Ms": 17,
+      "over16_7ms": 34,
+      "over33ms": 0
+    },
+    "activePhysicsDrag": {
+      "frames": 132,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.900000000001455,
+      "p99Ms": 17,
+      "over16_7ms": 57,
+      "over33ms": 0
+    }
+  },
+  "physics": {
+    "stageVisible": true,
+    "toyCount": 13
+  },
+  "runtime": {
+    "longTaskCount": 1,
+    "longTaskTotalMs": 52,
+    "longestTaskMs": 52,
+    "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "devicePixelRatio": 1
+  },
+  "reactCommitsDuringInteractions": {
+    "commits": 49,
+    "sampleCount": 49
+  },
+  "topCpuSamples": [
+    {
+      "function": "(idle)",
+      "url": "",
+      "selfMs": 8538.114
+    },
+    {
+      "function": "(program)",
+      "url": "",
+      "selfMs": 1744.561
+    },
+    {
+      "function": "ye",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 65.081
+    },
+    {
+      "function": "(garbage collector)",
+      "url": "",
+      "selfMs": 37.348
+    },
+    {
+      "function": "e._overlapAxes",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 23.2
+    },
+    {
+      "function": "e.update",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 21.262
+    },
+    {
+      "function": "(anonymous)",
+      "url": "http://127.0.0.1:4174/assets/index-D7W1WX70.js",
+      "selfMs": 18.827
+    },
+    {
+      "function": "A3",
+      "url": "http://127.0.0.1:4174/assets/index-D7W1WX70.js",
+      "selfMs": 16.83
+    },
+    {
+      "function": "dt",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 16.321
+    },
+    {
+      "function": "AudioContext",
+      "url": "",
+      "selfMs": 15.068
+    },
+    {
+      "function": "Qe",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 14.636
+    },
+    {
+      "function": "e.collisions",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 13.828
+    },
+    {
+      "function": "(anonymous)",
+      "url": "http://127.0.0.1:4174/assets/index-D7W1WX70.js",
+      "selfMs": 12.366
+    },
+    {
+      "function": "s",
+      "url": "http://127.0.0.1:4174/assets/index-D7W1WX70.js",
+      "selfMs": 10.383
+    },
+    {
+      "function": "e.solveVelocity",
+      "url": "http://127.0.0.1:4174/assets/DraggableScene-0tmyu4JY.js",
+      "selfMs": 10.062
+    }
+  ],
+  "errors": []
+}

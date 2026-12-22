@@ -2,13 +2,13 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { profile } from '../../data/profile'
 import { contactStamps } from '../../data/artwork'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import PostageStamp from '../postcards/PostageStamp'
 import './ContactSection.css'
 
 export default function ContactSection() {
   const [copyState, setCopyState] = useState('')
-  const sound = useSound()
+  const sound = useSoundActions()
   async function copyEmail() {
     try { await navigator.clipboard.writeText(profile.email); setCopyState('copied'); sound.playInteraction('success') }
     catch { setCopyState('select and copy the email address') }

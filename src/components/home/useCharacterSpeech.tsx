@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useRef, useState, type RefObject } from 'react'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 
 export type SpeechRequest = { text: string; id?: string; holdMs?: number; intervalMs?: number; priority?: number; silent?: boolean; onFinish?: () => void }
 export type SpeechState = { text: string; fullText: string; phase: 'typing' | 'hold' | 'exit'; id?: string }
 
 /** Reference me.js: 48 ms per unit, then a reading hold. One clock owns reveal and voice. */
 export function useCharacterSpeech(character: RefObject<HTMLElement | null>) {
-  const sound = useSound()
+  const sound = useSoundActions()
   const audio = useRef(sound); audio.current = sound
   const [state, setState] = useState<SpeechState | null>(null)
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)

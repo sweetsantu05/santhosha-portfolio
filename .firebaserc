@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "santhosha-portfolio-postcards"
-  }
+  },
+  "targets": {
+    "santhosha-portfolio-postcards": {
+      "hosting": {
+        "portfolio": [
+          "santhosha-mohananda"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }

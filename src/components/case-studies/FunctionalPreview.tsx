@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from 'react'
 import type { CaseStudy } from '../../data/caseStudies'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import '../home/ProjectCards.css'
 
 export default function FunctionalPreview({ study, playing = true }: { study: CaseStudy; playing?: boolean }) {
-  const root = useRef<HTMLDivElement>(null), [phase, setPhase] = useState(0), { playInteraction } = useSound(), sound = useRef(playInteraction)
+  const root = useRef<HTMLDivElement>(null), [phase, setPhase] = useState(0), { playInteraction } = useSoundActions(), sound = useRef(playInteraction)
   sound.current = playInteraction
   const incident = study.visual === 'incidents'
   useEffect(() => {

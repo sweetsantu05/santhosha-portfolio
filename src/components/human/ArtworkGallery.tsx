@@ -3,13 +3,13 @@ import { createPortal } from 'react-dom'
 import { gsap, ScrollTrigger, motionAllowed } from '../../animations/gsap'
 import type { HumanPainting } from '../../data/humanGallery'
 import './ArtworkGallery.css'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 
 const featured = ['08','21','09','06','24','03']
 const waveEase = (value: number) => 1 - Math.pow(1 - value, 3)
 
 export default function ArtworkGallery({ items }: { items: HumanPainting[] }) {
-  const sound = useSound(), soundRef = useRef(sound)
+  const sound = useSoundActions(), soundRef = useRef(sound)
   soundRef.current = sound
   const trackRef = useRef<HTMLDivElement>(null)
   const wallRef = useRef<HTMLDivElement>(null)

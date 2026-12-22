@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef } from 'react'
 import { useGSAP } from '@gsap/react'
 import { gsap, motionAllowed } from '../../animations/gsap'
 import { characterReactionRegistry, reactionsFor, selectReaction, isPrimaryVisibleCharacter, type CharacterReaction, type CharacterExpression } from '../../data/characterReactions'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import { useCharacterSpeech, CharacterSpeechBubble } from './useCharacterSpeech'
 import './ProfileAvatar.css'
 
@@ -20,7 +20,7 @@ export default function ProfileAvatar({ variant = 'home' }: { variant?: 'home' |
   const recentReactionIdsRef = useRef<Partial<Record<CharacterReaction['trigger'], string[]>>>({})
   const reactionLockRef = useRef({ priority: 0, until: 0 })
   const speech = useCharacterSpeech(rootRef)
-  const sound = useSound()
+  const sound = useSoundActions()
   const soundRef = useRef(sound)
   soundRef.current = sound
 

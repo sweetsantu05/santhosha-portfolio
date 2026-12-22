@@ -1,0 +1,49 @@
+{
+  "browser": "Chromium desktop, headless",
+  "base": "http://127.0.0.1:4173",
+  "cases": [
+    {
+      "name": "no-extra-wait-first-gesture",
+      "beforeFirstGesture": {
+        "count": 1,
+        "state": "running",
+        "oscillatorStarts": 0,
+        "muted": "true"
+      },
+      "firstEffectOscillators": 1,
+      "recoveryAfterRouteNavigation": {
+        "state": "running",
+        "contexts": 1,
+        "oscillatorStarts": 3
+      },
+      "pass": true
+    },
+    {
+      "name": "idle-warmed-gesture",
+      "beforeFirstGesture": {
+        "count": 1,
+        "state": "running",
+        "oscillatorStarts": 0,
+        "muted": "true"
+      },
+      "firstEffectOscillators": 4,
+      "recoveryAfterRouteNavigation": {
+        "state": "running",
+        "contexts": 1,
+        "oscillatorStarts": 15
+      },
+      "pass": true
+    },
+    {
+      "name": "saved-mute-preference",
+      "result": {
+        "muted": "false",
+        "oscillatorStarts": 0,
+        "contexts": 1
+      },
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "result": "PASS"
+}\n

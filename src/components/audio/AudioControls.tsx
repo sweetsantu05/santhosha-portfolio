@@ -1,8 +1,8 @@
 import { useRef, useState } from 'react'
-import { useSound } from './SoundProvider'
+import { useSoundActions, useSoundState } from './SoundProvider'
 
 export function ThemeControl() {
-  const sound = useSound()
+  const sound = useSoundActions()
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light')
   const themeRef = useRef(theme)
   function toggleTheme() {
@@ -46,11 +46,12 @@ export function HapticsControl() {
 }
 
 export default function AudioControls() {
-  const sound = useSound()
-  const label = sound.muted ? 'sound off, turn it on' : 'sound on, turn it off'
+  const { muted } = useSoundState()
+  const { toggleMute } = useSoundActions()
+  const label = muted ? 'sound off, turn it on' : 'sound on, turn it off'
   return <div className="audio-controls" title={label}>
-    <button className="site-control sound-toggle" type="button" onClick={sound.toggleMute} aria-label={label} aria-pressed={!sound.muted}>
-      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3V5L6 8H3Z"/><path d={sound.muted ? 'm13 8 4 4m0-4-4 4' : 'M13 7a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10'} /></svg>
+    <button className="site-control sound-toggle" type="button" onClick={toggleMute} aria-label={label} aria-pressed={!muted}>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8v4h3l4 3V5L6 8H3Z"/><path d={muted ? 'm13 8 4 4m0-4-4 4' : 'M13 7a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10'} /></svg>
     </button>
   </div>
 }

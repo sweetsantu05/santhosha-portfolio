@@ -6,7 +6,7 @@ import QuestionAnswers from './QuestionAnswers'
 import ProfileAvatar from './ProfileAvatar'
 import BengaluruClock from './BengaluruClock'
 import { gsap } from '../../animations/gsap'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import './HeroIntroduction.css'
 
 function Icon({ kind }: { kind: 'work' | 'clock' | 'pin' | 'education' | 'email' | 'github' | 'linkedin' | 'resume' | 'instagram' }) {
@@ -29,7 +29,7 @@ export default function HeroIntroduction() {
   const [namePlaying, setNamePlaying] = useState(false)
   const nameRef = useRef<HTMLHeadingElement>(null)
   const nameTimeline = useRef<gsap.core.Timeline | null>(null)
-  const sound = useSound()
+  const sound = useSoundActions()
 
   const playName = () => {
     if (namePlaying) {

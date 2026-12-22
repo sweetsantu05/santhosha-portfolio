@@ -9,7 +9,7 @@ import { MagnifierLens, PhotoViewer } from './SceneOverlays'
 import { safeDragFraction } from './dragCollision'
 import { characterReactionRegistry, reactionForToy, selectReaction, isPrimaryVisibleCharacter, type CharacterExpression } from '../../data/characterReactions'
 import { triggerHaptic } from '../../utils/haptics'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions, useSoundState } from '../audio/SoundProvider'
 import faceOverlay from '../home/face-overlay.svg?raw'
 import book from '../../assets/toys/book.svg?raw'
 import cassette from '../../assets/toys/cassette.svg?raw'
@@ -29,7 +29,7 @@ import './DraggablePile.css'
 
 const svgById: Record<string, string> = { book, cassette, camera, nokia, watch, duck, chai, hourglass, feather, flute, nautilus, magnifier, tripod }
 const fixedDelta = 1000 / 120
-const maxSubsteps = 40
+const maxSubsteps = 8
 const maxVelocity = 28
 const pointerSpeedLimit = .72
 const toSvg = (source: string) => source.replace(/width="\d+" height="\d+"/, 'width="100%" height="100%"')
@@ -85,6 +85,8 @@ export default function DraggableScene() {
   const stageRef = useRef<HTMLDivElement>(null)
   const engineRef = useRef<Matter.Engine | null>(null)
   const toysRef = useRef<LiveToy[]>([])
+  const toyByBodyRef = useRef(new Map<number, LiveToy>())
+  const preStepRef = useRef(new WeakMap<Matter.Body, Matter.Vector>())
   const dragRef = useRef<DragState | null>(null)
   const frameRef = useRef(0)
   const wakeRef = useRef<() => void>(() => {})
@@ -113,9 +115,9 @@ export default function DraggableScene() {
   const tapeCanvasRef = useRef<HTMLCanvasElement>(null)
   const tapePointsRef = useRef<Array<{ x: number; y: number; px: number; py: number }>>([])
   const tapeActiveRef = useRef(false)
-  const sound = useSound()
-  const soundRef = useRef(sound)
-  soundRef.current = sound
+  const sound = useSoundActions(), { playing } = useSoundState()
+  const soundRef = useRef({ ...sound, playing })
+  soundRef.current = { ...sound, playing }
   const speech = useCharacterSpeech(characterRef)
   const speechRef = useRef(speech); speechRef.current = speech
   const setSpeech = (text: string, holdMs = 1900) => {
@@ -218,6 +220,7 @@ export default function DraggableScene() {
     for (const existing of [...toysRef.current]) {
       if (!existing.config.id.startsWith('photo-') || keep.has(existing.config.id)) continue
       Composite.remove(engine.world, existing.body)
+      for (const part of existing.body.parts) toyByBodyRef.current.delete(part.id)
       existing.node?.remove()
       toysRef.current = toysRef.current.filter(toy => toy !== existing)
     }
@@ -237,6 +240,7 @@ export default function DraggableScene() {
       Body.setVelocity(body, { x: kick.x + (camera?.body.velocity.x ?? 0) * .3, y: kick.y + (camera?.body.velocity.y ?? 0) * .3 })
       if (camera) Body.setAngle(body, camera.body.angle + .04)
       const toy: LiveToy = { config, body, node, scale, baseZ: 20 + photoIndexRef.current }
+      for (const part of body.parts) { toyByBodyRef.current.set(part.id, toy); preStepRef.current.set(part, { x: 0, y: 0 }) }
       toysRef.current.push(toy); Composite.add(engine.world, body)
     }
     wakeRef.current()
@@ -261,6 +265,7 @@ export default function DraggableScene() {
     let disposed = false
     let cameraMountSuppressed = false
     const preStep = new WeakMap<Matter.Body, Matter.Vector>()
+    preStepRef.current = preStep
 
     function drawTape() {
       const canvas = tapeCanvasRef.current, ctx = canvas?.getContext('2d')
@@ -449,6 +454,7 @@ export default function DraggableScene() {
       Body.setAngle(body, config.id === 'tripod' ? (Math.random() < .5 ? -1 : 1) * (1.4 + .25 * Math.random()) : (Math.random() - .5) * 1.4)
       const node = scene.querySelector<HTMLButtonElement>(`[data-pile-item="${config.id}"]`)
       const toy = { config, body, node, scale: unit, baseZ: 2 + index }
+      for (const part of body.parts) { toyByBodyRef.current.set(part.id, toy); preStep.set(part, { x: 0, y: 0 }) }
       toysRef.current.push(toy)
       Composite.add(engine.world, body)
       return toy
@@ -481,12 +487,17 @@ export default function DraggableScene() {
         if (body.speed > maxVelocity) Body.setVelocity(body, { x: body.velocity.x * maxVelocity / body.speed, y: body.velocity.y * maxVelocity / body.speed })
       }
     }
-    Events.on(engine, 'beforeUpdate', () => { for (const toy of toysRef.current) preStep.set(toy.body, { ...toy.body.velocity }) })
+    Events.on(engine, 'beforeUpdate', () => {
+      for (const toy of toysRef.current) {
+        const velocity = preStep.get(toy.body)
+        if (velocity) { velocity.x = toy.body.velocity.x; velocity.y = toy.body.velocity.y }
+      }
+    })
     const pairLastImpact = new Map<string, number>()
     Events.on(engine, 'collisionStart', (event: IEventCollision<Matter.Engine>) => {
       for (const pair of event.pairs) {
-        const toyA = toysRef.current.find(item => item.body === pair.bodyA || pair.bodyA.parent === item.body)
-        const toyB = toysRef.current.find(item => item.body === pair.bodyB || pair.bodyB.parent === item.body)
+        const toyA = toyByBodyRef.current.get(pair.bodyA.id) ?? toyByBodyRef.current.get(pair.bodyA.parent.id)
+        const toyB = toyByBodyRef.current.get(pair.bodyB.id) ?? toyByBodyRef.current.get(pair.bodyB.parent.id)
         const charBody = [pair.bodyA, pair.bodyB].find(body => body.label.startsWith('character-'))
         const toy = toyA ?? toyB
         if (!toy) continue
@@ -520,8 +531,7 @@ export default function DraggableScene() {
       lastFrameRef.current = time
       accumulatorRef.current = Math.min(accumulatorRef.current + elapsed, fixedDelta * maxSubsteps)
       let steps = 0
-      const stepDelta = dragRef.current || toysRef.current.some(toy => toy.body.speed > 10) ? fixedDelta / 4 : fixedDelta
-      while (accumulatorRef.current >= stepDelta && steps < maxSubsteps) { Engine.update(engine, stepDelta); recoverOutOfBounds(); tryCameraTripodMount(); accumulatorRef.current -= stepDelta; steps++ }
+      while (accumulatorRef.current >= fixedDelta && steps < maxSubsteps) { Engine.update(engine, fixedDelta); recoverOutOfBounds(); tryCameraTripodMount(); accumulatorRef.current -= fixedDelta; steps++ }
       draw()
       frameRef.current = requestAnimationFrame(tick)
     }
@@ -634,7 +644,7 @@ export default function DraggableScene() {
       photoTimersRef.current.forEach(window.clearTimeout); photoTimersRef.current.clear(); shutterTimersRef.current.forEach(window.clearTimeout); shutterTimersRef.current = []
       if (frameRef.current) cancelAnimationFrame(frameRef.current)
       window.clearTimeout(reactionRef.current.timer)
-      Engine.clear(engine); Composite.clear(engine.world, false); toysRef.current = []; engineRef.current = null
+      Engine.clear(engine); Composite.clear(engine.world, false); toysRef.current = []; toyByBodyRef.current.clear(); preStepRef.current = new WeakMap(); engineRef.current = null
     }
   }, [])
 
@@ -913,7 +923,7 @@ export default function DraggableScene() {
         <div className="pile-character-art"><img className="character-base character-light" src="/avatar/me.webp" alt="" /><img className="character-base character-dark" src="/avatar/me-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-l.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-l-dark.svg" alt="" /><img className="character-brow character-light" src="/avatar/brow-r.webp" alt="" /><img className="character-brow character-dark" src="/avatar/brow-r-dark.svg" alt="" /><div className="avatar-face-overlay" dangerouslySetInnerHTML={{ __html: faceOverlay.replaceAll('me1-', 'footer-me-') }} /></div>
       </div>
       <CharacterSpeechBubble state={speech.state} className="pile-speech" placement="footer" /></div>
-      {footerToys.map((toy, index) => <button key={toy.id} ref={node => { const current = toysRef.current.find(value => value.config.id === toy.id); if (current) current.node = node }} type="button" className={`pile-object${toy.id === 'cassette' && sound.playing ? ' cassette-playing' : ''}`} data-pile-item={toy.id} aria-label={`${toy.label}. ${toy.id === 'magnifier' ? 'Tap to magnify the page. ' : ''}${toy.id === 'camera' ? 'Tap to take a photograph. ' : ''}${toy.id === 'flute' ? 'Tap to play a short note sequence. ' : ''}${toy.id === 'cassette' ? 'Tap to play or pause the cassette. ' : toy.id === 'hourglass' ? 'Tap to turn it over. ' : ''}Drag to throw, use arrow keys to move, or Home to tidy the pile.`} style={{ '--toy-z': String(2 + index), width: `${toy.width * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${toy.height * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, toy.id)} onPointerMove={move} onPointerUp={event => end(event, toy.id)} onPointerCancel={event => end(event, toy.id, true)} onLostPointerCapture={cancelActiveDrag} onDoubleClick={toy.id === 'magnifier' ? openMagnifier : undefined} onClick={event => { if (event.detail !== 0) return; if (toy.id === 'camera') takePhoto(toysRef.current.find(item => item.config.id === 'camera')); if (toy.id === 'flute') playFlute(event.clientX || innerWidth / 2); if (toy.id === 'cassette') { if (sound.playing) sound.pause(); else void sound.play() }; if (toy.id === 'magnifier') openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }); if (toy.id === 'hourglass') { const item = toysRef.current.find(value => value.config.id === 'hourglass'); if (item) { Body.setAngle(item.body, item.body.angle + Math.PI); Body.setAngularVelocity(item.body, 0); soundRef.current.playInteraction('flip', item.body.position.x, .7); wakeRef.current() } } }} onKeyDown={event => { if ((event.key === 'Enter' || event.key === ' ') && toy.id === 'magnifier') { event.preventDefault(); openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }); return }; onKey(event, toy.id) }}><span className="pile-object-art" dangerouslySetInnerHTML={{ __html: art[toy.id] }} /></button>)}
+      {footerToys.map((toy, index) => <button key={toy.id} ref={node => { const current = toysRef.current.find(value => value.config.id === toy.id); if (current) current.node = node }} type="button" className={`pile-object${toy.id === 'cassette' && playing ? ' cassette-playing' : ''}`} data-pile-item={toy.id} aria-label={`${toy.label}. ${toy.id === 'magnifier' ? 'Tap to magnify the page. ' : ''}${toy.id === 'camera' ? 'Tap to take a photograph. ' : ''}${toy.id === 'flute' ? 'Tap to play a short note sequence. ' : ''}${toy.id === 'cassette' ? 'Tap to play or pause the cassette. ' : toy.id === 'hourglass' ? 'Tap to turn it over. ' : ''}Drag to throw, use arrow keys to move, or Home to tidy the pile.`} style={{ '--toy-z': String(2 + index), width: `${toy.width * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${toy.height * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, toy.id)} onPointerMove={move} onPointerUp={event => end(event, toy.id)} onPointerCancel={event => end(event, toy.id, true)} onLostPointerCapture={cancelActiveDrag} onDoubleClick={toy.id === 'magnifier' ? openMagnifier : undefined} onClick={event => { if (event.detail !== 0) return; if (toy.id === 'camera') takePhoto(toysRef.current.find(item => item.config.id === 'camera')); if (toy.id === 'flute') playFlute(event.clientX || innerWidth / 2); if (toy.id === 'cassette') { if (soundRef.current.playing) sound.pause(); else void sound.play() }; if (toy.id === 'magnifier') openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }); if (toy.id === 'hourglass') { const item = toysRef.current.find(value => value.config.id === 'hourglass'); if (item) { Body.setAngle(item.body, item.body.angle + Math.PI); Body.setAngularVelocity(item.body, 0); soundRef.current.playInteraction('flip', item.body.position.x, .7); wakeRef.current() } } }} onKeyDown={event => { if ((event.key === 'Enter' || event.key === ' ') && toy.id === 'magnifier') { event.preventDefault(); openMagnifier({ clientX: innerWidth / 2, clientY: innerHeight / 2 }); return }; onKey(event, toy.id) }}><span className="pile-object-art" dangerouslySetInnerHTML={{ __html: art[toy.id] }} /></button>)}
       {photos.map((photo, index) => <button key={photo.id} ref={node => { const current = toysRef.current.find(value => value.config.id === photo.id); if (current) current.node = node }} type="button" className={`pile-object pile-photo${photo.developed ? '' : ' is-developing'}`} data-pile-item={photo.id} aria-label={`Photograph: ${photo.painting.title ?? 'original artwork'}. Drag to move or activate to view and save.`} style={{ '--toy-z': String(22 + index), width: `${66 * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px`, height: `${78 * Math.min(.72, (stageRef.current?.clientWidth ?? 720) / 720 * .72)}px` } as CSSProperties} onPointerDown={event => begin(event, photo.id)} onPointerMove={move} onPointerUp={event => end(event, photo.id)} onPointerCancel={event => end(event, photo.id, true)} onLostPointerCapture={cancelActiveDrag} onClick={event => { if (event.detail === 0 || !lastDragMovedRef.current) { setOpenPhoto(photo); lastPhotoViewAtRef.current = performance.now() } }}><span className="pol-frame"><img src={photo.painting.thumbnail} alt="" draggable="false"/><span>{photo.painting.title ?? 'photo'}</span></span></button>)}
       <canvas ref={tapeCanvasRef} className="cassette-tape-canvas" aria-hidden="true" />
       {magnifierAt && <MagnifierLens initial={magnifierAt} onClose={() => setMagnifierAt(null)} />}

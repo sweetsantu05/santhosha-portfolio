@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions, useSoundState } from '../audio/SoundProvider'
 import { paintings } from '../../data/artwork'
 import { createPainterlyRenderer } from './painterlyRenderer'
 
@@ -9,7 +9,7 @@ export default function InteractivePainting({ index, onPaintingChange }: { index
   const stageRef = useRef<HTMLDivElement>(null)
   const initialIndex = useRef(index)
   const changeRef = useRef(onPaintingChange); changeRef.current = onPaintingChange
-  const sound = useSound(), soundRef = useRef(sound); soundRef.current = sound
+  const sound = useSoundActions(), { muted } = useSoundState(), soundRef = useRef({ ...sound, muted }); soundRef.current = { ...sound, muted }
   const [fallback, setFallback] = useState<string | null>(null)
   useEffect(() => {
     const renderer = createPainterlyRenderer({

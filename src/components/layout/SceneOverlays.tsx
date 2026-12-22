@@ -12,6 +12,7 @@ export function MagnifierLens({ initial, onClose }: { initial: { x: number; y: n
     const lens = lensRef.current, content = contentRef.current
     const source = document.querySelector<HTMLElement>('.site-shell')
     if (!lens || !content || !source) return
+    const activeLens = lens, activeSource = source
     const clone = source.cloneNode(true) as HTMLElement
     clone.setAttribute('aria-hidden', 'true'); clone.setAttribute('inert', '')
     clone.querySelectorAll<HTMLElement>('[id]').forEach(node => node.removeAttribute('id'))
@@ -20,23 +21,39 @@ export function MagnifierLens({ initial, onClose }: { initial: { x: number; y: n
     content.replaceChildren(clone)
     const radius = 125, zoom = 2.6
     let x = initial.x, y = initial.y, raf = 0
-    const move = (event: PointerEvent) => { if (event.isPrimary) { x = event.clientX; y = event.clientY } }
-    const key = (event: KeyboardEvent) => { if (event.key === 'Escape') closeRef.current() }
-    const frame = () => {
-      const bounds = source.getBoundingClientRect()
-      lens.style.left = `${x - radius}px`; lens.style.top = `${y - radius}px`
-      const sampleX = x - bounds.left, sampleY = y - bounds.top
-      clone.style.transform = `translate3d(${radius - sampleX * zoom}px,${radius - sampleY * zoom}px,0) scale(${zoom})`
+    const pilePairs: Array<[HTMLElement, HTMLElement]> = []
+    const refreshPilePairs = () => {
+      pilePairs.length = 0
       for (const original of source.querySelectorAll<HTMLElement>('[data-pile-item]')) {
         const id = original.dataset.pileItem
         const mirror = id && clone.querySelector<HTMLElement>(`[data-pile-item="${CSS.escape(id)}"]`)
-        if (mirror) mirror.style.transform = original.style.transform
+        if (mirror) pilePairs.push([original, mirror])
       }
-      raf = requestAnimationFrame(frame)
     }
+    const schedule = () => { if (!raf) raf = requestAnimationFrame(frame) }
+    const move = (event: PointerEvent) => { if (event.isPrimary) { x = event.clientX; y = event.clientY; schedule() } }
+    const key = (event: KeyboardEvent) => { if (event.key === 'Escape') closeRef.current() }
+    function frame() {
+      raf = 0
+      const bounds = activeSource.getBoundingClientRect()
+      activeLens.style.left = `${x - radius}px`; activeLens.style.top = `${y - radius}px`
+      const sampleX = x - bounds.left, sampleY = y - bounds.top
+      clone.style.transform = `translate3d(${radius - sampleX * zoom}px,${radius - sampleY * zoom}px,0) scale(${zoom})`
+      for (const [original, mirror] of pilePairs) mirror.style.transform = original.style.transform
+    }
+    const refresh = (records?: MutationRecord[]) => {
+      if (!records || records.some(record => record.type === 'childList')) refreshPilePairs()
+      schedule()
+    }
+    refreshPilePairs()
+    const pileObserver = source.querySelector('.pile-stage') ? new MutationObserver(refresh) : null
+    pileObserver?.observe(source.querySelector('.pile-stage')!, { attributes: true, attributeFilter: ['style'], childList: true, subtree: true })
+    const scroll = () => schedule()
+    const resize = () => { refreshPilePairs(); schedule() }
     window.addEventListener('pointermove', move, { passive: true }); window.addEventListener('keydown', key)
-    frame()
-    return () => { cancelAnimationFrame(raf); window.removeEventListener('pointermove', move); window.removeEventListener('keydown', key); content.replaceChildren() }
+    window.addEventListener('scroll', scroll, { passive: true }); window.addEventListener('resize', resize, { passive: true })
+    schedule()
+    return () => { cancelAnimationFrame(raf); pileObserver?.disconnect(); window.removeEventListener('pointermove', move); window.removeEventListener('keydown', key); window.removeEventListener('scroll', scroll); window.removeEventListener('resize', resize); content.replaceChildren() }
   }, [])
 
   return createPortal(<div ref={lensRef} className="magnifier-lens" aria-hidden="true"><div className="magnifier-clip"><div ref={contentRef} className="magnifier-content"/></div><span className="magnifier-glass-shine"/><span className="magnifier-handle"/><span className="magnifier-zoom">2.6×</span><button type="button" className="magnifier-close" aria-label="Close magnified view" onClick={onClose}>×</button></div>, document.body)

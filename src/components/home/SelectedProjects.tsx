@@ -3,14 +3,14 @@ import { createPortal } from 'react-dom'
 import { Link } from 'react-router-dom'
 import { caseStudies, type CaseStudy } from '../../data/caseStudies'
 import CaseStudyPreview from '../case-studies/CaseStudyPreview'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import './ProjectCards.css'
 
 export function CaseStudyCards() {
   const [active, setActive] = useState<CaseStudy | null>(null)
   const [visible, setVisible] = useState(false)
   const floating = useRef<HTMLDivElement>(null), position = useRef({ x: 0, y: 0, targetX: 0, targetY: 0 }), frame = useRef(0), hide = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
-  const { playInteraction } = useSound()
+  const { playInteraction } = useSoundActions()
   const stop = () => { clearTimeout(hide.current); cancelAnimationFrame(frame.current); frame.current = 0; setActive(null); setVisible(false) }
   useEffect(() => {
     const hidden = () => { if (document.hidden) stop() }

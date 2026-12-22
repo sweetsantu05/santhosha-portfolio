@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { getPostcardStamp, initialPostcardStampIds, postcardStamps, type PostcardStampId } from '../data/postcardStamps'
 import { firebaseConfigured, FIRESTORE_SETUP_MESSAGE } from '../lib/firebaseConfig'
 import type { PublicPostcard } from '../features/postcards/postcardService'
-import { useSound } from '../components/audio/SoundProvider'
+import { useSoundActions } from '../components/audio/SoundProvider'
 import SectionDivider from '../components/layout/SectionDivider'
 import PostageStamp, { StampPaper } from '../components/postcards/PostageStamp'
 import './PostcardPage.css'
@@ -31,7 +31,7 @@ export default function PostcardPage() {
   const [success, setSuccess] = useState('')
   const [departing, setDeparting] = useState(false)
   const submitting = useRef(false), mounted = useRef(true), mailboxGeneration = useRef(0), unsubscribe = useRef<() => void>(() => {})
-  const sound = useSound(), soundRef = useRef(sound); soundRef.current = sound
+  const sound = useSoundActions(), soundRef = useRef(sound); soundRef.current = sound
   const [cards, setCards] = useState<PublicPostcard[]>([])
   const [pageIndex, setPageIndex] = useState(0)
   const [mailboxState, setMailboxState] = useState<'loading' | 'ready' | 'empty' | 'setup' | 'error'>('loading')

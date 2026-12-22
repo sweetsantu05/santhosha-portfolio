@@ -1,13 +1,13 @@
 import { useRef, useState, type KeyboardEvent, type TouchEvent } from 'react'
 import { visibleTestimonials } from '../../data/testimonials'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import './TestimonialsCarousel.css'
 
 export default function TestimonialsCarousel({ id = 'testimonials' }: { id?: string }) {
   const entries = visibleTestimonials()
   const [index, setIndex] = useState(0)
   const startX = useRef<number | null>(null)
-  const sound = useSound()
+  const sound = useSoundActions()
   const active = entries[index]
 
   if (!active) return null

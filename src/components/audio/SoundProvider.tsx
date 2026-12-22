@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { createReferenceEffects } from './referenceEffects'
 import { interactionSounds } from '../../data/interactionSounds'
 import { footerToys } from '../../data/footerToys'
@@ -30,7 +30,12 @@ type SoundContextValue = {
   playToyEffect: (event: 'pickup' | 'drag' | 'release' | 'impact' | 'character' | 'tidy' | 'theme', toyId?: string, intensity?: number) => void
 }
 
-const SoundContext = createContext<SoundContextValue | null>(null)
+type SoundActions = Omit<SoundContextValue, 'playing' | 'muted' | 'volume' | 'currentTime' | 'duration' | 'loading' | 'error'>
+type SoundState = Pick<SoundContextValue, 'playing' | 'muted' | 'volume' | 'loading' | 'error'>
+type SoundTimeline = Pick<SoundContextValue, 'currentTime' | 'duration'>
+const SoundActionsContext = createContext<SoundActions | null>(null)
+const SoundStateContext = createContext<SoundState | null>(null)
+const SoundTimelineContext = createContext<SoundTimeline | null>(null)
 const trackUrl = '/audio/local-forecast.mp3'
 
 function readStoredMuted() {
@@ -69,6 +74,7 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState(false)
   const interactionRef = useRef<(event: string, x?: number) => void>(() => {})
+  const currentActionsRef = useRef<SoundActions | null>(null)
 
   function flushPendingEffects() {
     const pending = pendingEffectsRef.current.splice(0)
@@ -129,6 +135,20 @@ export function SoundProvider({ children }: { children: ReactNode }) {
   function rufflePainting(strength: number, x: number) { withAudioReady(() => getEffects()?.ruffle(strength, x)) }
   interactionRef.current = playInteraction
   useEffect(() => {
+    let idleWarmup = 0
+    let timeoutWarmup = 0
+    const idleWindow = window as Window & {
+      requestIdleCallback?: (callback: () => void, options?: { timeout: number }) => number
+      cancelIdleCallback?: (handle: number) => void
+    }
+    const warmEffectsDuringIdle = () => {
+      if (!mutedRef.current) getEffects()
+    }
+    if (idleWindow.requestIdleCallback) {
+      idleWarmup = idleWindow.requestIdleCallback(warmEffectsDuringIdle, { timeout: 1200 })
+    } else {
+      timeoutWarmup = window.setTimeout(warmEffectsDuringIdle, 600)
+    }
     const unlockFromGesture = (event: Event) => {
       if (!event.isTrusted || document.hidden) return
       const context = getContext()
@@ -156,6 +176,8 @@ export function SoundProvider({ children }: { children: ReactNode }) {
     document.addEventListener('keydown', unlockFromGesture, true)
     document.addEventListener('visibilitychange', recoverVisibleAudio)
     return () => {
+      if (idleWarmup) idleWindow.cancelIdleCallback?.(idleWarmup)
+      window.clearTimeout(timeoutWarmup)
       document.removeEventListener('click', click)
       document.removeEventListener('pointerdown', unlockFromGesture, true)
       document.removeEventListener('touchstart', unlockFromGesture, true)
@@ -368,11 +390,46 @@ export function SoundProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => () => { audioRef.current?.pause(); stopFluteSequence(); for (const node of speechNodesRef.current) { try { node.stop() } catch { /* already ended */ } }; if (soundContextRef.current) void soundContextRef.current.close(); audioCleanupRef.current() }, [])
 
-  return <SoundContext.Provider value={{ available, playing, muted, volume, currentTime, duration, loading, error, play, pause, seek, toggleMute, setVolume, setMovementGain, playFluteSequence, stopFluteSequence, playSpeechUnit, stopCharacterSpeech, playExpressionCue, playAvatarCue, playToyEffect, playInteraction, rufflePainting, connectReadingAudio }}>{children}</SoundContext.Provider>
+  currentActionsRef.current = { available, play, pause, seek, toggleMute, setVolume, setMovementGain, playFluteSequence, stopFluteSequence, playSpeechUnit, playInteraction, rufflePainting, connectReadingAudio, stopCharacterSpeech, playExpressionCue, playAvatarCue, playToyEffect }
+  const actions = useMemo<SoundActions>(() => {
+    const current = () => {
+      if (!currentActionsRef.current) throw new Error('Sound actions are not ready')
+      return currentActionsRef.current
+    }
+    return {
+      available: true,
+      play: (...args) => current().play(...args), pause: (...args) => current().pause(...args), seek: (...args) => current().seek(...args),
+      toggleMute: (...args) => current().toggleMute(...args), setVolume: (...args) => current().setVolume(...args), setMovementGain: (...args) => current().setMovementGain(...args),
+      playFluteSequence: (...args) => current().playFluteSequence(...args), stopFluteSequence: (...args) => current().stopFluteSequence(...args),
+      playSpeechUnit: (...args) => current().playSpeechUnit(...args), playInteraction: (...args) => current().playInteraction(...args), rufflePainting: (...args) => current().rufflePainting(...args),
+      connectReadingAudio: (...args) => current().connectReadingAudio(...args), stopCharacterSpeech: (...args) => current().stopCharacterSpeech(...args),
+      playExpressionCue: (...args) => current().playExpressionCue(...args), playAvatarCue: (...args) => current().playAvatarCue(...args), playToyEffect: (...args) => current().playToyEffect(...args),
+    }
+  }, [])
+  const state = useMemo<SoundState>(() => ({ playing, muted, volume, loading, error }), [playing, muted, volume, loading, error])
+  const timeline = useMemo<SoundTimeline>(() => ({ currentTime, duration }), [currentTime, duration])
+  return <SoundActionsContext.Provider value={actions}><SoundStateContext.Provider value={state}><SoundTimelineContext.Provider value={timeline}>{children}</SoundTimelineContext.Provider></SoundStateContext.Provider></SoundActionsContext.Provider>
+}
+
+export function useSoundActions() {
+  const value = useContext(SoundActionsContext)
+  if (!value) throw new Error('useSoundActions must be used inside SoundProvider')
+  return value
+}
+
+export function useSoundState() {
+  const value = useContext(SoundStateContext)
+  if (!value) throw new Error('useSoundState must be used inside SoundProvider')
+  return value
+}
+
+export function useSoundTimeline() {
+  const value = useContext(SoundTimelineContext)
+  if (!value) throw new Error('useSoundTimeline must be used inside SoundProvider')
+  return value
 }
 
 export function useSound() {
-  const value = useContext(SoundContext)
-  if (!value) throw new Error('useSound must be used inside SoundProvider')
-  return value
+  const actions = useSoundActions(), state = useSoundState(), timeline = useSoundTimeline()
+  return useMemo(() => ({ ...actions, ...state, ...timeline }), [actions, state, timeline])
 }

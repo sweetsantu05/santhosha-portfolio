@@ -34,7 +34,7 @@ try {
 
   const copied = page.getByRole('button', { name: /copy resume page link/i })
   await copied.click()
-  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'https://santhosha-portfolio-postcards.web.app/resume')
+  assert.equal(await page.evaluate(() => navigator.clipboard.readText()), 'https://santhosha-mohananda.web.app/resume')
   await page.getByRole('button', { name: /copied/i }).waitFor()
 
   const downloadPromise = page.waitForEvent('download')
@@ -84,7 +84,7 @@ try {
   await page.waitForURL('**/resume')
   assert.deepEqual(errors, [], 'browser console or page errors')
 
-  const report = { result: 'pass', route: 'direct, refresh, home navigation, back and forward', title: 'santhosha / resume', pdf: { served: true, originalBytesPreserved: true, sha256: createHash('sha256').update(sourcePdf).digest('hex'), pageCount: docInfo.pageCount, selectableTextItemsOnFirstPage: docInfo.textItems, canvas: docInfo.canvas, downloadedFilename: download.suggestedFilename(), bytes: sourcePdf.length }, copiedUrl: 'https://santhosha-portfolio-postcards.web.app/resume', responsiveWidths: layout, themes: ['light', 'dark'], screenshots: ['resume-desktop-light.png', 'resume-desktop-dark.png', 'resume-mobile-light.png', 'resume-mobile-dark.png'], browserErrors: errors }
+  const report = { result: 'pass', route: 'direct, refresh, home navigation, back and forward', title: 'santhosha / resume', pdf: { served: true, originalBytesPreserved: true, sha256: createHash('sha256').update(sourcePdf).digest('hex'), pageCount: docInfo.pageCount, selectableTextItemsOnFirstPage: docInfo.textItems, canvas: docInfo.canvas, downloadedFilename: download.suggestedFilename(), bytes: sourcePdf.length }, copiedUrl: 'https://santhosha-mohananda.web.app/resume', responsiveWidths: layout, themes: ['light', 'dark'], screenshots: ['resume-desktop-light.png', 'resume-desktop-dark.png', 'resume-mobile-light.png', 'resume-mobile-dark.png'], browserErrors: errors }
   await (await import('node:fs/promises')).writeFile(resolve(output, 'TEST_RESULTS.json'), `${JSON.stringify(report, null, 2)}\n`)
   console.log(JSON.stringify(report, null, 2))
 } finally {

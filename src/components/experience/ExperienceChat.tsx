@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { experienceConversation } from '../../data/experienceConversation'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 
 const script = experienceConversation.flatMap(({ question, answers }) => [
   { text: question, outgoing: true, last: false },
@@ -12,7 +12,7 @@ export function ChatPortrait() {
 export default function ExperienceChat() {
   const [open, setOpen] = useState(false), [shown, setShown] = useState(0), [typing, setTyping] = useState(false), [read, setRead] = useState(-1)
   const id = useId(), control = useRef({ skip: false, flush: () => {} })
-  const { playInteraction } = useSound(), sound = useRef(playInteraction)
+  const { playInteraction } = useSoundActions(), sound = useRef(playInteraction)
   sound.current = playInteraction
   useEffect(() => {
     if (!open) return

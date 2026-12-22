@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState, type PointerEvent } from 'react'
 import { createPortal } from 'react-dom'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions } from '../audio/SoundProvider'
 import './ProjectGallery.css'
 
 const screens = [
@@ -9,7 +9,7 @@ const screens = [
 type Selection = { src: string; label: string; origin: HTMLButtonElement; ratio: number }
 function ScreenshotViewer({ selection, onClose }: { selection: Selection; onClose: () => void }) {
   const dialog = useRef<HTMLDialogElement>(null), image = useRef<HTMLImageElement>(null), closing = useRef(false)
-  const { playInteraction } = useSound()
+  const { playInteraction } = useSoundActions()
   const closeRef = useRef(onClose), sound = useRef(playInteraction)
   closeRef.current = onClose; sound.current = playInteraction
   useEffect(() => {

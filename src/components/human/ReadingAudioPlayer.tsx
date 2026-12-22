@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react'
-import { useSound } from '../audio/SoundProvider'
+import { useSoundActions, useSoundState } from '../audio/SoundProvider'
 
 function waveform() {
   return Array.from({ length: 64 }, (_, index) => {
@@ -10,7 +10,7 @@ function waveform() {
 const time = (seconds: number) => Number.isFinite(seconds) ? `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}` : '–:––'
 
 export default function ReadingAudioPlayer() {
-  const sound = useSound(), audioRef = useRef<HTMLAudioElement>(null), waveRef = useRef<HTMLDivElement>(null)
+  const sound = useSoundActions(), { muted, volume } = useSoundState(), audioRef = useRef<HTMLAudioElement>(null), waveRef = useRef<HTMLDivElement>(null)
   const analyserRef = useRef<AnalyserNode | null>(null), frameRef = useRef(0), dragging = useRef(false)
   const seekDetentRef = useRef(-1)
   const bars = useMemo(waveform, [])
@@ -22,7 +22,7 @@ export default function ReadingAudioPlayer() {
     window.addEventListener('portfolio:music-start', otherMusic)
     return () => { audio.pause(); cancelAnimationFrame(frameRef.current); analyserRef.current?.disconnect(); window.removeEventListener('portfolio:music-start', otherMusic) }
   }, [])
-  useEffect(() => { if (audioRef.current) { audioRef.current.muted = sound.muted; audioRef.current.volume = sound.volume; if (!sound.muted && !audioRef.current.paused && !analyserRef.current) analyserRef.current = sound.connectReadingAudio(audioRef.current) } }, [sound.muted, sound.volume])
+  useEffect(() => { if (audioRef.current) { audioRef.current.muted = muted; audioRef.current.volume = volume; if (!muted && !audioRef.current.paused && !analyserRef.current) analyserRef.current = sound.connectReadingAudio(audioRef.current) } }, [muted, volume, sound])
   useEffect(() => {
     if (!playing) return
     const samples = new Uint8Array(128)

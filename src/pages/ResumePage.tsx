@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { useSound } from '../components/audio/SoundProvider'
+import { useSoundActions } from '../components/audio/SoundProvider'
 import { profile } from '../data/profile'
 import SectionDivider from '../components/layout/SectionDivider'
 import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import './ResumePage.css'
 
-const publicResumeUrl = 'https://santhosha-portfolio-postcards.web.app/resume'
+const publicResumeUrl = 'https://santhosha-mohananda.web.app/resume'
 
 function ActionIcon({ kind }: { kind: 'link' | 'download' }) {
   return kind === 'link'
@@ -88,7 +88,7 @@ export default function ResumePage() {
   const [copied, setCopied] = useState(false)
   const [copyError, setCopyError] = useState(false)
   const resetTimer = useRef<number | undefined>(undefined)
-  const sound = useSound()
+  const sound = useSoundActions()
 
   useEffect(() => {
     const canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]')
@@ -113,7 +113,7 @@ export default function ResumePage() {
 
   const copyLink = async () => {
     setCopyError(false)
-    const current = window.location.origin === 'https://santhosha-portfolio-postcards.web.app'
+    const current = window.location.origin === 'https://santhosha-mohananda.web.app'
       ? `${window.location.origin}/resume`
       : publicResumeUrl
     try {
